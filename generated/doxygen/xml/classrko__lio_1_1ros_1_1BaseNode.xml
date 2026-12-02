@@ -1,0 +1,955 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="en-US">
+  <compounddef id="classrko__lio_1_1ros_1_1BaseNode" kind="class" language="C++" prot="public">
+    <compoundname>rko_lio::ros::BaseNode</compoundname>
+    <derivedcompoundref refid="classrko__lio_1_1ros_1_1ThreadedNode" prot="public" virt="non-virtual">rko_lio::ros::ThreadedNode</derivedcompoundref>
+    <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="classrko__lio_1_1ros_1_1BaseNode_1ae08b9cf4d1ff260c8f4f0edc1636fa17" prot="public" static="no" mutable="no">
+        <type>Sophus::SE3s</type>
+        <definition>Sophus::SE3s rko_lio::ros::BaseNode::extrinsic_imu2base</definition>
+        <argsstring></argsstring>
+        <name>extrinsic_imu2base</name>
+        <qualifiedname>rko_lio::ros::BaseNode::extrinsic_imu2base</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/rko_lio/rko_lio/rko_lio/ros/base_node.hpp" line="61" column="16" bodyfile="/home/runner/work/rko_lio/rko_lio/rko_lio/ros/base_node.hpp" bodystart="61" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classrko__lio_1_1ros_1_1BaseNode_1a29a338c38af9e74c24814a54b4205902" prot="public" static="no" mutable="no">
+        <type>Sophus::SE3s</type>
+        <definition>Sophus::SE3s rko_lio::ros::BaseNode::extrinsic_lidar2base</definition>
+        <argsstring></argsstring>
+        <name>extrinsic_lidar2base</name>
+        <qualifiedname>rko_lio::ros::BaseNode::extrinsic_lidar2base</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/rko_lio/rko_lio/rko_lio/ros/base_node.hpp" line="62" column="16" bodyfile="/home/runner/work/rko_lio/rko_lio/rko_lio/ros/base_node.hpp" bodystart="62" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classrko__lio_1_1ros_1_1BaseNode_1a84e99e77440e1fab650a4358775f1a05" prot="public" static="no" mutable="no">
+        <type>std::unique_ptr&lt; <ref refid="classrko__lio_1_1core_1_1LIO" kindref="compound">core::LIO</ref> &gt;</type>
+        <definition>std::unique_ptr&lt;core::LIO&gt; rko_lio::ros::BaseNode::lio</definition>
+        <argsstring></argsstring>
+        <name>lio</name>
+        <qualifiedname>rko_lio::ros::BaseNode::lio</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/rko_lio/rko_lio/rko_lio/ros/base_node.hpp" line="64" column="19" bodyfile="/home/runner/work/rko_lio/rko_lio/rko_lio/ros/base_node.hpp" bodystart="64" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classrko__lio_1_1ros_1_1BaseNode_1af1793fd089d51bc4c418d7263d586562" prot="public" static="no" mutable="no">
+        <type>std::unique_ptr&lt; tf2_ros::TransformBroadcaster &gt;</type>
+        <definition>std::unique_ptr&lt;tf2_ros::TransformBroadcaster&gt; rko_lio::ros::BaseNode::tf_broadcaster</definition>
+        <argsstring></argsstring>
+        <name>tf_broadcaster</name>
+        <qualifiedname>rko_lio::ros::BaseNode::tf_broadcaster</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/rko_lio/rko_lio/rko_lio/ros/base_node.hpp" line="65" column="19" bodyfile="/home/runner/work/rko_lio/rko_lio/rko_lio/ros/base_node.hpp" bodystart="65" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classrko__lio_1_1ros_1_1BaseNode_1a3331968d3b3174c04e5999e790dc4c4f" prot="public" static="no" mutable="no">
+        <type>core::Nsec</type>
+        <definition>core::Nsec rko_lio::ros::BaseNode::publish_map_after</definition>
+        <argsstring></argsstring>
+        <name>publish_map_after</name>
+        <qualifiedname>rko_lio::ros::BaseNode::publish_map_after</qualifiedname>
+        <initializer>= std::chrono::seconds(1)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/rko_lio/rko_lio/rko_lio/ros/base_node.hpp" line="66" column="14" bodyfile="/home/runner/work/rko_lio/rko_lio/rko_lio/ros/base_node.hpp" bodystart="66" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classrko__lio_1_1ros_1_1BaseNode_1a2ec7830c65011910f9dd7314a485bf5e" prot="public" static="no" mutable="no">
+        <type>rclcpp::Node::SharedPtr</type>
+        <definition>rclcpp::Node::SharedPtr rko_lio::ros::BaseNode::node</definition>
+        <argsstring></argsstring>
+        <name>node</name>
+        <qualifiedname>rko_lio::ros::BaseNode::node</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/rko_lio/rko_lio/rko_lio/ros/base_node.hpp" line="67" column="27" bodyfile="/home/runner/work/rko_lio/rko_lio/rko_lio/ros/base_node.hpp" bodystart="67" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classrko__lio_1_1ros_1_1BaseNode_1a3e6bd9beb864c2d80b789f76d0022447" prot="public" static="no" mutable="no">
+        <type><ref refid="structrko__lio_1_1core_1_1TimestampProcessingConfig" kindref="compound">core::TimestampProcessingConfig</ref></type>
+        <definition>core::TimestampProcessingConfig rko_lio::ros::BaseNode::timestamp_proc_config</definition>
+        <argsstring></argsstring>
+        <name>timestamp_proc_config</name>
+        <qualifiedname>rko_lio::ros::BaseNode::timestamp_proc_config</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/rko_lio/rko_lio/rko_lio/ros/base_node.hpp" line="68" column="35" bodyfile="/home/runner/work/rko_lio/rko_lio/rko_lio/ros/base_node.hpp" bodystart="68" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classrko__lio_1_1ros_1_1BaseNode_1a11ff8ee46c5b3ca79d0fd9aecf2ce025" prot="public" static="no" mutable="no">
+        <type>std::shared_ptr&lt; tf2_ros::TransformListener &gt;</type>
+        <definition>std::shared_ptr&lt;tf2_ros::TransformListener&gt; rko_lio::ros::BaseNode::tf_listener</definition>
+        <argsstring></argsstring>
+        <name>tf_listener</name>
+        <qualifiedname>rko_lio::ros::BaseNode::tf_listener</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/rko_lio/rko_lio/rko_lio/ros/base_node.hpp" line="69" column="19" bodyfile="/home/runner/work/rko_lio/rko_lio/rko_lio/ros/base_node.hpp" bodystart="69" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classrko__lio_1_1ros_1_1BaseNode_1a16ceefdd48a159e21f6e58ba0fef1a75" prot="public" static="no" mutable="no">
+        <type>std::shared_ptr&lt; tf2_ros::Buffer &gt;</type>
+        <definition>std::shared_ptr&lt;tf2_ros::Buffer&gt; rko_lio::ros::BaseNode::tf_buffer</definition>
+        <argsstring></argsstring>
+        <name>tf_buffer</name>
+        <qualifiedname>rko_lio::ros::BaseNode::tf_buffer</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/rko_lio/rko_lio/rko_lio/ros/base_node.hpp" line="70" column="19" bodyfile="/home/runner/work/rko_lio/rko_lio/rko_lio/ros/base_node.hpp" bodystart="70" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classrko__lio_1_1ros_1_1BaseNode_1a7029d4798385c83320ceb7335d6628a9" prot="public" static="no" mutable="no">
+        <type>rclcpp::Publisher&lt; nav_msgs::msg::Odometry &gt;::SharedPtr</type>
+        <definition>rclcpp::Publisher&lt;nav_msgs::msg::Odometry&gt;::SharedPtr rko_lio::ros::BaseNode::odom_publisher</definition>
+        <argsstring></argsstring>
+        <name>odom_publisher</name>
+        <qualifiedname>rko_lio::ros::BaseNode::odom_publisher</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/rko_lio/rko_lio/rko_lio/ros/base_node.hpp" line="72" column="33" bodyfile="/home/runner/work/rko_lio/rko_lio/rko_lio/ros/base_node.hpp" bodystart="72" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classrko__lio_1_1ros_1_1BaseNode_1a06912bbf34df92839933ade4c68586a0" prot="public" static="no" mutable="no">
+        <type>rclcpp::Publisher&lt; sensor_msgs::msg::PointCloud2 &gt;::SharedPtr</type>
+        <definition>rclcpp::Publisher&lt;sensor_msgs::msg::PointCloud2&gt;::SharedPtr rko_lio::ros::BaseNode::frame_publisher</definition>
+        <argsstring></argsstring>
+        <name>frame_publisher</name>
+        <qualifiedname>rko_lio::ros::BaseNode::frame_publisher</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/rko_lio/rko_lio/rko_lio/ros/base_node.hpp" line="73" column="33" bodyfile="/home/runner/work/rko_lio/rko_lio/rko_lio/ros/base_node.hpp" bodystart="73" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classrko__lio_1_1ros_1_1BaseNode_1aea83b9c5a547999ee0dc1ae096e92009" prot="public" static="no" mutable="no">
+        <type>rclcpp::Publisher&lt; sensor_msgs::msg::PointCloud2 &gt;::SharedPtr</type>
+        <definition>rclcpp::Publisher&lt;sensor_msgs::msg::PointCloud2&gt;::SharedPtr rko_lio::ros::BaseNode::map_publisher</definition>
+        <argsstring></argsstring>
+        <name>map_publisher</name>
+        <qualifiedname>rko_lio::ros::BaseNode::map_publisher</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/rko_lio/rko_lio/rko_lio/ros/base_node.hpp" line="74" column="33" bodyfile="/home/runner/work/rko_lio/rko_lio/rko_lio/ros/base_node.hpp" bodystart="74" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classrko__lio_1_1ros_1_1BaseNode_1acbf1e9c305d415f4fce37874e2b4f585" prot="public" static="no" mutable="no">
+        <type>rclcpp::Publisher&lt; geometry_msgs::msg::AccelStamped &gt;::SharedPtr</type>
+        <definition>rclcpp::Publisher&lt;geometry_msgs::msg::AccelStamped&gt;::SharedPtr rko_lio::ros::BaseNode::lidar_accel_publisher</definition>
+        <argsstring></argsstring>
+        <name>lidar_accel_publisher</name>
+        <qualifiedname>rko_lio::ros::BaseNode::lidar_accel_publisher</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/rko_lio/rko_lio/rko_lio/ros/base_node.hpp" line="75" column="33" bodyfile="/home/runner/work/rko_lio/rko_lio/rko_lio/ros/base_node.hpp" bodystart="75" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classrko__lio_1_1ros_1_1BaseNode_1ad710a2a0a7fea2b4f7e4dd69d3c5b1d6" prot="public" static="no" mutable="no">
+        <type>rclcpp::Publisher&lt; std_msgs::msg::UInt32 &gt;::SharedPtr</type>
+        <definition>rclcpp::Publisher&lt;std_msgs::msg::UInt32&gt;::SharedPtr rko_lio::ros::BaseNode::reset_count_publisher</definition>
+        <argsstring></argsstring>
+        <name>reset_count_publisher</name>
+        <qualifiedname>rko_lio::ros::BaseNode::reset_count_publisher</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/rko_lio/rko_lio/rko_lio/ros/base_node.hpp" line="76" column="33" bodyfile="/home/runner/work/rko_lio/rko_lio/rko_lio/ros/base_node.hpp" bodystart="76" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classrko__lio_1_1ros_1_1BaseNode_1a5fa18b17bd57a3db3e4679504fe32e2e" prot="public" static="no" mutable="no">
+        <type>std::string</type>
+        <definition>std::string rko_lio::ros::BaseNode::imu_topic</definition>
+        <argsstring></argsstring>
+        <name>imu_topic</name>
+        <qualifiedname>rko_lio::ros::BaseNode::imu_topic</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/rko_lio/rko_lio/rko_lio/ros/base_node.hpp" line="78" column="15" bodyfile="/home/runner/work/rko_lio/rko_lio/rko_lio/ros/base_node.hpp" bodystart="78" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classrko__lio_1_1ros_1_1BaseNode_1a1593d0b0267fc265d9a8cc78d435c29d" prot="public" static="no" mutable="no">
+        <type>std::string</type>
+        <definition>std::string rko_lio::ros::BaseNode::imu_frame</definition>
+        <argsstring></argsstring>
+        <name>imu_frame</name>
+        <qualifiedname>rko_lio::ros::BaseNode::imu_frame</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/rko_lio/rko_lio/rko_lio/ros/base_node.hpp" line="79" column="15" bodyfile="/home/runner/work/rko_lio/rko_lio/rko_lio/ros/base_node.hpp" bodystart="79" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classrko__lio_1_1ros_1_1BaseNode_1a14b98efbded9dfa784e0aa795f785bbf" prot="public" static="no" mutable="no">
+        <type>std::string</type>
+        <definition>std::string rko_lio::ros::BaseNode::lidar_topic</definition>
+        <argsstring></argsstring>
+        <name>lidar_topic</name>
+        <qualifiedname>rko_lio::ros::BaseNode::lidar_topic</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/rko_lio/rko_lio/rko_lio/ros/base_node.hpp" line="80" column="15" bodyfile="/home/runner/work/rko_lio/rko_lio/rko_lio/ros/base_node.hpp" bodystart="80" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classrko__lio_1_1ros_1_1BaseNode_1a669856bc3970c7872c78a99d78f0bc87" prot="public" static="no" mutable="no">
+        <type>std::string</type>
+        <definition>std::string rko_lio::ros::BaseNode::lidar_frame</definition>
+        <argsstring></argsstring>
+        <name>lidar_frame</name>
+        <qualifiedname>rko_lio::ros::BaseNode::lidar_frame</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/rko_lio/rko_lio/rko_lio/ros/base_node.hpp" line="81" column="15" bodyfile="/home/runner/work/rko_lio/rko_lio/rko_lio/ros/base_node.hpp" bodystart="81" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classrko__lio_1_1ros_1_1BaseNode_1aacbece9df2087272d75480fa2137f419" prot="public" static="no" mutable="no">
+        <type>std::string</type>
+        <definition>std::string rko_lio::ros::BaseNode::base_frame</definition>
+        <argsstring></argsstring>
+        <name>base_frame</name>
+        <qualifiedname>rko_lio::ros::BaseNode::base_frame</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/rko_lio/rko_lio/rko_lio/ros/base_node.hpp" line="82" column="15" bodyfile="/home/runner/work/rko_lio/rko_lio/rko_lio/ros/base_node.hpp" bodystart="82" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classrko__lio_1_1ros_1_1BaseNode_1a17feaf7d2d4590eca24d87280f77b21a" prot="public" static="no" mutable="no">
+        <type>std::string</type>
+        <definition>std::string rko_lio::ros::BaseNode::odom_frame</definition>
+        <argsstring></argsstring>
+        <name>odom_frame</name>
+        <qualifiedname>rko_lio::ros::BaseNode::odom_frame</qualifiedname>
+        <initializer>= &quot;odom&quot;</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/rko_lio/rko_lio/rko_lio/ros/base_node.hpp" line="83" column="15" bodyfile="/home/runner/work/rko_lio/rko_lio/rko_lio/ros/base_node.hpp" bodystart="83" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classrko__lio_1_1ros_1_1BaseNode_1af065e60acdb927b346b2c9f3b68af504" prot="public" static="no" mutable="no">
+        <type>std::string</type>
+        <definition>std::string rko_lio::ros::BaseNode::odom_topic</definition>
+        <argsstring></argsstring>
+        <name>odom_topic</name>
+        <qualifiedname>rko_lio::ros::BaseNode::odom_topic</qualifiedname>
+        <initializer>= &quot;rko_lio/odom&quot;</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/rko_lio/rko_lio/rko_lio/ros/base_node.hpp" line="84" column="15" bodyfile="/home/runner/work/rko_lio/rko_lio/rko_lio/ros/base_node.hpp" bodystart="84" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classrko__lio_1_1ros_1_1BaseNode_1a8bc20a80d8d8efcda0d1106e2aa61f30" prot="public" static="no" mutable="no">
+        <type>std::string</type>
+        <definition>std::string rko_lio::ros::BaseNode::map_topic</definition>
+        <argsstring></argsstring>
+        <name>map_topic</name>
+        <qualifiedname>rko_lio::ros::BaseNode::map_topic</qualifiedname>
+        <initializer>= &quot;rko_lio/local_map&quot;</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/rko_lio/rko_lio/rko_lio/ros/base_node.hpp" line="85" column="15" bodyfile="/home/runner/work/rko_lio/rko_lio/rko_lio/ros/base_node.hpp" bodystart="85" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classrko__lio_1_1ros_1_1BaseNode_1a8d2cfe9221c19ca3a53dd1498c0573af" prot="public" static="no" mutable="no">
+        <type>std::string</type>
+        <definition>std::string rko_lio::ros::BaseNode::deskewed_scan_topic</definition>
+        <argsstring></argsstring>
+        <name>deskewed_scan_topic</name>
+        <qualifiedname>rko_lio::ros::BaseNode::deskewed_scan_topic</qualifiedname>
+        <initializer>= &quot;rko_lio/deskewed_scan&quot;</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/rko_lio/rko_lio/rko_lio/ros/base_node.hpp" line="86" column="15" bodyfile="/home/runner/work/rko_lio/rko_lio/rko_lio/ros/base_node.hpp" bodystart="86" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classrko__lio_1_1ros_1_1BaseNode_1adf575671c2b74582e831e5d9a8fefe36" prot="public" static="no" mutable="no">
+        <type>std::string</type>
+        <definition>std::string rko_lio::ros::BaseNode::results_dir</definition>
+        <argsstring></argsstring>
+        <name>results_dir</name>
+        <qualifiedname>rko_lio::ros::BaseNode::results_dir</qualifiedname>
+        <initializer>= &quot;results&quot;</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/rko_lio/rko_lio/rko_lio/ros/base_node.hpp" line="87" column="15" bodyfile="/home/runner/work/rko_lio/rko_lio/rko_lio/ros/base_node.hpp" bodystart="87" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classrko__lio_1_1ros_1_1BaseNode_1ac4aa545318868ed459b328398e5b39de" prot="public" static="no" mutable="no">
+        <type>std::string</type>
+        <definition>std::string rko_lio::ros::BaseNode::run_name</definition>
+        <argsstring></argsstring>
+        <name>run_name</name>
+        <qualifiedname>rko_lio::ros::BaseNode::run_name</qualifiedname>
+        <initializer>= &quot;rko_lio_run&quot;</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/rko_lio/rko_lio/rko_lio/ros/base_node.hpp" line="88" column="15" bodyfile="/home/runner/work/rko_lio/rko_lio/rko_lio/ros/base_node.hpp" bodystart="88" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classrko__lio_1_1ros_1_1BaseNode_1a065f035917e22a80aa1e18cb1b43a22e" prot="public" static="no" mutable="no">
+        <type>std::mutex</type>
+        <definition>std::mutex rko_lio::ros::BaseNode::local_map_mutex</definition>
+        <argsstring></argsstring>
+        <name>local_map_mutex</name>
+        <qualifiedname>rko_lio::ros::BaseNode::local_map_mutex</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/rko_lio/rko_lio/rko_lio/ros/base_node.hpp" line="90" column="14" bodyfile="/home/runner/work/rko_lio/rko_lio/rko_lio/ros/base_node.hpp" bodystart="90" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classrko__lio_1_1ros_1_1BaseNode_1ab7a49a347fd805a7ce2ba91cb700671e" prot="public" static="no" mutable="no">
+        <type>bool</type>
+        <definition>bool rko_lio::ros::BaseNode::dump_results</definition>
+        <argsstring></argsstring>
+        <name>dump_results</name>
+        <qualifiedname>rko_lio::ros::BaseNode::dump_results</qualifiedname>
+        <initializer>= false</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/rko_lio/rko_lio/rko_lio/ros/base_node.hpp" line="92" column="8" bodyfile="/home/runner/work/rko_lio/rko_lio/rko_lio/ros/base_node.hpp" bodystart="92" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classrko__lio_1_1ros_1_1BaseNode_1a032de1bdd5984d28cc6d6785b9fd89dc" prot="public" static="no" mutable="no">
+        <type>bool</type>
+        <definition>bool rko_lio::ros::BaseNode::invert_odom_tf</definition>
+        <argsstring></argsstring>
+        <name>invert_odom_tf</name>
+        <qualifiedname>rko_lio::ros::BaseNode::invert_odom_tf</qualifiedname>
+        <initializer>= false</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/rko_lio/rko_lio/rko_lio/ros/base_node.hpp" line="93" column="8" bodyfile="/home/runner/work/rko_lio/rko_lio/rko_lio/ros/base_node.hpp" bodystart="93" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classrko__lio_1_1ros_1_1BaseNode_1abf4d6745652fb6e310dc507849cadaee" prot="public" static="no" mutable="no">
+        <type>bool</type>
+        <definition>bool rko_lio::ros::BaseNode::publish_lidar_acceleration</definition>
+        <argsstring></argsstring>
+        <name>publish_lidar_acceleration</name>
+        <qualifiedname>rko_lio::ros::BaseNode::publish_lidar_acceleration</qualifiedname>
+        <initializer>= false</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/rko_lio/rko_lio/rko_lio/ros/base_node.hpp" line="94" column="8" bodyfile="/home/runner/work/rko_lio/rko_lio/rko_lio/ros/base_node.hpp" bodystart="94" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classrko__lio_1_1ros_1_1BaseNode_1af1c6cb845774b666681e470b78dafcbc" prot="public" static="no" mutable="no">
+        <type>bool</type>
+        <definition>bool rko_lio::ros::BaseNode::publish_deskewed_scan</definition>
+        <argsstring></argsstring>
+        <name>publish_deskewed_scan</name>
+        <qualifiedname>rko_lio::ros::BaseNode::publish_deskewed_scan</qualifiedname>
+        <initializer>= false</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/rko_lio/rko_lio/rko_lio/ros/base_node.hpp" line="95" column="8" bodyfile="/home/runner/work/rko_lio/rko_lio/rko_lio/ros/base_node.hpp" bodystart="95" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classrko__lio_1_1ros_1_1BaseNode_1a28f3994bca8ca065b3196725c000b44a" prot="public" static="no" mutable="no">
+        <type>bool</type>
+        <definition>bool rko_lio::ros::BaseNode::publish_local_map</definition>
+        <argsstring></argsstring>
+        <name>publish_local_map</name>
+        <qualifiedname>rko_lio::ros::BaseNode::publish_local_map</qualifiedname>
+        <initializer>= false</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/rko_lio/rko_lio/rko_lio/ros/base_node.hpp" line="96" column="8" bodyfile="/home/runner/work/rko_lio/rko_lio/rko_lio/ros/base_node.hpp" bodystart="96" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classrko__lio_1_1ros_1_1BaseNode_1afbeabe15939267091aa36d19c7525c36" prot="public" static="no" mutable="no">
+        <type>bool</type>
+        <definition>bool rko_lio::ros::BaseNode::extrinsics_set</definition>
+        <argsstring></argsstring>
+        <name>extrinsics_set</name>
+        <qualifiedname>rko_lio::ros::BaseNode::extrinsics_set</qualifiedname>
+        <initializer>= false</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/rko_lio/rko_lio/rko_lio/ros/base_node.hpp" line="97" column="8" bodyfile="/home/runner/work/rko_lio/rko_lio/rko_lio/ros/base_node.hpp" bodystart="97" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classrko__lio_1_1ros_1_1BaseNode_1a0e7f3a1d69b1a3e0c9260abe4cb2384b" prot="public" static="no" mutable="no">
+        <type>bool</type>
+        <definition>bool rko_lio::ros::BaseNode::reset_on_registration_error</definition>
+        <argsstring></argsstring>
+        <name>reset_on_registration_error</name>
+        <qualifiedname>rko_lio::ros::BaseNode::reset_on_registration_error</qualifiedname>
+        <initializer>= false</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/rko_lio/rko_lio/rko_lio/ros/base_node.hpp" line="98" column="8" bodyfile="/home/runner/work/rko_lio/rko_lio/rko_lio/ros/base_node.hpp" bodystart="98" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classrko__lio_1_1ros_1_1BaseNode_1a38281b7e81e2292088a68b2fd2716003" prot="public" static="no" mutable="no">
+        <type>std::atomic&lt; bool &gt;</type>
+        <definition>std::atomic&lt;bool&gt; rko_lio::ros::BaseNode::atomic_node_running</definition>
+        <argsstring></argsstring>
+        <name>atomic_node_running</name>
+        <qualifiedname>rko_lio::ros::BaseNode::atomic_node_running</qualifiedname>
+        <initializer>= true</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/rko_lio/rko_lio/rko_lio/ros/base_node.hpp" line="100" column="15" bodyfile="/home/runner/work/rko_lio/rko_lio/rko_lio/ros/base_node.hpp" bodystart="100" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classrko__lio_1_1ros_1_1BaseNode_1a79af533f4aa1e9288d11ba3886abca4b" prot="public" static="no" mutable="no">
+        <type>rclcpp::OnShutdownCallbackHandle</type>
+        <definition>rclcpp::OnShutdownCallbackHandle rko_lio::ros::BaseNode::shutdown_handle</definition>
+        <argsstring></argsstring>
+        <name>shutdown_handle</name>
+        <qualifiedname>rko_lio::ros::BaseNode::shutdown_handle</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/rko_lio/rko_lio/rko_lio/ros/base_node.hpp" line="101" column="36" bodyfile="/home/runner/work/rko_lio/rko_lio/rko_lio/ros/base_node.hpp" bodystart="101" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classrko__lio_1_1ros_1_1BaseNode_1aebf05b589391fc4c4ca97de6acbad630" prot="public" static="no" mutable="no">
+        <type>std::jthread</type>
+        <definition>std::jthread rko_lio::ros::BaseNode::map_publish_thread</definition>
+        <argsstring></argsstring>
+        <name>map_publish_thread</name>
+        <qualifiedname>rko_lio::ros::BaseNode::map_publish_thread</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/rko_lio/rko_lio/rko_lio/ros/base_node.hpp" line="102" column="16" bodyfile="/home/runner/work/rko_lio/rko_lio/rko_lio/ros/base_node.hpp" bodystart="102" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="classrko__lio_1_1ros_1_1BaseNode_1aff39f656667853f6bd7b46c26be0eeab" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>rko_lio::ros::BaseNode::BaseNode</definition>
+        <argsstring>()=delete</argsstring>
+        <name>BaseNode</name>
+        <qualifiedname>rko_lio::ros::BaseNode::BaseNode</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/rko_lio/rko_lio/rko_lio/ros/base_node.hpp" line="104" column="3"/>
+      </memberdef>
+      <memberdef kind="function" id="classrko__lio_1_1ros_1_1BaseNode_1ad3fac1c1fc245199be7e5c8cb9b264f9" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>rko_lio::ros::BaseNode::BaseNode</definition>
+        <argsstring>(const std::string &amp;node_name, const rclcpp::NodeOptions &amp;options)</argsstring>
+        <name>BaseNode</name>
+        <qualifiedname>rko_lio::ros::BaseNode::BaseNode</qualifiedname>
+        <param>
+          <type>const std::string &amp;</type>
+          <declname>node_name</declname>
+        </param>
+        <param>
+          <type>const rclcpp::NodeOptions &amp;</type>
+          <declname>options</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/rko_lio/rko_lio/rko_lio/ros/base_node.hpp" line="105" column="3" bodyfile="/home/runner/work/rko_lio/rko_lio/rko_lio/ros/base_node.cpp" bodystart="70" bodyend="188"/>
+      </memberdef>
+      <memberdef kind="function" id="classrko__lio_1_1ros_1_1BaseNode_1a30875a75d450b8900c08ee0dbe11e62c" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void rko_lio::ros::BaseNode::parse_cli_extrinsics</definition>
+        <argsstring>()</argsstring>
+        <name>parse_cli_extrinsics</name>
+        <qualifiedname>rko_lio::ros::BaseNode::parse_cli_extrinsics</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/rko_lio/rko_lio/rko_lio/ros/base_node.hpp" line="107" column="8" bodyfile="/home/runner/work/rko_lio/rko_lio/rko_lio/ros/base_node.cpp" bodystart="190" bodyend="208"/>
+      </memberdef>
+      <memberdef kind="function" id="classrko__lio_1_1ros_1_1BaseNode_1a9adaaf7d3c7d0d969066754e162d38b3" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool rko_lio::ros::BaseNode::check_and_set_extrinsics</definition>
+        <argsstring>()</argsstring>
+        <name>check_and_set_extrinsics</name>
+        <qualifiedname>rko_lio::ros::BaseNode::check_and_set_extrinsics</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/rko_lio/rko_lio/rko_lio/ros/base_node.hpp" line="108" column="8" bodyfile="/home/runner/work/rko_lio/rko_lio/rko_lio/ros/base_node.cpp" bodystart="225" bodyend="241"/>
+      </memberdef>
+      <memberdef kind="function" id="classrko__lio_1_1ros_1_1BaseNode_1ad7b2a2d1b22705fdadd654756ab4d32b" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool rko_lio::ros::BaseNode::ensure_frame_and_extrinsics</definition>
+        <argsstring>(std::string &amp;target_frame, const std::string &amp;msg_frame, std::string_view kind)</argsstring>
+        <name>ensure_frame_and_extrinsics</name>
+        <qualifiedname>rko_lio::ros::BaseNode::ensure_frame_and_extrinsics</qualifiedname>
+        <param>
+          <type>std::string &amp;</type>
+          <declname>target_frame</declname>
+        </param>
+        <param>
+          <type>const std::string &amp;</type>
+          <declname>msg_frame</declname>
+        </param>
+        <param>
+          <type>std::string_view</type>
+          <declname>kind</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/rko_lio/rko_lio/rko_lio/ros/base_node.hpp" line="113" column="8" bodyfile="/home/runner/work/rko_lio/rko_lio/rko_lio/ros/base_node.cpp" bodystart="210" bodyend="223"/>
+      </memberdef>
+      <memberdef kind="function" id="classrko__lio_1_1ros_1_1BaseNode_1a947c71f784d1958678f4392300ec64f2" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="structrko__lio_1_1ros_1_1LidarScan" kindref="compound">LidarScan</ref></type>
+        <definition>LidarScan rko_lio::ros::BaseNode::process_lidar_msg</definition>
+        <argsstring>(const sensor_msgs::msg::PointCloud2::ConstSharedPtr &amp;lidar_msg) const</argsstring>
+        <name>process_lidar_msg</name>
+        <qualifiedname>rko_lio::ros::BaseNode::process_lidar_msg</qualifiedname>
+        <param>
+          <type>const sensor_msgs::msg::PointCloud2::ConstSharedPtr &amp;</type>
+          <declname>lidar_msg</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/rko_lio/rko_lio/rko_lio/ros/base_node.hpp" line="115" column="13" bodyfile="/home/runner/work/rko_lio/rko_lio/rko_lio/ros/base_node.cpp" bodystart="243" bodyend="259"/>
+      </memberdef>
+      <memberdef kind="function" id="classrko__lio_1_1ros_1_1BaseNode_1ae4a9c83881fcd1caa878bb2c3f823d29" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>core::Vector3sVector</type>
+        <definition>core::Vector3sVector rko_lio::ros::BaseNode::register_scan_locked</definition>
+        <argsstring>(core::Vector3sVector scan, const core::Timestamps &amp;timestamps)</argsstring>
+        <name>register_scan_locked</name>
+        <qualifiedname>rko_lio::ros::BaseNode::register_scan_locked</qualifiedname>
+        <param>
+          <type>core::Vector3sVector</type>
+          <declname>scan</declname>
+        </param>
+        <param>
+          <type>const <ref refid="structrko__lio_1_1core_1_1Timestamps" kindref="compound">core::Timestamps</ref> &amp;</type>
+          <declname>timestamps</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/rko_lio/rko_lio/rko_lio/ros/base_node.hpp" line="117" column="24" bodyfile="/home/runner/work/rko_lio/rko_lio/rko_lio/ros/base_node.cpp" bodystart="261" bodyend="267"/>
+      </memberdef>
+      <memberdef kind="function" id="classrko__lio_1_1ros_1_1BaseNode_1aa382e722f5f637a06ace7b2a6de3ff2c" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void rko_lio::ros::BaseNode::publish_lidar_outputs</definition>
+        <argsstring>(const core::Vector3sVector &amp;deskewed_scan) const</argsstring>
+        <name>publish_lidar_outputs</name>
+        <qualifiedname>rko_lio::ros::BaseNode::publish_lidar_outputs</qualifiedname>
+        <param>
+          <type>const core::Vector3sVector &amp;</type>
+          <declname>deskewed_scan</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/rko_lio/rko_lio/rko_lio/ros/base_node.hpp" line="119" column="8" bodyfile="/home/runner/work/rko_lio/rko_lio/rko_lio/ros/base_node.cpp" bodystart="269" bodyend="280"/>
+      </memberdef>
+      <memberdef kind="function" id="classrko__lio_1_1ros_1_1BaseNode_1a886af9f92ef9734085f99ae5e770b1cb" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void rko_lio::ros::BaseNode::publish_odometry</definition>
+        <argsstring>(const core::State &amp;state, const rclcpp::Publisher&lt; nav_msgs::msg::Odometry &gt;::SharedPtr &amp;publisher) const</argsstring>
+        <name>publish_odometry</name>
+        <qualifiedname>rko_lio::ros::BaseNode::publish_odometry</qualifiedname>
+        <param>
+          <type>const <ref refid="structrko__lio_1_1core_1_1State" kindref="compound">core::State</ref> &amp;</type>
+          <declname>state</declname>
+        </param>
+        <param>
+          <type>const rclcpp::Publisher&lt; nav_msgs::msg::Odometry &gt;::SharedPtr &amp;</type>
+          <declname>publisher</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/rko_lio/rko_lio/rko_lio/ros/base_node.hpp" line="121" column="8" bodyfile="/home/runner/work/rko_lio/rko_lio/rko_lio/ros/base_node.cpp" bodystart="282" bodyend="292"/>
+      </memberdef>
+      <memberdef kind="function" id="classrko__lio_1_1ros_1_1BaseNode_1a404fef7df2bc45e8e080323888e7089d" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void rko_lio::ros::BaseNode::publish_tf</definition>
+        <argsstring>(const core::State &amp;state) const</argsstring>
+        <name>publish_tf</name>
+        <qualifiedname>rko_lio::ros::BaseNode::publish_tf</qualifiedname>
+        <param>
+          <type>const <ref refid="structrko__lio_1_1core_1_1State" kindref="compound">core::State</ref> &amp;</type>
+          <declname>state</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/rko_lio/rko_lio/rko_lio/ros/base_node.hpp" line="123" column="8" bodyfile="/home/runner/work/rko_lio/rko_lio/rko_lio/ros/base_node.cpp" bodystart="294" bodyend="307"/>
+      </memberdef>
+      <memberdef kind="function" id="classrko__lio_1_1ros_1_1BaseNode_1a14f5fe9f25828fe882c315ca0dd4510b" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void rko_lio::ros::BaseNode::publish_lidar_accel</definition>
+        <argsstring>(const core::State &amp;state) const</argsstring>
+        <name>publish_lidar_accel</name>
+        <qualifiedname>rko_lio::ros::BaseNode::publish_lidar_accel</qualifiedname>
+        <param>
+          <type>const <ref refid="structrko__lio_1_1core_1_1State" kindref="compound">core::State</ref> &amp;</type>
+          <declname>state</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/rko_lio/rko_lio/rko_lio/ros/base_node.hpp" line="124" column="8" bodyfile="/home/runner/work/rko_lio/rko_lio/rko_lio/ros/base_node.cpp" bodystart="309" bodyend="315"/>
+      </memberdef>
+      <memberdef kind="function" id="classrko__lio_1_1ros_1_1BaseNode_1acdc4ef902102131dbbb350afea921b17" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void rko_lio::ros::BaseNode::publish_map_loop</definition>
+        <argsstring>()</argsstring>
+        <name>publish_map_loop</name>
+        <qualifiedname>rko_lio::ros::BaseNode::publish_map_loop</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/rko_lio/rko_lio/rko_lio/ros/base_node.hpp" line="125" column="8" bodyfile="/home/runner/work/rko_lio/rko_lio/rko_lio/ros/base_node.cpp" bodystart="317" bodyend="333"/>
+      </memberdef>
+      <memberdef kind="function" id="classrko__lio_1_1ros_1_1BaseNode_1a48110c62e37b6784f72849ab1e5d3b1a" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void rko_lio::ros::BaseNode::dump_results_to_disk</definition>
+        <argsstring>(const std::filesystem::path &amp;results_dir, const std::string &amp;run_name) const</argsstring>
+        <name>dump_results_to_disk</name>
+        <qualifiedname>rko_lio::ros::BaseNode::dump_results_to_disk</qualifiedname>
+        <param>
+          <type>const std::filesystem::path &amp;</type>
+          <declname>results_dir</declname>
+        </param>
+        <param>
+          <type>const std::string &amp;</type>
+          <declname>run_name</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/rko_lio/rko_lio/rko_lio/ros/base_node.hpp" line="126" column="8" bodyfile="/home/runner/work/rko_lio/rko_lio/rko_lio/ros/base_node.cpp" bodystart="358" bodyend="393"/>
+      </memberdef>
+      <memberdef kind="function" id="classrko__lio_1_1ros_1_1BaseNode_1a74cca752f9a55cd88a71a97a4edc9ad1" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void rko_lio::ros::BaseNode::reset_odometry</definition>
+        <argsstring>()</argsstring>
+        <name>reset_odometry</name>
+        <qualifiedname>rko_lio::ros::BaseNode::reset_odometry</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/rko_lio/rko_lio/rko_lio/ros/base_node.hpp" line="128" column="8" bodyfile="/home/runner/work/rko_lio/rko_lio/rko_lio/ros/base_node.cpp" bodystart="341" bodyend="356"/>
+      </memberdef>
+      <memberdef kind="function" id="classrko__lio_1_1ros_1_1BaseNode_1aaa03e3f3624f707e83921ceef9487baf" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>rko_lio::ros::BaseNode::~BaseNode</definition>
+        <argsstring>()</argsstring>
+        <name>~BaseNode</name>
+        <qualifiedname>rko_lio::ros::BaseNode::~BaseNode</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/rko_lio/rko_lio/rko_lio/ros/base_node.hpp" line="130" column="3" bodyfile="/home/runner/work/rko_lio/rko_lio/rko_lio/ros/base_node.cpp" bodystart="335" bodyend="339"/>
+      </memberdef>
+      <memberdef kind="function" id="classrko__lio_1_1ros_1_1BaseNode_1a97828ac5e49b5ca71e24942d8f1b2558" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>rko_lio::ros::BaseNode::BaseNode</definition>
+        <argsstring>(const BaseNode &amp;)=delete</argsstring>
+        <name>BaseNode</name>
+        <qualifiedname>rko_lio::ros::BaseNode::BaseNode</qualifiedname>
+        <param>
+          <type>const BaseNode &amp;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/rko_lio/rko_lio/rko_lio/ros/base_node.hpp" line="131" column="3"/>
+      </memberdef>
+      <memberdef kind="function" id="classrko__lio_1_1ros_1_1BaseNode_1a0980b22806ae53111cf4ea96cf76d386" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>rko_lio::ros::BaseNode::BaseNode</definition>
+        <argsstring>(BaseNode &amp;&amp;)=delete</argsstring>
+        <name>BaseNode</name>
+        <qualifiedname>rko_lio::ros::BaseNode::BaseNode</qualifiedname>
+        <param>
+          <type>BaseNode &amp;&amp;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/rko_lio/rko_lio/rko_lio/ros/base_node.hpp" line="132" column="3"/>
+      </memberdef>
+      <memberdef kind="function" id="classrko__lio_1_1ros_1_1BaseNode_1afc7aeb8eeeb14ef35e535ce74193db6f" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>BaseNode &amp;</type>
+        <definition>BaseNode &amp; rko_lio::ros::BaseNode::operator=</definition>
+        <argsstring>(const BaseNode &amp;)=delete</argsstring>
+        <name>operator=</name>
+        <qualifiedname>rko_lio::ros::BaseNode::operator=</qualifiedname>
+        <param>
+          <type>const BaseNode &amp;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/rko_lio/rko_lio/rko_lio/ros/base_node.hpp" line="133" column="12"/>
+      </memberdef>
+      <memberdef kind="function" id="classrko__lio_1_1ros_1_1BaseNode_1ab7033afa34770e24f465bbe2a73444ca" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>BaseNode &amp;</type>
+        <definition>BaseNode &amp; rko_lio::ros::BaseNode::operator=</definition>
+        <argsstring>(BaseNode &amp;&amp;)=delete</argsstring>
+        <name>operator=</name>
+        <qualifiedname>rko_lio::ros::BaseNode::operator=</qualifiedname>
+        <param>
+          <type>BaseNode &amp;&amp;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/rko_lio/rko_lio/rko_lio/ros/base_node.hpp" line="134" column="12"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <inheritancegraph>
+      <node id="1">
+        <label>rko_lio::ros::BaseNode</label>
+        <link refid="classrko__lio_1_1ros_1_1BaseNode"/>
+      </node>
+      <node id="2">
+        <label>rko_lio::ros::ThreadedNode</label>
+        <link refid="classrko__lio_1_1ros_1_1ThreadedNode"/>
+        <childnode refid="1" relation="public-inheritance">
+        </childnode>
+      </node>
+    </inheritancegraph>
+    <collaborationgraph>
+      <node id="2">
+        <label>rko_lio::core::TimestampProcessingConfig</label>
+        <link refid="structrko__lio_1_1core_1_1TimestampProcessingConfig"/>
+      </node>
+      <node id="1">
+        <label>rko_lio::ros::BaseNode</label>
+        <link refid="classrko__lio_1_1ros_1_1BaseNode"/>
+        <childnode refid="2" relation="usage">
+          <edgelabel>timestamp_proc_config</edgelabel>
+        </childnode>
+      </node>
+    </collaborationgraph>
+    <location file="/home/runner/work/rko_lio/rko_lio/rko_lio/ros/base_node.hpp" line="58" column="1" bodyfile="/home/runner/work/rko_lio/rko_lio/rko_lio/ros/base_node.hpp" bodystart="58" bodyend="135"/>
+    <listofallmembers>
+      <member refid="classrko__lio_1_1ros_1_1BaseNode_1a38281b7e81e2292088a68b2fd2716003" prot="public" virt="non-virtual"><scope>rko_lio::ros::BaseNode</scope><name>atomic_node_running</name></member>
+      <member refid="classrko__lio_1_1ros_1_1BaseNode_1aacbece9df2087272d75480fa2137f419" prot="public" virt="non-virtual"><scope>rko_lio::ros::BaseNode</scope><name>base_frame</name></member>
+      <member refid="classrko__lio_1_1ros_1_1BaseNode_1aff39f656667853f6bd7b46c26be0eeab" prot="public" virt="non-virtual"><scope>rko_lio::ros::BaseNode</scope><name>BaseNode</name></member>
+      <member refid="classrko__lio_1_1ros_1_1BaseNode_1ad3fac1c1fc245199be7e5c8cb9b264f9" prot="public" virt="non-virtual"><scope>rko_lio::ros::BaseNode</scope><name>BaseNode</name></member>
+      <member refid="classrko__lio_1_1ros_1_1BaseNode_1a97828ac5e49b5ca71e24942d8f1b2558" prot="public" virt="non-virtual"><scope>rko_lio::ros::BaseNode</scope><name>BaseNode</name></member>
+      <member refid="classrko__lio_1_1ros_1_1BaseNode_1a0980b22806ae53111cf4ea96cf76d386" prot="public" virt="non-virtual"><scope>rko_lio::ros::BaseNode</scope><name>BaseNode</name></member>
+      <member refid="classrko__lio_1_1ros_1_1BaseNode_1a9adaaf7d3c7d0d969066754e162d38b3" prot="public" virt="non-virtual"><scope>rko_lio::ros::BaseNode</scope><name>check_and_set_extrinsics</name></member>
+      <member refid="classrko__lio_1_1ros_1_1BaseNode_1a8d2cfe9221c19ca3a53dd1498c0573af" prot="public" virt="non-virtual"><scope>rko_lio::ros::BaseNode</scope><name>deskewed_scan_topic</name></member>
+      <member refid="classrko__lio_1_1ros_1_1BaseNode_1ab7a49a347fd805a7ce2ba91cb700671e" prot="public" virt="non-virtual"><scope>rko_lio::ros::BaseNode</scope><name>dump_results</name></member>
+      <member refid="classrko__lio_1_1ros_1_1BaseNode_1a48110c62e37b6784f72849ab1e5d3b1a" prot="public" virt="non-virtual"><scope>rko_lio::ros::BaseNode</scope><name>dump_results_to_disk</name></member>
+      <member refid="classrko__lio_1_1ros_1_1BaseNode_1ad7b2a2d1b22705fdadd654756ab4d32b" prot="public" virt="non-virtual"><scope>rko_lio::ros::BaseNode</scope><name>ensure_frame_and_extrinsics</name></member>
+      <member refid="classrko__lio_1_1ros_1_1BaseNode_1ae08b9cf4d1ff260c8f4f0edc1636fa17" prot="public" virt="non-virtual"><scope>rko_lio::ros::BaseNode</scope><name>extrinsic_imu2base</name></member>
+      <member refid="classrko__lio_1_1ros_1_1BaseNode_1a29a338c38af9e74c24814a54b4205902" prot="public" virt="non-virtual"><scope>rko_lio::ros::BaseNode</scope><name>extrinsic_lidar2base</name></member>
+      <member refid="classrko__lio_1_1ros_1_1BaseNode_1afbeabe15939267091aa36d19c7525c36" prot="public" virt="non-virtual"><scope>rko_lio::ros::BaseNode</scope><name>extrinsics_set</name></member>
+      <member refid="classrko__lio_1_1ros_1_1BaseNode_1a06912bbf34df92839933ade4c68586a0" prot="public" virt="non-virtual"><scope>rko_lio::ros::BaseNode</scope><name>frame_publisher</name></member>
+      <member refid="classrko__lio_1_1ros_1_1BaseNode_1a1593d0b0267fc265d9a8cc78d435c29d" prot="public" virt="non-virtual"><scope>rko_lio::ros::BaseNode</scope><name>imu_frame</name></member>
+      <member refid="classrko__lio_1_1ros_1_1BaseNode_1a5fa18b17bd57a3db3e4679504fe32e2e" prot="public" virt="non-virtual"><scope>rko_lio::ros::BaseNode</scope><name>imu_topic</name></member>
+      <member refid="classrko__lio_1_1ros_1_1BaseNode_1a032de1bdd5984d28cc6d6785b9fd89dc" prot="public" virt="non-virtual"><scope>rko_lio::ros::BaseNode</scope><name>invert_odom_tf</name></member>
+      <member refid="classrko__lio_1_1ros_1_1BaseNode_1acbf1e9c305d415f4fce37874e2b4f585" prot="public" virt="non-virtual"><scope>rko_lio::ros::BaseNode</scope><name>lidar_accel_publisher</name></member>
+      <member refid="classrko__lio_1_1ros_1_1BaseNode_1a669856bc3970c7872c78a99d78f0bc87" prot="public" virt="non-virtual"><scope>rko_lio::ros::BaseNode</scope><name>lidar_frame</name></member>
+      <member refid="classrko__lio_1_1ros_1_1BaseNode_1a14b98efbded9dfa784e0aa795f785bbf" prot="public" virt="non-virtual"><scope>rko_lio::ros::BaseNode</scope><name>lidar_topic</name></member>
+      <member refid="classrko__lio_1_1ros_1_1BaseNode_1a84e99e77440e1fab650a4358775f1a05" prot="public" virt="non-virtual"><scope>rko_lio::ros::BaseNode</scope><name>lio</name></member>
+      <member refid="classrko__lio_1_1ros_1_1BaseNode_1a065f035917e22a80aa1e18cb1b43a22e" prot="public" virt="non-virtual"><scope>rko_lio::ros::BaseNode</scope><name>local_map_mutex</name></member>
+      <member refid="classrko__lio_1_1ros_1_1BaseNode_1aebf05b589391fc4c4ca97de6acbad630" prot="public" virt="non-virtual"><scope>rko_lio::ros::BaseNode</scope><name>map_publish_thread</name></member>
+      <member refid="classrko__lio_1_1ros_1_1BaseNode_1aea83b9c5a547999ee0dc1ae096e92009" prot="public" virt="non-virtual"><scope>rko_lio::ros::BaseNode</scope><name>map_publisher</name></member>
+      <member refid="classrko__lio_1_1ros_1_1BaseNode_1a8bc20a80d8d8efcda0d1106e2aa61f30" prot="public" virt="non-virtual"><scope>rko_lio::ros::BaseNode</scope><name>map_topic</name></member>
+      <member refid="classrko__lio_1_1ros_1_1BaseNode_1a2ec7830c65011910f9dd7314a485bf5e" prot="public" virt="non-virtual"><scope>rko_lio::ros::BaseNode</scope><name>node</name></member>
+      <member refid="classrko__lio_1_1ros_1_1BaseNode_1a17feaf7d2d4590eca24d87280f77b21a" prot="public" virt="non-virtual"><scope>rko_lio::ros::BaseNode</scope><name>odom_frame</name></member>
+      <member refid="classrko__lio_1_1ros_1_1BaseNode_1a7029d4798385c83320ceb7335d6628a9" prot="public" virt="non-virtual"><scope>rko_lio::ros::BaseNode</scope><name>odom_publisher</name></member>
+      <member refid="classrko__lio_1_1ros_1_1BaseNode_1af065e60acdb927b346b2c9f3b68af504" prot="public" virt="non-virtual"><scope>rko_lio::ros::BaseNode</scope><name>odom_topic</name></member>
+      <member refid="classrko__lio_1_1ros_1_1BaseNode_1afc7aeb8eeeb14ef35e535ce74193db6f" prot="public" virt="non-virtual"><scope>rko_lio::ros::BaseNode</scope><name>operator=</name></member>
+      <member refid="classrko__lio_1_1ros_1_1BaseNode_1ab7033afa34770e24f465bbe2a73444ca" prot="public" virt="non-virtual"><scope>rko_lio::ros::BaseNode</scope><name>operator=</name></member>
+      <member refid="classrko__lio_1_1ros_1_1BaseNode_1a30875a75d450b8900c08ee0dbe11e62c" prot="public" virt="non-virtual"><scope>rko_lio::ros::BaseNode</scope><name>parse_cli_extrinsics</name></member>
+      <member refid="classrko__lio_1_1ros_1_1BaseNode_1a947c71f784d1958678f4392300ec64f2" prot="public" virt="non-virtual"><scope>rko_lio::ros::BaseNode</scope><name>process_lidar_msg</name></member>
+      <member refid="classrko__lio_1_1ros_1_1BaseNode_1af1c6cb845774b666681e470b78dafcbc" prot="public" virt="non-virtual"><scope>rko_lio::ros::BaseNode</scope><name>publish_deskewed_scan</name></member>
+      <member refid="classrko__lio_1_1ros_1_1BaseNode_1a14f5fe9f25828fe882c315ca0dd4510b" prot="public" virt="non-virtual"><scope>rko_lio::ros::BaseNode</scope><name>publish_lidar_accel</name></member>
+      <member refid="classrko__lio_1_1ros_1_1BaseNode_1abf4d6745652fb6e310dc507849cadaee" prot="public" virt="non-virtual"><scope>rko_lio::ros::BaseNode</scope><name>publish_lidar_acceleration</name></member>
+      <member refid="classrko__lio_1_1ros_1_1BaseNode_1aa382e722f5f637a06ace7b2a6de3ff2c" prot="public" virt="non-virtual"><scope>rko_lio::ros::BaseNode</scope><name>publish_lidar_outputs</name></member>
+      <member refid="classrko__lio_1_1ros_1_1BaseNode_1a28f3994bca8ca065b3196725c000b44a" prot="public" virt="non-virtual"><scope>rko_lio::ros::BaseNode</scope><name>publish_local_map</name></member>
+      <member refid="classrko__lio_1_1ros_1_1BaseNode_1a3331968d3b3174c04e5999e790dc4c4f" prot="public" virt="non-virtual"><scope>rko_lio::ros::BaseNode</scope><name>publish_map_after</name></member>
+      <member refid="classrko__lio_1_1ros_1_1BaseNode_1acdc4ef902102131dbbb350afea921b17" prot="public" virt="non-virtual"><scope>rko_lio::ros::BaseNode</scope><name>publish_map_loop</name></member>
+      <member refid="classrko__lio_1_1ros_1_1BaseNode_1a886af9f92ef9734085f99ae5e770b1cb" prot="public" virt="non-virtual"><scope>rko_lio::ros::BaseNode</scope><name>publish_odometry</name></member>
+      <member refid="classrko__lio_1_1ros_1_1BaseNode_1a404fef7df2bc45e8e080323888e7089d" prot="public" virt="non-virtual"><scope>rko_lio::ros::BaseNode</scope><name>publish_tf</name></member>
+      <member refid="classrko__lio_1_1ros_1_1BaseNode_1ae4a9c83881fcd1caa878bb2c3f823d29" prot="public" virt="non-virtual"><scope>rko_lio::ros::BaseNode</scope><name>register_scan_locked</name></member>
+      <member refid="classrko__lio_1_1ros_1_1BaseNode_1ad710a2a0a7fea2b4f7e4dd69d3c5b1d6" prot="public" virt="non-virtual"><scope>rko_lio::ros::BaseNode</scope><name>reset_count_publisher</name></member>
+      <member refid="classrko__lio_1_1ros_1_1BaseNode_1a74cca752f9a55cd88a71a97a4edc9ad1" prot="public" virt="non-virtual"><scope>rko_lio::ros::BaseNode</scope><name>reset_odometry</name></member>
+      <member refid="classrko__lio_1_1ros_1_1BaseNode_1a0e7f3a1d69b1a3e0c9260abe4cb2384b" prot="public" virt="non-virtual"><scope>rko_lio::ros::BaseNode</scope><name>reset_on_registration_error</name></member>
+      <member refid="classrko__lio_1_1ros_1_1BaseNode_1adf575671c2b74582e831e5d9a8fefe36" prot="public" virt="non-virtual"><scope>rko_lio::ros::BaseNode</scope><name>results_dir</name></member>
+      <member refid="classrko__lio_1_1ros_1_1BaseNode_1ac4aa545318868ed459b328398e5b39de" prot="public" virt="non-virtual"><scope>rko_lio::ros::BaseNode</scope><name>run_name</name></member>
+      <member refid="classrko__lio_1_1ros_1_1BaseNode_1a79af533f4aa1e9288d11ba3886abca4b" prot="public" virt="non-virtual"><scope>rko_lio::ros::BaseNode</scope><name>shutdown_handle</name></member>
+      <member refid="classrko__lio_1_1ros_1_1BaseNode_1af1793fd089d51bc4c418d7263d586562" prot="public" virt="non-virtual"><scope>rko_lio::ros::BaseNode</scope><name>tf_broadcaster</name></member>
+      <member refid="classrko__lio_1_1ros_1_1BaseNode_1a16ceefdd48a159e21f6e58ba0fef1a75" prot="public" virt="non-virtual"><scope>rko_lio::ros::BaseNode</scope><name>tf_buffer</name></member>
+      <member refid="classrko__lio_1_1ros_1_1BaseNode_1a11ff8ee46c5b3ca79d0fd9aecf2ce025" prot="public" virt="non-virtual"><scope>rko_lio::ros::BaseNode</scope><name>tf_listener</name></member>
+      <member refid="classrko__lio_1_1ros_1_1BaseNode_1a3e6bd9beb864c2d80b789f76d0022447" prot="public" virt="non-virtual"><scope>rko_lio::ros::BaseNode</scope><name>timestamp_proc_config</name></member>
+      <member refid="classrko__lio_1_1ros_1_1BaseNode_1aaa03e3f3624f707e83921ceef9487baf" prot="public" virt="non-virtual"><scope>rko_lio::ros::BaseNode</scope><name>~BaseNode</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

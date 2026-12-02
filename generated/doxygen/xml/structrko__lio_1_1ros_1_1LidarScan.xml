@@ -1,0 +1,58 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="en-US">
+  <compounddef id="structrko__lio_1_1ros_1_1LidarScan" kind="struct" language="C++" prot="public">
+    <compoundname>rko_lio::ros::LidarScan</compoundname>
+    <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structrko__lio_1_1ros_1_1LidarScan_1ab5e03b44875bf98c7210b134d55b17a1" prot="public" static="no" mutable="no">
+        <type><ref refid="structrko__lio_1_1core_1_1Timestamps" kindref="compound">core::Timestamps</ref></type>
+        <definition>core::Timestamps rko_lio::ros::LidarScan::timestamps</definition>
+        <argsstring></argsstring>
+        <name>timestamps</name>
+        <qualifiedname>rko_lio::ros::LidarScan::timestamps</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/rko_lio/rko_lio/rko_lio/ros/base_node.hpp" line="52" column="20" bodyfile="/home/runner/work/rko_lio/rko_lio/rko_lio/ros/base_node.hpp" bodystart="52" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structrko__lio_1_1ros_1_1LidarScan_1a06f350e8ad2802904408db1c04f9bda8" prot="public" static="no" mutable="no">
+        <type>core::Vector3sVector</type>
+        <definition>core::Vector3sVector rko_lio::ros::LidarScan::points</definition>
+        <argsstring></argsstring>
+        <name>points</name>
+        <qualifiedname>rko_lio::ros::LidarScan::points</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/rko_lio/rko_lio/rko_lio/ros/base_node.hpp" line="53" column="24" bodyfile="/home/runner/work/rko_lio/rko_lio/rko_lio/ros/base_node.hpp" bodystart="53" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <collaborationgraph>
+      <node id="2">
+        <label>rko_lio::core::Timestamps</label>
+        <link refid="structrko__lio_1_1core_1_1Timestamps"/>
+      </node>
+      <node id="1">
+        <label>rko_lio::ros::LidarScan</label>
+        <link refid="structrko__lio_1_1ros_1_1LidarScan"/>
+        <childnode refid="2" relation="usage">
+          <edgelabel>timestamps</edgelabel>
+        </childnode>
+      </node>
+    </collaborationgraph>
+    <location file="/home/runner/work/rko_lio/rko_lio/rko_lio/ros/base_node.hpp" line="51" column="1" bodyfile="/home/runner/work/rko_lio/rko_lio/rko_lio/ros/base_node.hpp" bodystart="51" bodyend="54"/>
+    <listofallmembers>
+      <member refid="structrko__lio_1_1ros_1_1LidarScan_1a06f350e8ad2802904408db1c04f9bda8" prot="public" virt="non-virtual"><scope>rko_lio::ros::LidarScan</scope><name>points</name></member>
+      <member refid="structrko__lio_1_1ros_1_1LidarScan_1ab5e03b44875bf98c7210b134d55b17a1" prot="public" virt="non-virtual"><scope>rko_lio::ros::LidarScan</scope><name>timestamps</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

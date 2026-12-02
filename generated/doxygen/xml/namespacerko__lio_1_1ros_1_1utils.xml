@@ -1,0 +1,462 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="en-US">
+  <compounddef id="namespacerko__lio_1_1ros_1_1utils" kind="namespace" language="C++">
+    <compoundname>rko_lio::ros::utils</compoundname>
+    <innerclass refid="structrko__lio_1_1ros_1_1utils_1_1RawScan" prot="public">rko_lio::ros::utils::RawScan</innerclass>
+    <innerclass refid="structrko__lio_1_1ros_1_1utils_1_1LidarDeserializer" prot="public">rko_lio::ros::utils::LidarDeserializer</innerclass>
+    <innerclass refid="classrko__lio_1_1ros_1_1utils_1_1BufferableBag" prot="public">rko_lio::ros::utils::BufferableBag</innerclass>
+    <innerclass refid="classrko__lio_1_1ros_1_1utils_1_1RclcppSink" prot="public">rko_lio::ros::utils::RclcppSink</innerclass>
+    <sectiondef kind="func">
+      <memberdef kind="function" id="point__cloud__read_8cpp_1a77975e01f058823f8615a43bba6396a5" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>core::Vector3sVector</type>
+        <definition>core::Vector3sVector rko_lio::ros::utils::point_cloud2_to_eigen</definition>
+        <argsstring>(const sensor_msgs::msg::PointCloud2::ConstSharedPtr &amp;msg)</argsstring>
+        <name>point_cloud2_to_eigen</name>
+        <qualifiedname>rko_lio::ros::utils::point_cloud2_to_eigen</qualifiedname>
+        <param>
+          <type>const sensor_msgs::msg::PointCloud2::ConstSharedPtr &amp;</type>
+          <declname>msg</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/rko_lio/rko_lio/rko_lio/ros/utils/point_cloud_read.cpp" line="44" column="22" bodyfile="/home/runner/work/rko_lio/rko_lio/rko_lio/ros/utils/point_cloud_read.cpp" bodystart="44" bodyend="55" declfile="/home/runner/work/rko_lio/rko_lio/rko_lio/ros/utils/point_cloud_read.hpp" declline="44" declcolumn="22"/>
+      </memberdef>
+      <memberdef kind="function" id="point__cloud__read_8cpp_1ac97c323cb1b6bab04e1f5a2766731cd8" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="structrko__lio_1_1ros_1_1utils_1_1RawScan" kindref="compound">RawScan</ref></type>
+        <definition>RawScan rko_lio::ros::utils::point_cloud2_to_eigen_with_timestamps</definition>
+        <argsstring>(const PointCloud2::ConstSharedPtr &amp;msg)</argsstring>
+        <name>point_cloud2_to_eigen_with_timestamps</name>
+        <qualifiedname>rko_lio::ros::utils::point_cloud2_to_eigen_with_timestamps</qualifiedname>
+        <param>
+          <type>const PointCloud2::ConstSharedPtr &amp;</type>
+          <declname>msg</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/rko_lio/rko_lio/rko_lio/ros/utils/point_cloud_read.cpp" line="57" column="9" bodyfile="/home/runner/work/rko_lio/rko_lio/rko_lio/ros/utils/point_cloud_read.cpp" bodystart="57" bodyend="110"/>
+      </memberdef>
+      <memberdef kind="function" id="point__cloud__read_8cpp_1a6a3226c19337ef684f4acf03e4ddc040" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>rclcpp::SubscriptionBase::SharedPtr</type>
+        <definition>rclcpp::SubscriptionBase::SharedPtr rko_lio::ros::utils::create_lidar_subscription</definition>
+        <argsstring>(const rclcpp::Node::SharedPtr &amp;node, const std::string &amp;topic, const rclcpp::QoS &amp;qos, const std::function&lt; void(const PointCloud2::ConstSharedPtr &amp;)&gt; &amp;callback)</argsstring>
+        <name>create_lidar_subscription</name>
+        <qualifiedname>rko_lio::ros::utils::create_lidar_subscription</qualifiedname>
+        <param>
+          <type>const rclcpp::Node::SharedPtr &amp;</type>
+          <declname>node</declname>
+        </param>
+        <param>
+          <type>const std::string &amp;</type>
+          <declname>topic</declname>
+        </param>
+        <param>
+          <type>const rclcpp::QoS &amp;</type>
+          <declname>qos</declname>
+        </param>
+        <param>
+          <type>const std::function&lt; void(const PointCloud2::ConstSharedPtr &amp;)&gt; &amp;</type>
+          <declname>callback</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/rko_lio/rko_lio/rko_lio/ros/utils/point_cloud_read.cpp" line="138" column="1" bodyfile="/home/runner/work/rko_lio/rko_lio/rko_lio/ros/utils/point_cloud_read.cpp" bodystart="138" bodyend="168"/>
+      </memberdef>
+      <memberdef kind="function" id="point__cloud__read_8hpp_1a77d7ba00ca1501f61934151103ed9af2" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="structrko__lio_1_1ros_1_1utils_1_1RawScan" kindref="compound">RawScan</ref></type>
+        <definition>RawScan rko_lio::ros::utils::point_cloud2_to_eigen_with_timestamps</definition>
+        <argsstring>(const sensor_msgs::msg::PointCloud2::ConstSharedPtr &amp;msg)</argsstring>
+        <name>point_cloud2_to_eigen_with_timestamps</name>
+        <qualifiedname>rko_lio::ros::utils::point_cloud2_to_eigen_with_timestamps</qualifiedname>
+        <param>
+          <type>const sensor_msgs::msg::PointCloud2::ConstSharedPtr &amp;</type>
+          <declname>msg</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/rko_lio/rko_lio/rko_lio/ros/utils/point_cloud_read.hpp" line="51" column="9" declfile="/home/runner/work/rko_lio/rko_lio/rko_lio/ros/utils/point_cloud_read.hpp" declline="51" declcolumn="9"/>
+      </memberdef>
+      <memberdef kind="function" id="point__cloud__read_8hpp_1ab01b9a44bccfd2ab4c63c5cd11bebfba" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>rclcpp::SubscriptionBase::SharedPtr</type>
+        <definition>rclcpp::SubscriptionBase::SharedPtr rko_lio::ros::utils::create_lidar_subscription</definition>
+        <argsstring>(const rclcpp::Node::SharedPtr &amp;node, const std::string &amp;topic, const rclcpp::QoS &amp;qos, const std::function&lt; void(const sensor_msgs::msg::PointCloud2::ConstSharedPtr &amp;)&gt; &amp;callback)</argsstring>
+        <name>create_lidar_subscription</name>
+        <qualifiedname>rko_lio::ros::utils::create_lidar_subscription</qualifiedname>
+        <param>
+          <type>const rclcpp::Node::SharedPtr &amp;</type>
+          <declname>node</declname>
+        </param>
+        <param>
+          <type>const std::string &amp;</type>
+          <declname>topic</declname>
+        </param>
+        <param>
+          <type>const rclcpp::QoS &amp;</type>
+          <declname>qos</declname>
+        </param>
+        <param>
+          <type>const std::function&lt; void(const sensor_msgs::msg::PointCloud2::ConstSharedPtr &amp;)&gt; &amp;</type>
+          <declname>callback</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/rko_lio/rko_lio/rko_lio/ros/utils/point_cloud_read.hpp" line="65" column="1" declfile="/home/runner/work/rko_lio/rko_lio/rko_lio/ros/utils/point_cloud_read.hpp" declline="65" declcolumn="1"/>
+      </memberdef>
+      <memberdef kind="function" id="point__cloud__write_8cpp_1abc355982206b665ccf8d223ef1a85d5f" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>PointCloud2::UniquePtr</type>
+        <definition>PointCloud2::UniquePtr rko_lio::ros::utils::eigen_to_point_cloud2</definition>
+        <argsstring>(const rko_lio::core::Vector3sVector &amp;points, const Header &amp;header)</argsstring>
+        <name>eigen_to_point_cloud2</name>
+        <qualifiedname>rko_lio::ros::utils::eigen_to_point_cloud2</qualifiedname>
+        <param>
+          <type>const rko_lio::core::Vector3sVector &amp;</type>
+          <declname>points</declname>
+        </param>
+        <param>
+          <type>const Header &amp;</type>
+          <declname>header</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/rko_lio/rko_lio/rko_lio/ros/utils/point_cloud_write.cpp" line="90" column="24" bodyfile="/home/runner/work/rko_lio/rko_lio/rko_lio/ros/utils/point_cloud_write.cpp" bodystart="90" bodyend="94"/>
+      </memberdef>
+      <memberdef kind="function" id="point__cloud__write_8cpp_1aa1afddc575785b6c7c18a028bf689ab8" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>PointCloud2::UniquePtr</type>
+        <definition>PointCloud2::UniquePtr rko_lio::ros::utils::eigen_to_point_cloud2</definition>
+        <argsstring>(const rko_lio::core::Vector3sVector &amp;points, const std::vector&lt; float &gt; &amp;intensities, const Header &amp;header)</argsstring>
+        <name>eigen_to_point_cloud2</name>
+        <qualifiedname>rko_lio::ros::utils::eigen_to_point_cloud2</qualifiedname>
+        <param>
+          <type>const rko_lio::core::Vector3sVector &amp;</type>
+          <declname>points</declname>
+        </param>
+        <param>
+          <type>const std::vector&lt; float &gt; &amp;</type>
+          <declname>intensities</declname>
+        </param>
+        <param>
+          <type>const Header &amp;</type>
+          <declname>header</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/rko_lio/rko_lio/rko_lio/ros/utils/point_cloud_write.cpp" line="96" column="24" bodyfile="/home/runner/work/rko_lio/rko_lio/rko_lio/ros/utils/point_cloud_write.cpp" bodystart="96" bodyend="107"/>
+      </memberdef>
+      <memberdef kind="function" id="point__cloud__write_8hpp_1a23726637c0f702f265b6aa8f649dc99f" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>std::unique_ptr&lt; sensor_msgs::msg::PointCloud2 &gt;</type>
+        <definition>std::unique_ptr&lt; sensor_msgs::msg::PointCloud2 &gt; rko_lio::ros::utils::eigen_to_point_cloud2</definition>
+        <argsstring>(const core::Vector3sVector &amp;points, const std_msgs::msg::Header &amp;header)</argsstring>
+        <name>eigen_to_point_cloud2</name>
+        <qualifiedname>rko_lio::ros::utils::eigen_to_point_cloud2</qualifiedname>
+        <param>
+          <type>const core::Vector3sVector &amp;</type>
+          <declname>points</declname>
+        </param>
+        <param>
+          <type>const std_msgs::msg::Header &amp;</type>
+          <declname>header</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/rko_lio/rko_lio/rko_lio/ros/utils/point_cloud_write.hpp" line="32" column="17" declfile="/home/runner/work/rko_lio/rko_lio/rko_lio/ros/utils/point_cloud_write.hpp" declline="32" declcolumn="17"/>
+      </memberdef>
+      <memberdef kind="function" id="point__cloud__write_8hpp_1abd6dfd4bba303ce3ee6e769328ba4595" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>std::unique_ptr&lt; sensor_msgs::msg::PointCloud2 &gt;</type>
+        <definition>std::unique_ptr&lt; sensor_msgs::msg::PointCloud2 &gt; rko_lio::ros::utils::eigen_to_point_cloud2</definition>
+        <argsstring>(const core::Vector3sVector &amp;points, const std::vector&lt; float &gt; &amp;intensities, const std_msgs::msg::Header &amp;header)</argsstring>
+        <name>eigen_to_point_cloud2</name>
+        <qualifiedname>rko_lio::ros::utils::eigen_to_point_cloud2</qualifiedname>
+        <param>
+          <type>const core::Vector3sVector &amp;</type>
+          <declname>points</declname>
+        </param>
+        <param>
+          <type>const std::vector&lt; float &gt; &amp;</type>
+          <declname>intensities</declname>
+        </param>
+        <param>
+          <type>const std_msgs::msg::Header &amp;</type>
+          <declname>header</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/rko_lio/rko_lio/rko_lio/ros/utils/point_cloud_write.hpp" line="36" column="17" declfile="/home/runner/work/rko_lio/rko_lio/rko_lio/ros/utils/point_cloud_write.hpp" declline="36" declcolumn="17"/>
+      </memberdef>
+      <memberdef kind="function" id="ros__vectors_8hpp_1a1ec41d7121199c6a747035f9b7ac87b6" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void rko_lio::ros::utils::eigen_vector_to_ros_xyz</definition>
+        <argsstring>(const Eigen::Vector3s &amp;vector, auto &amp;ros_vector)</argsstring>
+        <name>eigen_vector_to_ros_xyz</name>
+        <qualifiedname>rko_lio::ros::utils::eigen_vector_to_ros_xyz</qualifiedname>
+        <param>
+          <type>const Eigen::Vector3s &amp;</type>
+          <declname>vector</declname>
+        </param>
+        <param>
+          <type>auto &amp;</type>
+          <declname>ros_vector</declname>
+        </param>
+    <requiresclause>requires(decltype(ros_vector) v) { { v.x } -&gt; std::convertible_to&lt;double&gt;; { v.y } -&gt; std::convertible_to&lt;double&gt;; { v.z } -&gt; std::convertible_to&lt;double&gt;; }    </requiresclause>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/rko_lio/rko_lio/rko_lio/ros/utils/ros_vectors.hpp" line="30" column="6" bodyfile="/home/runner/work/rko_lio/rko_lio/rko_lio/ros/utils/ros_vectors.hpp" bodystart="30" bodyend="42"/>
+      </memberdef>
+      <memberdef kind="function" id="ros__vectors_8hpp_1ae723899a59eb320ecfecaf27e4a2404b" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <templateparamlist>
+          <param>
+            <type>typename T</type>
+          </param>
+        </templateparamlist>
+        <type>Eigen::Vector3s</type>
+        <definition>Eigen::Vector3s rko_lio::ros::utils::ros_xyz_to_eigen_vector</definition>
+        <argsstring>(const T &amp;ros_vector)</argsstring>
+        <name>ros_xyz_to_eigen_vector</name>
+        <qualifiedname>rko_lio::ros::utils::ros_xyz_to_eigen_vector</qualifiedname>
+        <param>
+          <type>const T &amp;</type>
+          <declname>ros_vector</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/rko_lio/rko_lio/rko_lio/ros/utils/ros_vectors.hpp" line="45" column="17" bodyfile="/home/runner/work/rko_lio/rko_lio/rko_lio/ros/utils/ros_vectors.hpp" bodystart="45" bodyend="47"/>
+      </memberdef>
+      <memberdef kind="function" id="rosbag_8hpp_1af6596623fa5d51846ffc887017cce914" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <templateparamlist>
+          <param>
+            <type>typename T</type>
+          </param>
+        </templateparamlist>
+        <type>std::shared_ptr&lt; T &gt;</type>
+        <definition>std::shared_ptr&lt; T &gt; rko_lio::ros::utils::deserialize</definition>
+        <argsstring>(const rclcpp::SerializedMessage &amp;serialized_msg)</argsstring>
+        <name>deserialize</name>
+        <qualifiedname>rko_lio::ros::utils::deserialize</qualifiedname>
+        <param>
+          <type>const rclcpp::SerializedMessage &amp;</type>
+          <declname>serialized_msg</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/rko_lio/rko_lio/rko_lio/ros/utils/rosbag.hpp" line="45" column="17" bodyfile="/home/runner/work/rko_lio/rko_lio/rko_lio/ros/utils/rosbag.hpp" bodystart="45" bodyend="49"/>
+      </memberdef>
+      <memberdef kind="function" id="time_8hpp_1ac8836828d9bdda7dadc9f125f03b2154" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>std::chrono::nanoseconds</type>
+        <definition>std::chrono::nanoseconds rko_lio::ros::utils::to_ns</definition>
+        <argsstring>(const builtin_interfaces::msg::Time &amp;stamp)</argsstring>
+        <name>to_ns</name>
+        <qualifiedname>rko_lio::ros::utils::to_ns</qualifiedname>
+        <param>
+          <type>const builtin_interfaces::msg::Time &amp;</type>
+          <declname>stamp</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/rko_lio/rko_lio/rko_lio/ros/utils/time.hpp" line="31" column="33" bodyfile="/home/runner/work/rko_lio/rko_lio/rko_lio/ros/utils/time.hpp" bodystart="31" bodyend="33"/>
+      </memberdef>
+      <memberdef kind="function" id="time_8hpp_1a77db31ee58500b510902643bd9f7bc97" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>std::chrono::nanoseconds</type>
+        <definition>std::chrono::nanoseconds rko_lio::ros::utils::to_ns</definition>
+        <argsstring>(const rclcpp::Time &amp;time)</argsstring>
+        <name>to_ns</name>
+        <qualifiedname>rko_lio::ros::utils::to_ns</qualifiedname>
+        <param>
+          <type>const rclcpp::Time &amp;</type>
+          <declname>time</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/rko_lio/rko_lio/rko_lio/ros/utils/time.hpp" line="35" column="33" bodyfile="/home/runner/work/rko_lio/rko_lio/rko_lio/ros/utils/time.hpp" bodystart="35" bodyend="35"/>
+      </memberdef>
+      <memberdef kind="function" id="time_8hpp_1ac0334fa598ca2d1a236b10d23db3ff0f" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>builtin_interfaces::msg::Time</type>
+        <definition>builtin_interfaces::msg::Time rko_lio::ros::utils::to_ros_time</definition>
+        <argsstring>(std::chrono::nanoseconds time)</argsstring>
+        <name>to_ros_time</name>
+        <qualifiedname>rko_lio::ros::utils::to_ros_time</qualifiedname>
+        <param>
+          <type>std::chrono::nanoseconds</type>
+          <declname>time</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/rko_lio/rko_lio/rko_lio/ros/utils/time.hpp" line="37" column="38" bodyfile="/home/runner/work/rko_lio/rko_lio/rko_lio/ros/utils/time.hpp" bodystart="37" bodyend="37"/>
+      </memberdef>
+      <memberdef kind="function" id="transforms_8hpp_1ad40c8be2cfc0464444d314d94088e723" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>geometry_msgs::msg::Pose</type>
+        <definition>geometry_msgs::msg::Pose rko_lio::ros::utils::sophus_to_pose</definition>
+        <argsstring>(const Sophus::SE3s &amp;T)</argsstring>
+        <name>sophus_to_pose</name>
+        <qualifiedname>rko_lio::ros::utils::sophus_to_pose</qualifiedname>
+        <param>
+          <type>const Sophus::SE3s &amp;</type>
+          <declname>T</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/rko_lio/rko_lio/rko_lio/ros/utils/transforms.hpp" line="44" column="33" bodyfile="/home/runner/work/rko_lio/rko_lio/rko_lio/ros/utils/transforms.hpp" bodystart="44" bodyend="57"/>
+      </memberdef>
+      <memberdef kind="function" id="transforms_8hpp_1ad3812e51b74a4b693e5a2f02c01b9bdb" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>geometry_msgs::msg::Transform</type>
+        <definition>geometry_msgs::msg::Transform rko_lio::ros::utils::sophus_to_transform</definition>
+        <argsstring>(const Sophus::SE3s &amp;T)</argsstring>
+        <name>sophus_to_transform</name>
+        <qualifiedname>rko_lio::ros::utils::sophus_to_transform</qualifiedname>
+        <param>
+          <type>const Sophus::SE3s &amp;</type>
+          <declname>T</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/rko_lio/rko_lio/rko_lio/ros/utils/transforms.hpp" line="59" column="38" bodyfile="/home/runner/work/rko_lio/rko_lio/rko_lio/ros/utils/transforms.hpp" bodystart="59" bodyend="72"/>
+      </memberdef>
+      <memberdef kind="function" id="transforms_8hpp_1a58cdd22e9dad87455b7bc02f654031c3" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>Sophus::SE3s</type>
+        <definition>Sophus::SE3s rko_lio::ros::utils::transform_to_sophus</definition>
+        <argsstring>(const geometry_msgs::msg::TransformStamped &amp;transform)</argsstring>
+        <name>transform_to_sophus</name>
+        <qualifiedname>rko_lio::ros::utils::transform_to_sophus</qualifiedname>
+        <param>
+          <type>const geometry_msgs::msg::TransformStamped &amp;</type>
+          <declname>transform</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/rko_lio/rko_lio/rko_lio/ros/utils/transforms.hpp" line="74" column="21" bodyfile="/home/runner/work/rko_lio/rko_lio/rko_lio/ros/utils/transforms.hpp" bodystart="74" bodyend="78"/>
+      </memberdef>
+      <memberdef kind="function" id="transforms_8hpp_1aaff2952ef473cbf8a09f6ee3954ab078" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>Sophus::SE3s</type>
+        <definition>Sophus::SE3s rko_lio::ros::utils::to_se3</definition>
+        <argsstring>(const std::vector&lt; double &gt; &amp;quat_xyzw_xyz)</argsstring>
+        <name>to_se3</name>
+        <qualifiedname>rko_lio::ros::utils::to_se3</qualifiedname>
+        <param>
+          <type>const std::vector&lt; double &gt; &amp;</type>
+          <declname>quat_xyzw_xyz</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/rko_lio/rko_lio/rko_lio/ros/utils/transforms.hpp" line="81" column="21" bodyfile="/home/runner/work/rko_lio/rko_lio/rko_lio/ros/utils/transforms.hpp" bodystart="81" bodyend="92"/>
+      </memberdef>
+      <memberdef kind="function" id="transforms_8hpp_1ac35957a865541c33d4fbc1f59b6ae40e" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>std::optional&lt; Sophus::SE3s &gt;</type>
+        <definition>std::optional&lt; Sophus::SE3s &gt; rko_lio::ros::utils::get_transform</definition>
+        <argsstring>(const std::shared_ptr&lt; tf2_ros::Buffer &gt; &amp;tf_buffer, const std::string &amp;from_frame, const std::string &amp;to_frame, const std::chrono::nanoseconds time, const std::chrono::nanoseconds timeout=std::chrono::nanoseconds(0), const bool warn_when_unavailable=true)</argsstring>
+        <name>get_transform</name>
+        <qualifiedname>rko_lio::ros::utils::get_transform</qualifiedname>
+        <param>
+          <type>const std::shared_ptr&lt; tf2_ros::Buffer &gt; &amp;</type>
+          <declname>tf_buffer</declname>
+        </param>
+        <param>
+          <type>const std::string &amp;</type>
+          <declname>from_frame</declname>
+        </param>
+        <param>
+          <type>const std::string &amp;</type>
+          <declname>to_frame</declname>
+        </param>
+        <param>
+          <type>const std::chrono::nanoseconds</type>
+          <declname>time</declname>
+        </param>
+        <param>
+          <type>const std::chrono::nanoseconds</type>
+          <declname>timeout</declname>
+          <defval>std::chrono::nanoseconds(0)</defval>
+        </param>
+        <param>
+          <type>const bool</type>
+          <declname>warn_when_unavailable</declname>
+          <defval>true</defval>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/rko_lio/rko_lio/rko_lio/ros/utils/transforms.hpp" line="94" column="22" bodyfile="/home/runner/work/rko_lio/rko_lio/rko_lio/ros/utils/transforms.hpp" bodystart="94" bodyend="130"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="/home/runner/work/rko_lio/rko_lio/rko_lio/ros/utils/point_cloud_read.cpp" line="39" column="1"/>
+  </compounddef>
+</doxygen>

@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+
+<html lang="en" data-content_root="../">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>Class BufferableBag &#8212; RKO-LIO: Lidar-inertial odometry without sensor-specific modeling</title>
+    <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=5ecbeea2" />
+    <link rel="stylesheet" type="text/css" href="../_static/basic.css?v=b08954a9" />
+    <link rel="stylesheet" type="text/css" href="../_static/alabaster.css?v=f6a572b4" />
+    <link rel="stylesheet" type="text/css" href="../_static/collapsible-lists/css/tree_view.css?v=a885cde7" />
+    <link rel="stylesheet" type="text/css" href="../_static/custom.css?v=adc50415" />
+    <script src="../_static/documentation_options.js?v=5bfaad31"></script>
+    <script src="../_static/doctools.js?v=fd6eb6e6"></script>
+    <script src="../_static/sphinx_highlight.js?v=6ffebe34"></script>
+    <script src="../_static/collapsible-lists/js/CollapsibleLists.compressed.js?v=73120307"></script>
+    <script src="../_static/collapsible-lists/js/apply-collapsible-lists.js?v=660e4f45"></script>
+    <link rel="index" title="Index" href="../genindex.html" />
+    <link rel="search" title="Search" href="../search.html" />
+    <link rel="next" title="Class RclcppSink" href="classrko__lio_1_1ros_1_1utils_1_1RclcppSink.html" />
+    <link rel="prev" title="Class ThreadedNode" href="classrko__lio_1_1ros_1_1ThreadedNode.html" />
+   
+  <link rel="stylesheet" href="../_static/custom.css" type="text/css" />
+  
+
+  
+  
+
+  </head><body>
+  <div class="document">
+    
+      <div class="sphinxsidebar" role="navigation" aria-label="Main">
+        <div class="sphinxsidebarwrapper">
+<h1 class="logo"><a href="../index.html">RKO-LIO</a></h1>
+
+
+
+<p class="blurb">Lidar-inertial odometry</p>
+
+
+
+
+<p>
+<iframe src="https://ghbtns.com/github-btn.html?user=PRBonn&repo=rko_lio&type=star&count=true&size=large&v=2"
+  allowtransparency="true" frameborder="0" scrolling="0" width="200px" height="35px"></iframe>
+</p>
+
+
+
+
+
+
+<search id="searchbox" style="display: none" role="search">
+    <div class="searchformwrapper">
+    <form class="search" action="../search.html" method="get">
+      <input type="text" name="q" aria-labelledby="searchlabel" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" placeholder="Search"/>
+      <input type="submit" value="Go" />
+    </form>
+    </div>
+</search>
+<script>document.getElementById('searchbox').style.display = "block"</script><h3>Navigation</h3>
+<p class="caption" role="heading"><span class="caption-text">Contents:</span></p>
+<ul class="current">
+<li class="toctree-l1"><a class="reference internal" href="../pages/quickstart.html">Quickstart</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../pages/data.html">Data</a></li>
+<li class="toctree-l1 current"><a class="reference internal" href="../pages/ros.html">ROS</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../pages/python.html">Python</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../pages/config.html">Configuring rko_lio</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../pages/changelog_literal.html">Changelog</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../__LICENSE.html">License</a></li>
+</ul>
+
+
+<hr />
+<ul>
+    
+    <li class="toctree-l1"><a href="https://index.ros.org/p/rko_lio/">ROS Index</a></li>
+    
+    <li class="toctree-l1"><a href="https://pypi.org/project/rko-lio/">PyPI</a></li>
+    
+    <li class="toctree-l1"><a href="https://github.com/PRBonn/rko_lio">GitHub</a></li>
+    
+</ul>
+
+        </div>
+      </div>
+      <div class="documentwrapper">
+        <div class="bodywrapper">
+          
+
+          <div class="body" role="main">
+            
+  <section id="class-bufferablebag">
+<span id="exhale-class-classrko-lio-1-1ros-1-1utils-1-1bufferablebag"></span><h1>Class BufferableBag<a class="headerlink" href="#class-bufferablebag" title="Link to this heading">¶</a></h1>
+<ul class="simple">
+<li><p>Defined in <a class="reference internal" href="file__home_runner_work_rko_lio_rko_lio_rko_lio_ros_utils_rosbag.hpp.html#file-home-runner-work-rko-lio-rko-lio-rko-lio-ros-utils-rosbag-hpp"><span class="std std-ref">File rosbag.hpp</span></a></p></li>
+</ul>
+<section id="class-documentation">
+<h2>Class Documentation<a class="headerlink" href="#class-documentation" title="Link to this heading">¶</a></h2>
+<dl class="cpp class">
+<dt class="sig sig-object cpp" id="_CPPv4N7rko_lio3ros5utils13BufferableBagE">
+<span id="_CPPv3N7rko_lio3ros5utils13BufferableBagE"></span><span id="_CPPv2N7rko_lio3ros5utils13BufferableBagE"></span><span id="rko_lio::ros::utils::BufferableBag"></span><span class="target" id="classrko__lio_1_1ros_1_1utils_1_1BufferableBag"></span><span class="k"><span class="pre">class</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">BufferableBag</span></span></span><a class="headerlink" href="#_CPPv4N7rko_lio3ros5utils13BufferableBagE" title="Link to this definition">¶</a><br /></dt>
+<dd><div class="breathe-sectiondef docutils container">
+<p class="breathe-sectiondef-title rubric" id="breathe-section-title-public-functions">Public Functions</p>
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4N7rko_lio3ros5utils13BufferableBag13BufferableBagERKNSt6stringERKNSt6vectorINSt6stringEEENSt10shared_ptrIN3tf210BufferCoreEEEKN3tf28DurationEKNSt6chrono7secondsEKb">
+<span id="_CPPv3N7rko_lio3ros5utils13BufferableBag13BufferableBagERKNSt6stringERKNSt6vectorINSt6stringEEENSt10shared_ptrIN3tf210BufferCoreEEEKN3tf28DurationEKNSt6chrono7secondsEKb"></span><span id="_CPPv2N7rko_lio3ros5utils13BufferableBag13BufferableBagERKNSt6stringERKNSt6vectorINSt6stringEEENSt10shared_ptrIN3tf210BufferCoreEEEKN3tf28DurationEKNSt6chrono7secondsEKb"></span><span id="rko_lio::ros::utils::BufferableBag::BufferableBag__ssCR.std::vector:ss:CR.std::shared_ptr:tf2::BufferCore:.tf2::DurationC.std::chrono::secondsC.bC"></span><span class="target" id="classrko__lio_1_1ros_1_1utils_1_1BufferableBag_1a020669f82be9ba6afacf59fac90e1412"></span><span class="sig-name descname"><span class="n"><span class="pre">BufferableBag</span></span></span><span class="sig-paren">(</span><span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">bag_path</span></span>, <span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">vector</span></span><span class="p"><span class="pre">&lt;</span></span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="p"><span class="pre">&gt;</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">topics</span></span>, <span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">shared_ptr</span></span><span class="p"><span class="pre">&lt;</span></span><span class="n"><span class="pre">tf2</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">BufferCore</span></span><span class="p"><span class="pre">&gt;</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">tf_buffer</span></span>, <span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">tf2</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">Duration</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">skip_from_start</span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="n"><span class="pre">tf2</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">durationFromSec</span></span><span class="p"><span class="pre">(</span></span><span class="m"><span class="pre">0.0</span></span><span class="p"><span class="pre">)</span></span>, <span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">chrono</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">seconds</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">buffer_size</span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">chrono</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">seconds</span></span><span class="p"><span class="pre">(</span></span><span class="m"><span class="pre">1</span></span><span class="p"><span class="pre">)</span></span>, <span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="kt"><span class="pre">bool</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">ingest_dynamic_tf</span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="k"><span class="pre">true</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N7rko_lio3ros5utils13BufferableBag13BufferableBagERKNSt6stringERKNSt6vectorINSt6stringEEENSt10shared_ptrIN3tf210BufferCoreEEEKN3tf28DurationEKNSt6chrono7secondsEKb" title="Link to this definition">¶</a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4NK7rko_lio3ros5utils13BufferableBag13message_countEv">
+<span id="_CPPv3NK7rko_lio3ros5utils13BufferableBag13message_countEv"></span><span id="_CPPv2NK7rko_lio3ros5utils13BufferableBag13message_countEv"></span><span id="rko_lio::ros::utils::BufferableBag::message_countC"></span><span class="target" id="classrko__lio_1_1ros_1_1utils_1_1BufferableBag_1ac3a399562a403b1635a637d7782cb876"></span><span class="n"><span class="pre">size_t</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">message_count</span></span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><span class="w"> </span><span class="k"><span class="pre">const</span></span><a class="headerlink" href="#_CPPv4NK7rko_lio3ros5utils13BufferableBag13message_countEv" title="Link to this definition">¶</a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4NK7rko_lio3ros5utils13BufferableBag10topic_typeERKNSt6stringE">
+<span id="_CPPv3NK7rko_lio3ros5utils13BufferableBag10topic_typeERKNSt6stringE"></span><span id="_CPPv2NK7rko_lio3ros5utils13BufferableBag10topic_typeERKNSt6stringE"></span><span id="rko_lio::ros::utils::BufferableBag::topic_type__ssCRC"></span><span class="target" id="classrko__lio_1_1ros_1_1utils_1_1BufferableBag_1a741715b930eb62d75a7a75f4d698f7ce"></span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">topic_type</span></span></span><span class="sig-paren">(</span><span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">topic</span></span><span class="sig-paren">)</span><span class="w"> </span><span class="k"><span class="pre">const</span></span><a class="headerlink" href="#_CPPv4NK7rko_lio3ros5utils13BufferableBag10topic_typeERKNSt6stringE" title="Link to this definition">¶</a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4N7rko_lio3ros5utils13BufferableBag14BufferMessagesEv">
+<span id="_CPPv3N7rko_lio3ros5utils13BufferableBag14BufferMessagesEv"></span><span id="_CPPv2N7rko_lio3ros5utils13BufferableBag14BufferMessagesEv"></span><span id="rko_lio::ros::utils::BufferableBag::BufferMessages"></span><span class="target" id="classrko__lio_1_1ros_1_1utils_1_1BufferableBag_1af7576b488166fddaa1ab0fdb1dc0e4fe"></span><span class="kt"><span class="pre">void</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">BufferMessages</span></span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N7rko_lio3ros5utils13BufferableBag14BufferMessagesEv" title="Link to this definition">¶</a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4N7rko_lio3ros5utils13BufferableBag14PopNextMessageEv">
+<span id="_CPPv3N7rko_lio3ros5utils13BufferableBag14PopNextMessageEv"></span><span id="_CPPv2N7rko_lio3ros5utils13BufferableBag14PopNextMessageEv"></span><span id="rko_lio::ros::utils::BufferableBag::PopNextMessage"></span><span class="target" id="classrko__lio_1_1ros_1_1utils_1_1BufferableBag_1a3c912f950a8411715d2194b6cbe04866"></span><span class="n"><span class="pre">rosbag2_storage</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">SerializedBagMessage</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">PopNextMessage</span></span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N7rko_lio3ros5utils13BufferableBag14PopNextMessageEv" title="Link to this definition">¶</a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4NK7rko_lio3ros5utils13BufferableBag8finishedEv">
+<span id="_CPPv3NK7rko_lio3ros5utils13BufferableBag8finishedEv"></span><span id="_CPPv2NK7rko_lio3ros5utils13BufferableBag8finishedEv"></span><span id="rko_lio::ros::utils::BufferableBag::finishedC"></span><span class="target" id="classrko__lio_1_1ros_1_1utils_1_1BufferableBag_1a67df53ba64b89ba36905b177a7ab2463"></span><span class="kt"><span class="pre">bool</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">finished</span></span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><span class="w"> </span><span class="k"><span class="pre">const</span></span><a class="headerlink" href="#_CPPv4NK7rko_lio3ros5utils13BufferableBag8finishedEv" title="Link to this definition">¶</a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4NK7rko_lio3ros5utils13BufferableBag5closeEv">
+<span id="_CPPv3NK7rko_lio3ros5utils13BufferableBag5closeEv"></span><span id="_CPPv2NK7rko_lio3ros5utils13BufferableBag5closeEv"></span><span id="rko_lio::ros::utils::BufferableBag::closeC"></span><span class="target" id="classrko__lio_1_1ros_1_1utils_1_1BufferableBag_1a7498145b5a13543c1f920f416034f970"></span><span class="kt"><span class="pre">void</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">close</span></span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><span class="w"> </span><span class="k"><span class="pre">const</span></span><a class="headerlink" href="#_CPPv4NK7rko_lio3ros5utils13BufferableBag5closeEv" title="Link to this definition">¶</a><br /></dt>
+<dd></dd></dl>
+
+</div>
+</dd></dl>
+
+</section>
+</section>
+
+
+          </div>
+              <div class="related bottom">
+                &nbsp;
+  <nav id="rellinks">
+    <ul>
+        <li>
+          &larr;
+          <a href="classrko__lio_1_1ros_1_1ThreadedNode.html" title="Previous document">Class ThreadedNode</a>
+        </li>
+        <li>
+          <a href="classrko__lio_1_1ros_1_1utils_1_1RclcppSink.html" title="Next document">Class RclcppSink</a>
+          &rarr;
+        </li>
+    </ul>
+  </nav>
+              </div>
+          
+        </div>
+      </div>
+    <div class="clearer"></div>
+  </div>
+    <div class="footer">
+      &#169;2026 Meher Malladi.
+      
+      |
+      Powered by <a href="https://www.sphinx-doc.org/">Sphinx 9.2.0</a>
+      &amp; <a href="https://alabaster.readthedocs.io">Alabaster 1.0.0</a>
+      
+      |
+      <a href="../_sources/generated/classrko__lio_1_1ros_1_1utils_1_1BufferableBag.rst.txt"
+          rel="nofollow">Page source</a>
+    </div>
+
+    
+
+    
+  </body>
+</html>

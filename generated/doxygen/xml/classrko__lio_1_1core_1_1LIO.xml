@@ -1,0 +1,569 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="en-US">
+  <compounddef id="classrko__lio_1_1core_1_1LIO" kind="class" language="C++" prot="public">
+    <compoundname>rko_lio::core::LIO</compoundname>
+    <includes refid="lio_8hpp" local="no">lio.hpp</includes>
+    <innerclass refid="structrko__lio_1_1core_1_1LIO_1_1Config" prot="public">rko_lio::core::LIO::Config</innerclass>
+    <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="classrko__lio_1_1core_1_1LIO_1a1f4be69c50c49c4290265d8ad6058a66" prot="public" static="no" mutable="no">
+        <type><ref refid="structrko__lio_1_1core_1_1LIO_1_1Config" kindref="compound">Config</ref></type>
+        <definition>Config rko_lio::core::LIO::config</definition>
+        <argsstring></argsstring>
+        <name>config</name>
+        <qualifiedname>rko_lio::core::LIO::config</qualifiedname>
+        <briefdescription>
+<para>Configuration parameters. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/rko_lio/rko_lio/rko_lio/core/lio.hpp" line="84" column="10" bodyfile="/home/runner/work/rko_lio/rko_lio/rko_lio/core/lio.hpp" bodystart="84" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classrko__lio_1_1core_1_1LIO_1a30d4d61c9e0261e0e07bb3aff06710c8" prot="public" static="no" mutable="no">
+        <type><ref refid="classrko__lio_1_1core_1_1VoxelHashMap" kindref="compound">VoxelHashMap</ref></type>
+        <definition>VoxelHashMap rko_lio::core::LIO::map</definition>
+        <argsstring></argsstring>
+        <name>map</name>
+        <qualifiedname>rko_lio::core::LIO::map</qualifiedname>
+        <briefdescription>
+<para>Local map. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/rko_lio/rko_lio/rko_lio/core/lio.hpp" line="87" column="16" bodyfile="/home/runner/work/rko_lio/rko_lio/rko_lio/core/lio.hpp" bodystart="87" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classrko__lio_1_1core_1_1LIO_1ac02d8c6dce57bab05b7e1285ee23efd5" prot="public" static="no" mutable="no">
+        <type>tbb::task_arena</type>
+        <definition>tbb::task_arena rko_lio::core::LIO::arena</definition>
+        <argsstring></argsstring>
+        <name>arena</name>
+        <qualifiedname>rko_lio::core::LIO::arena</qualifiedname>
+        <briefdescription>
+<para>Bounds ICP parallelism to max_num_threads without touching any other TBB user in the process. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/rko_lio/rko_lio/rko_lio/core/lio.hpp" line="90" column="19" bodyfile="/home/runner/work/rko_lio/rko_lio/rko_lio/core/lio.hpp" bodystart="90" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classrko__lio_1_1core_1_1LIO_1a6b081409691284a8344fa25b573f0467" prot="public" static="no" mutable="no">
+        <type><ref refid="structrko__lio_1_1core_1_1State" kindref="compound">State</ref></type>
+        <definition>State rko_lio::core::LIO::lidar_state</definition>
+        <argsstring></argsstring>
+        <name>lidar_state</name>
+        <qualifiedname>rko_lio::core::LIO::lidar_state</qualifiedname>
+        <briefdescription>
+<para>Current LiDAR state estimate. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/rko_lio/rko_lio/rko_lio/core/lio.hpp" line="93" column="9" bodyfile="/home/runner/work/rko_lio/rko_lio/rko_lio/core/lio.hpp" bodystart="93" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classrko__lio_1_1core_1_1LIO_1aedab30ea81941b951314113cd9d3166a" prot="public" static="no" mutable="no">
+        <type><ref refid="structrko__lio_1_1core_1_1ImuBias" kindref="compound">ImuBias</ref></type>
+        <definition>ImuBias rko_lio::core::LIO::imu_bias</definition>
+        <argsstring></argsstring>
+        <name>imu_bias</name>
+        <qualifiedname>rko_lio::core::LIO::imu_bias</qualifiedname>
+        <briefdescription>
+<para>IMU bias estimates when initialization is enabled. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/rko_lio/rko_lio/rko_lio/core/lio.hpp" line="96" column="11" bodyfile="/home/runner/work/rko_lio/rko_lio/rko_lio/core/lio.hpp" bodystart="96" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classrko__lio_1_1core_1_1LIO_1acaef58557031dd11624aea7cc84e0c2e" prot="public" static="no" mutable="no">
+        <type>Eigen::Vector3s</type>
+        <definition>Eigen::Vector3s rko_lio::core::LIO::mean_body_acceleration</definition>
+        <argsstring></argsstring>
+        <name>mean_body_acceleration</name>
+        <qualifiedname>rko_lio::core::LIO::mean_body_acceleration</qualifiedname>
+        <initializer>= Eigen::Vector3s::Zero()</initializer>
+        <briefdescription>
+<para>Mean body acceleration estimate. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/rko_lio/rko_lio/rko_lio/core/lio.hpp" line="99" column="19" bodyfile="/home/runner/work/rko_lio/rko_lio/rko_lio/core/lio.hpp" bodystart="99" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classrko__lio_1_1core_1_1LIO_1a81ef741f00c23279b2f1dcf08cc20e29" prot="public" static="no" mutable="no">
+        <type>Eigen::Matrix3s</type>
+        <definition>Eigen::Matrix3s rko_lio::core::LIO::body_acceleration_covariance</definition>
+        <argsstring></argsstring>
+        <name>body_acceleration_covariance</name>
+        <qualifiedname>rko_lio::core::LIO::body_acceleration_covariance</qualifiedname>
+        <initializer>= Eigen::Matrix3s::Identity()</initializer>
+        <briefdescription>
+<para>Covariance of body acceleration estimate. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/rko_lio/rko_lio/rko_lio/core/lio.hpp" line="102" column="19" bodyfile="/home/runner/work/rko_lio/rko_lio/rko_lio/core/lio.hpp" bodystart="102" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classrko__lio_1_1core_1_1LIO_1a9b89efdfdcc0ab01ef3fd6caaadb69d2" prot="public" static="no" mutable="no">
+        <type><ref refid="structrko__lio_1_1core_1_1IntervalStats" kindref="compound">IntervalStats</ref></type>
+        <definition>IntervalStats rko_lio::core::LIO::interval_stats</definition>
+        <argsstring></argsstring>
+        <name>interval_stats</name>
+        <qualifiedname>rko_lio::core::LIO::interval_stats</qualifiedname>
+        <briefdescription>
+<para>IMU measurement statistics since last LiDAR frame. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/rko_lio/rko_lio/rko_lio/core/lio.hpp" line="105" column="17" bodyfile="/home/runner/work/rko_lio/rko_lio/rko_lio/core/lio.hpp" bodystart="105" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classrko__lio_1_1core_1_1LIO_1ade4c3c3fdebb0625fcc1091c737b73d9" prot="public" static="no" mutable="no">
+        <type>std::size_t</type>
+        <definition>std::size_t rko_lio::core::LIO::reset_count</definition>
+        <argsstring></argsstring>
+        <name>reset_count</name>
+        <qualifiedname>rko_lio::core::LIO::reset_count</qualifiedname>
+        <initializer>= 0</initializer>
+        <briefdescription>
+<para>How many times <computeroutput>reset()</computeroutput> has been called. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/rko_lio/rko_lio/rko_lio/core/lio.hpp" line="108" column="15" bodyfile="/home/runner/work/rko_lio/rko_lio/rko_lio/core/lio.hpp" bodystart="108" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classrko__lio_1_1core_1_1LIO_1abbe45d6d4a850ff4f05ee3653e55d431" prot="public" static="no" mutable="no">
+        <type>std::vector&lt; std::pair&lt; Nsec, Sophus::SE3s &gt; &gt;</type>
+        <definition>std::vector&lt;std::pair&lt;Nsec, Sophus::SE3s&gt; &gt; rko_lio::core::LIO::poses_with_timestamps</definition>
+        <argsstring></argsstring>
+        <name>poses_with_timestamps</name>
+        <qualifiedname>rko_lio::core::LIO::poses_with_timestamps</qualifiedname>
+        <briefdescription>
+<para>Sequence of registered scan poses with corresponding timestamps. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/rko_lio/rko_lio/rko_lio/core/lio.hpp" line="149" column="15" bodyfile="/home/runner/work/rko_lio/rko_lio/rko_lio/core/lio.hpp" bodystart="149" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classrko__lio_1_1core_1_1LIO_1a582d6fd74013b8c85784326bc45fb7c0" prot="public" static="no" mutable="no">
+        <type><ref refid="structrko__lio_1_1core_1_1State" kindref="compound">State</ref></type>
+        <definition>State rko_lio::core::LIO::imu_state</definition>
+        <argsstring></argsstring>
+        <name>imu_state</name>
+        <qualifiedname>rko_lio::core::LIO::imu_state</qualifiedname>
+        <briefdescription>
+<para>Base-frame state propagated from IMU measurements. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>Runs ahead of <computeroutput><ref refid="classrko__lio_1_1core_1_1LIO_1a6b081409691284a8344fa25b573f0467" kindref="member">lidar_state</ref></computeroutput> between scans; reset to the optimized lidar pose after each successful registration. Used for gravity compensation and for publishing IMU-rate odometry from the ROS wrapper. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/rko_lio/rko_lio/rko_lio/core/lio.hpp" line="155" column="9" bodyfile="/home/runner/work/rko_lio/rko_lio/rko_lio/core/lio.hpp" bodystart="155" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="private-attrib">
+      <memberdef kind="variable" id="classrko__lio_1_1core_1_1LIO_1a24f43f1b454e20bf72200a644415c026" prot="private" static="no" mutable="no">
+        <type>bool</type>
+        <definition>bool rko_lio::core::LIO::initialized_</definition>
+        <argsstring></argsstring>
+        <name>initialized_</name>
+        <qualifiedname>rko_lio::core::LIO::initialized_</qualifiedname>
+        <initializer>= false</initializer>
+        <briefdescription>
+<para>True if odometry initialization has been completed. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/rko_lio/rko_lio/rko_lio/core/lio.hpp" line="171" column="8" bodyfile="/home/runner/work/rko_lio/rko_lio/rko_lio/core/lio.hpp" bodystart="171" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classrko__lio_1_1core_1_1LIO_1ae5dee26026a73e83bd9716cad79cd0e3" prot="private" static="no" mutable="no">
+        <type>Nsec</type>
+        <definition>Nsec rko_lio::core::LIO::last_real_imu_time_</definition>
+        <argsstring></argsstring>
+        <name>last_real_imu_time_</name>
+        <qualifiedname>rko_lio::core::LIO::last_real_imu_time_</qualifiedname>
+        <initializer>{0}</initializer>
+        <briefdescription>
+<para>Timestamp of the most recent real IMU measurement. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/rko_lio/rko_lio/rko_lio/core/lio.hpp" line="174" column="8" bodyfile="/home/runner/work/rko_lio/rko_lio/rko_lio/core/lio.hpp" bodystart="174" bodyend="174"/>
+      </memberdef>
+      <memberdef kind="variable" id="classrko__lio_1_1core_1_1LIO_1a97e6e37aa7c9352b27913b774be9aea6" prot="private" static="no" mutable="no">
+        <type>Eigen::Vector3s</type>
+        <definition>Eigen::Vector3s rko_lio::core::LIO::last_real_base_imu_ang_vel_</definition>
+        <argsstring></argsstring>
+        <name>last_real_base_imu_ang_vel_</name>
+        <qualifiedname>rko_lio::core::LIO::last_real_base_imu_ang_vel_</qualifiedname>
+        <initializer>= Eigen::Vector3s::Zero()</initializer>
+        <briefdescription>
+<para>Angular velocity of last true IMU measurement expressed in base frame. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/rko_lio/rko_lio/rko_lio/core/lio.hpp" line="177" column="19" bodyfile="/home/runner/work/rko_lio/rko_lio/rko_lio/core/lio.hpp" bodystart="177" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="classrko__lio_1_1core_1_1LIO_1a27bdff7e57866bd6429e81d8f7d74ed8" prot="public" static="no" const="no" explicit="yes" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>rko_lio::core::LIO::LIO</definition>
+        <argsstring>(const Config &amp;config_)</argsstring>
+        <name>LIO</name>
+        <qualifiedname>rko_lio::core::LIO::LIO</qualifiedname>
+        <param>
+          <type>const <ref refid="structrko__lio_1_1core_1_1LIO_1_1Config" kindref="compound">Config</ref> &amp;</type>
+          <declname>config_</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/rko_lio/rko_lio/rko_lio/core/lio.hpp" line="110" column="12" bodyfile="/home/runner/work/rko_lio/rko_lio/rko_lio/core/lio.cpp" bodystart="251" bodyend="254"/>
+      </memberdef>
+      <memberdef kind="function" id="classrko__lio_1_1core_1_1LIO_1a34139c65d35e7929125788bdafd0470c" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void rko_lio::core::LIO::add_imu_measurement</definition>
+        <argsstring>(const ImuControl &amp;base_imu)</argsstring>
+        <name>add_imu_measurement</name>
+        <qualifiedname>rko_lio::core::LIO::add_imu_measurement</qualifiedname>
+        <param>
+          <type>const <ref refid="structrko__lio_1_1core_1_1ImuControl" kindref="compound">ImuControl</ref> &amp;</type>
+          <declname>base_imu</declname>
+        </param>
+        <briefdescription>
+<para>Add an IMU measurement expressed in the base frame. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/rko_lio/rko_lio/rko_lio/core/lio.hpp" line="113" column="8" bodyfile="/home/runner/work/rko_lio/rko_lio/rko_lio/core/lio.cpp" bodystart="338" bodyend="380"/>
+      </memberdef>
+      <memberdef kind="function" id="classrko__lio_1_1core_1_1LIO_1a38d1f2b9d7de4981b3d14bfee77f5c06" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void rko_lio::core::LIO::add_imu_measurement</definition>
+        <argsstring>(const Sophus::SE3s &amp;extrinsic_imu2base, const ImuControl &amp;raw_imu)</argsstring>
+        <name>add_imu_measurement</name>
+        <qualifiedname>rko_lio::core::LIO::add_imu_measurement</qualifiedname>
+        <param>
+          <type>const Sophus::SE3s &amp;</type>
+          <declname>extrinsic_imu2base</declname>
+        </param>
+        <param>
+          <type>const <ref refid="structrko__lio_1_1core_1_1ImuControl" kindref="compound">ImuControl</ref> &amp;</type>
+          <declname>raw_imu</declname>
+        </param>
+        <briefdescription>
+<para>Add an IMU measurement expressed in the IMU frame and transform it to the base frame using the given extrinsic calibration. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>extrinsic_imu2base</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Extrinsic transform from IMU to base frame. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>raw_imu</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Raw IMU measurement. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/rko_lio/rko_lio/rko_lio/core/lio.hpp" line="121" column="8" bodyfile="/home/runner/work/rko_lio/rko_lio/rko_lio/core/lio.cpp" bodystart="382" bodyend="424"/>
+      </memberdef>
+      <memberdef kind="function" id="classrko__lio_1_1core_1_1LIO_1a44779bec63fb5044b23507a0e7984a38" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>Vector3sVector</type>
+        <definition>Vector3sVector rko_lio::core::LIO::register_scan</definition>
+        <argsstring>(Vector3sVector scan, const Timestamps &amp;timestamps)</argsstring>
+        <name>register_scan</name>
+        <qualifiedname>rko_lio::core::LIO::register_scan</qualifiedname>
+        <param>
+          <type>Vector3sVector</type>
+          <declname>scan</declname>
+        </param>
+        <param>
+          <type>const <ref refid="structrko__lio_1_1core_1_1Timestamps" kindref="compound">Timestamps</ref> &amp;</type>
+          <declname>timestamps</declname>
+        </param>
+        <briefdescription>
+<para>Register a LiDAR scan, applying deskewing based on the initial motion guess and clipping points beyond valid range. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>scan</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Input raw point cloud. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>timestamps</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Absolute per-point timestamps, plus the scan&apos;s own min/max, as already computed by process_timestamps. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>Deskewed and clipped point cloud. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/rko_lio/rko_lio/rko_lio/core/lio.hpp" line="131" column="18" bodyfile="/home/runner/work/rko_lio/rko_lio/rko_lio/core/lio.cpp" bodystart="428" bodyend="510"/>
+      </memberdef>
+      <memberdef kind="function" id="classrko__lio_1_1core_1_1LIO_1a68d76c941b7c008f86e6bf709236b5b6" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>Vector3sVector</type>
+        <definition>Vector3sVector rko_lio::core::LIO::register_scan</definition>
+        <argsstring>(const Sophus::SE3s &amp;extrinsic_lidar2base, Vector3sVector scan, const Timestamps &amp;timestamps)</argsstring>
+        <name>register_scan</name>
+        <qualifiedname>rko_lio::core::LIO::register_scan</qualifiedname>
+        <param>
+          <type>const Sophus::SE3s &amp;</type>
+          <declname>extrinsic_lidar2base</declname>
+        </param>
+        <param>
+          <type>Vector3sVector</type>
+          <declname>scan</declname>
+        </param>
+        <param>
+          <type>const <ref refid="structrko__lio_1_1core_1_1Timestamps" kindref="compound">Timestamps</ref> &amp;</type>
+          <declname>timestamps</declname>
+        </param>
+        <briefdescription>
+<para>Register a LiDAR scan for which the extrinsic calibration from lidar to base has already been applied. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>extrinsic_lidar2base</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Extrinsic from lidar to base frame. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>scan</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Input raw point cloud. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>timestamps</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Absolute per-point timestamps, plus the scan&apos;s own min/max, as already computed by process_timestamps. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>Deskewed and clipped scan, in the base frame. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/rko_lio/rko_lio/rko_lio/core/lio.hpp" line="143" column="3" bodyfile="/home/runner/work/rko_lio/rko_lio/rko_lio/core/lio.cpp" bodystart="513" bodyend="518"/>
+      </memberdef>
+      <memberdef kind="function" id="classrko__lio_1_1core_1_1LIO_1a78e307def8ee46ebe82a6de7a33c7bf6" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void rko_lio::core::LIO::restart</definition>
+        <argsstring>()</argsstring>
+        <name>restart</name>
+        <qualifiedname>rko_lio::core::LIO::restart</qualifiedname>
+        <briefdescription>
+<para>Restart, treating the next scan as if it were the first. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>Forces <computeroutput>config.initialization_phase</computeroutput> off. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/rko_lio/rko_lio/rko_lio/core/lio.hpp" line="146" column="8" bodyfile="/home/runner/work/rko_lio/rko_lio/rko_lio/core/lio.cpp" bodystart="520" bodyend="531"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="private-func">
+      <memberdef kind="function" id="classrko__lio_1_1core_1_1LIO_1a5cf6313e60eabd62f2379d40ec796295" prot="private" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void rko_lio::core::LIO::initialize</definition>
+        <argsstring>(const Nsec lidar_time)</argsstring>
+        <name>initialize</name>
+        <qualifiedname>rko_lio::core::LIO::initialize</qualifiedname>
+        <param>
+          <type>const Nsec</type>
+          <declname>lidar_time</declname>
+        </param>
+        <briefdescription>
+<para>Initialize internal odometry state using the given lidar timestamp. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>lidar_time</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Current lidar timestamp. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/rko_lio/rko_lio/rko_lio/core/lio.hpp" line="162" column="8" bodyfile="/home/runner/work/rko_lio/rko_lio/rko_lio/core/lio.cpp" bodystart="260" bodyend="292"/>
+      </memberdef>
+      <memberdef kind="function" id="classrko__lio_1_1core_1_1LIO_1ab06b5040b202204f3496ebeb7a297665" prot="private" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>Vector3sVector</type>
+        <definition>Vector3sVector rko_lio::core::LIO::bootstrap_first_scan</definition>
+        <argsstring>(const Vector3sVector &amp;scan, const Nsec current_lidar_time)</argsstring>
+        <name>bootstrap_first_scan</name>
+        <qualifiedname>rko_lio::core::LIO::bootstrap_first_scan</qualifiedname>
+        <param>
+          <type>const Vector3sVector &amp;</type>
+          <declname>scan</declname>
+        </param>
+        <param>
+          <type>const Nsec</type>
+          <declname>current_lidar_time</declname>
+        </param>
+        <briefdescription>
+<para>First-scan path: stamps state, optionally seeds the map, logs the pose. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/rko_lio/rko_lio/rko_lio/core/lio.hpp" line="165" column="18" bodyfile="/home/runner/work/rko_lio/rko_lio/rko_lio/core/lio.cpp" bodystart="294" bodyend="304"/>
+      </memberdef>
+      <memberdef kind="function" id="classrko__lio_1_1core_1_1LIO_1a42f1adb7a6f3676e6a0082018bf50252" prot="private" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="structrko__lio_1_1core_1_1MotionPrior" kindref="compound">MotionPrior</ref></type>
+        <definition>MotionPrior rko_lio::core::LIO::motion_prior_from_imu</definition>
+        <argsstring>(const Nsec current_lidar_time)</argsstring>
+        <name>motion_prior_from_imu</name>
+        <qualifiedname>rko_lio::core::LIO::motion_prior_from_imu</qualifiedname>
+        <param>
+          <type>const Nsec</type>
+          <declname>current_lidar_time</declname>
+        </param>
+        <briefdescription>
+<para>Motion prior for the coming scan, from the IMU interval average. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/rko_lio/rko_lio/rko_lio/core/lio.hpp" line="168" column="15" bodyfile="/home/runner/work/rko_lio/rko_lio/rko_lio/core/lio.cpp" bodystart="306" bodyend="330"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>Core LiDAR-inertial odometry algorithm class. </para>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <collaborationgraph>
+      <node id="5">
+        <label>rko_lio::core::ImuBias</label>
+        <link refid="structrko__lio_1_1core_1_1ImuBias"/>
+      </node>
+      <node id="6">
+        <label>rko_lio::core::IntervalStats</label>
+        <link refid="structrko__lio_1_1core_1_1IntervalStats"/>
+      </node>
+      <node id="1">
+        <label>rko_lio::core::LIO</label>
+        <link refid="classrko__lio_1_1core_1_1LIO"/>
+        <childnode refid="2" relation="usage">
+          <edgelabel>config</edgelabel>
+        </childnode>
+        <childnode refid="3" relation="usage">
+          <edgelabel>map</edgelabel>
+        </childnode>
+        <childnode refid="4" relation="usage">
+          <edgelabel>imu_state</edgelabel>
+          <edgelabel>lidar_state</edgelabel>
+        </childnode>
+        <childnode refid="5" relation="usage">
+          <edgelabel>imu_bias</edgelabel>
+        </childnode>
+        <childnode refid="6" relation="usage">
+          <edgelabel>interval_stats</edgelabel>
+        </childnode>
+      </node>
+      <node id="2">
+        <label>rko_lio::core::LIO::Config</label>
+        <link refid="structrko__lio_1_1core_1_1LIO_1_1Config"/>
+      </node>
+      <node id="4">
+        <label>rko_lio::core::State</label>
+        <link refid="structrko__lio_1_1core_1_1State"/>
+      </node>
+      <node id="3">
+        <label>rko_lio::core::VoxelHashMap</label>
+        <link refid="classrko__lio_1_1core_1_1VoxelHashMap"/>
+      </node>
+    </collaborationgraph>
+    <location file="/home/runner/work/rko_lio/rko_lio/rko_lio/core/lio.hpp" line="40" column="1" bodyfile="/home/runner/work/rko_lio/rko_lio/rko_lio/core/lio.hpp" bodystart="40" bodyend="178"/>
+    <listofallmembers>
+      <member refid="classrko__lio_1_1core_1_1LIO_1a34139c65d35e7929125788bdafd0470c" prot="public" virt="non-virtual"><scope>rko_lio::core::LIO</scope><name>add_imu_measurement</name></member>
+      <member refid="classrko__lio_1_1core_1_1LIO_1a38d1f2b9d7de4981b3d14bfee77f5c06" prot="public" virt="non-virtual"><scope>rko_lio::core::LIO</scope><name>add_imu_measurement</name></member>
+      <member refid="classrko__lio_1_1core_1_1LIO_1ac02d8c6dce57bab05b7e1285ee23efd5" prot="public" virt="non-virtual"><scope>rko_lio::core::LIO</scope><name>arena</name></member>
+      <member refid="classrko__lio_1_1core_1_1LIO_1a81ef741f00c23279b2f1dcf08cc20e29" prot="public" virt="non-virtual"><scope>rko_lio::core::LIO</scope><name>body_acceleration_covariance</name></member>
+      <member refid="classrko__lio_1_1core_1_1LIO_1ab06b5040b202204f3496ebeb7a297665" prot="private" virt="non-virtual"><scope>rko_lio::core::LIO</scope><name>bootstrap_first_scan</name></member>
+      <member refid="classrko__lio_1_1core_1_1LIO_1a1f4be69c50c49c4290265d8ad6058a66" prot="public" virt="non-virtual"><scope>rko_lio::core::LIO</scope><name>config</name></member>
+      <member refid="classrko__lio_1_1core_1_1LIO_1aedab30ea81941b951314113cd9d3166a" prot="public" virt="non-virtual"><scope>rko_lio::core::LIO</scope><name>imu_bias</name></member>
+      <member refid="classrko__lio_1_1core_1_1LIO_1a582d6fd74013b8c85784326bc45fb7c0" prot="public" virt="non-virtual"><scope>rko_lio::core::LIO</scope><name>imu_state</name></member>
+      <member refid="classrko__lio_1_1core_1_1LIO_1a5cf6313e60eabd62f2379d40ec796295" prot="private" virt="non-virtual"><scope>rko_lio::core::LIO</scope><name>initialize</name></member>
+      <member refid="classrko__lio_1_1core_1_1LIO_1a24f43f1b454e20bf72200a644415c026" prot="private" virt="non-virtual"><scope>rko_lio::core::LIO</scope><name>initialized_</name></member>
+      <member refid="classrko__lio_1_1core_1_1LIO_1a9b89efdfdcc0ab01ef3fd6caaadb69d2" prot="public" virt="non-virtual"><scope>rko_lio::core::LIO</scope><name>interval_stats</name></member>
+      <member refid="classrko__lio_1_1core_1_1LIO_1a97e6e37aa7c9352b27913b774be9aea6" prot="private" virt="non-virtual"><scope>rko_lio::core::LIO</scope><name>last_real_base_imu_ang_vel_</name></member>
+      <member refid="classrko__lio_1_1core_1_1LIO_1ae5dee26026a73e83bd9716cad79cd0e3" prot="private" virt="non-virtual"><scope>rko_lio::core::LIO</scope><name>last_real_imu_time_</name></member>
+      <member refid="classrko__lio_1_1core_1_1LIO_1a6b081409691284a8344fa25b573f0467" prot="public" virt="non-virtual"><scope>rko_lio::core::LIO</scope><name>lidar_state</name></member>
+      <member refid="classrko__lio_1_1core_1_1LIO_1a27bdff7e57866bd6429e81d8f7d74ed8" prot="public" virt="non-virtual"><scope>rko_lio::core::LIO</scope><name>LIO</name></member>
+      <member refid="classrko__lio_1_1core_1_1LIO_1a30d4d61c9e0261e0e07bb3aff06710c8" prot="public" virt="non-virtual"><scope>rko_lio::core::LIO</scope><name>map</name></member>
+      <member refid="classrko__lio_1_1core_1_1LIO_1acaef58557031dd11624aea7cc84e0c2e" prot="public" virt="non-virtual"><scope>rko_lio::core::LIO</scope><name>mean_body_acceleration</name></member>
+      <member refid="classrko__lio_1_1core_1_1LIO_1a42f1adb7a6f3676e6a0082018bf50252" prot="private" virt="non-virtual"><scope>rko_lio::core::LIO</scope><name>motion_prior_from_imu</name></member>
+      <member refid="classrko__lio_1_1core_1_1LIO_1abbe45d6d4a850ff4f05ee3653e55d431" prot="public" virt="non-virtual"><scope>rko_lio::core::LIO</scope><name>poses_with_timestamps</name></member>
+      <member refid="classrko__lio_1_1core_1_1LIO_1a44779bec63fb5044b23507a0e7984a38" prot="public" virt="non-virtual"><scope>rko_lio::core::LIO</scope><name>register_scan</name></member>
+      <member refid="classrko__lio_1_1core_1_1LIO_1a68d76c941b7c008f86e6bf709236b5b6" prot="public" virt="non-virtual"><scope>rko_lio::core::LIO</scope><name>register_scan</name></member>
+      <member refid="classrko__lio_1_1core_1_1LIO_1ade4c3c3fdebb0625fcc1091c737b73d9" prot="public" virt="non-virtual"><scope>rko_lio::core::LIO</scope><name>reset_count</name></member>
+      <member refid="classrko__lio_1_1core_1_1LIO_1a78e307def8ee46ebe82a6de7a33c7bf6" prot="public" virt="non-virtual"><scope>rko_lio::core::LIO</scope><name>restart</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

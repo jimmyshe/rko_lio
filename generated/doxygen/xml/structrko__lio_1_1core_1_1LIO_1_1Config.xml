@@ -1,0 +1,222 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="en-US">
+  <compounddef id="structrko__lio_1_1core_1_1LIO_1_1Config" kind="struct" language="C++" prot="public">
+    <compoundname>rko_lio::core::LIO::Config</compoundname>
+    <includes refid="lio_8hpp" local="no">lio.hpp</includes>
+    <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structrko__lio_1_1core_1_1LIO_1_1Config_1a047439a48b3c8afebe95407926efbada" prot="public" static="no" mutable="no">
+        <type>bool</type>
+        <definition>bool rko_lio::core::LIO::Config::deskew</definition>
+        <argsstring></argsstring>
+        <name>deskew</name>
+        <qualifiedname>rko_lio::core::LIO::Config::deskew</qualifiedname>
+        <initializer>= true</initializer>
+        <briefdescription>
+<para>Enable scan deskewing. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/rko_lio/rko_lio/rko_lio/core/lio.hpp" line="45" column="10" bodyfile="/home/runner/work/rko_lio/rko_lio/rko_lio/core/lio.hpp" bodystart="45" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structrko__lio_1_1core_1_1LIO_1_1Config_1a9cc9bd40427d206f8349bc330c40aa1f" prot="public" static="no" mutable="no">
+        <type>size_t</type>
+        <definition>size_t rko_lio::core::LIO::Config::max_iterations</definition>
+        <argsstring></argsstring>
+        <name>max_iterations</name>
+        <qualifiedname>rko_lio::core::LIO::Config::max_iterations</qualifiedname>
+        <initializer>= 100</initializer>
+        <briefdescription>
+<para>Maximum number of ICP iterations. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/rko_lio/rko_lio/rko_lio/core/lio.hpp" line="48" column="12" bodyfile="/home/runner/work/rko_lio/rko_lio/rko_lio/core/lio.hpp" bodystart="48" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structrko__lio_1_1core_1_1LIO_1_1Config_1a67bdbe027a35535e1ead0817708bbf21" prot="public" static="no" mutable="no">
+        <type>Scalar</type>
+        <definition>Scalar rko_lio::core::LIO::Config::voxel_size</definition>
+        <argsstring></argsstring>
+        <name>voxel_size</name>
+        <qualifiedname>rko_lio::core::LIO::Config::voxel_size</qualifiedname>
+        <initializer>= 1.0</initializer>
+        <briefdescription>
+<para>Size of voxel grid (m). </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/rko_lio/rko_lio/rko_lio/core/lio.hpp" line="51" column="12" bodyfile="/home/runner/work/rko_lio/rko_lio/rko_lio/core/lio.hpp" bodystart="51" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structrko__lio_1_1core_1_1LIO_1_1Config_1a05692713c28ca65ec3a8d17101fc339d" prot="public" static="no" mutable="no">
+        <type>Scalar</type>
+        <definition>Scalar rko_lio::core::LIO::Config::max_range</definition>
+        <argsstring></argsstring>
+        <name>max_range</name>
+        <qualifiedname>rko_lio::core::LIO::Config::max_range</qualifiedname>
+        <initializer>= 100.0</initializer>
+        <briefdescription>
+<para>Max points per voxel. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>Maximum lidar range (m). </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/rko_lio/rko_lio/rko_lio/core/lio.hpp" line="56" column="12" bodyfile="/home/runner/work/rko_lio/rko_lio/rko_lio/core/lio.hpp" bodystart="56" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structrko__lio_1_1core_1_1LIO_1_1Config_1a68e1ae51d4a2f51ed6c056c4ded4305f" prot="public" static="no" mutable="no">
+        <type>Scalar</type>
+        <definition>Scalar rko_lio::core::LIO::Config::min_range</definition>
+        <argsstring></argsstring>
+        <name>min_range</name>
+        <qualifiedname>rko_lio::core::LIO::Config::min_range</qualifiedname>
+        <initializer>= 1.0</initializer>
+        <briefdescription>
+<para>Minimum lidar range (m). </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/rko_lio/rko_lio/rko_lio/core/lio.hpp" line="59" column="12" bodyfile="/home/runner/work/rko_lio/rko_lio/rko_lio/core/lio.hpp" bodystart="59" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structrko__lio_1_1core_1_1LIO_1_1Config_1a56d0d45436b8a84fff17bcc091db526a" prot="public" static="no" mutable="no">
+        <type>Scalar</type>
+        <definition>Scalar rko_lio::core::LIO::Config::convergence_criterion</definition>
+        <argsstring></argsstring>
+        <name>convergence_criterion</name>
+        <qualifiedname>rko_lio::core::LIO::Config::convergence_criterion</qualifiedname>
+        <initializer>= 1e-5</initializer>
+        <briefdescription>
+<para>ICP convergence threshold. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/rko_lio/rko_lio/rko_lio/core/lio.hpp" line="62" column="12" bodyfile="/home/runner/work/rko_lio/rko_lio/rko_lio/core/lio.hpp" bodystart="62" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structrko__lio_1_1core_1_1LIO_1_1Config_1ae1d2e741a885898cbc5e71ad510f0b22" prot="public" static="no" mutable="no">
+        <type>Scalar</type>
+        <definition>Scalar rko_lio::core::LIO::Config::max_correspondence_distance</definition>
+        <argsstring></argsstring>
+        <name>max_correspondence_distance</name>
+        <qualifiedname>rko_lio::core::LIO::Config::max_correspondence_distance</qualifiedname>
+        <initializer>= 0.5</initializer>
+        <briefdescription>
+<para>Max distance for correspondences (m). </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/rko_lio/rko_lio/rko_lio/core/lio.hpp" line="65" column="12" bodyfile="/home/runner/work/rko_lio/rko_lio/rko_lio/core/lio.hpp" bodystart="65" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structrko__lio_1_1core_1_1LIO_1_1Config_1a5089f617d86e9ae45f524c23d322617a" prot="public" static="no" mutable="no">
+        <type>int</type>
+        <definition>int rko_lio::core::LIO::Config::max_num_threads</definition>
+        <argsstring></argsstring>
+        <name>max_num_threads</name>
+        <qualifiedname>rko_lio::core::LIO::Config::max_num_threads</qualifiedname>
+        <initializer>= 1</initializer>
+        <briefdescription>
+<para>Thread count for data association (0 = automatic). </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/rko_lio/rko_lio/rko_lio/core/lio.hpp" line="68" column="9" bodyfile="/home/runner/work/rko_lio/rko_lio/rko_lio/core/lio.hpp" bodystart="68" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structrko__lio_1_1core_1_1LIO_1_1Config_1a2d65fe516d188013b626c20f1bc583e2" prot="public" static="no" mutable="no">
+        <type>bool</type>
+        <definition>bool rko_lio::core::LIO::Config::initialization_phase</definition>
+        <argsstring></argsstring>
+        <name>initialization_phase</name>
+        <qualifiedname>rko_lio::core::LIO::Config::initialization_phase</qualifiedname>
+        <initializer>= false</initializer>
+        <briefdescription>
+<para>Enable initialization phase. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/rko_lio/rko_lio/rko_lio/core/lio.hpp" line="71" column="10" bodyfile="/home/runner/work/rko_lio/rko_lio/rko_lio/core/lio.hpp" bodystart="71" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structrko__lio_1_1core_1_1LIO_1_1Config_1a31eee3140c675a6232ebd602db723fa0" prot="public" static="no" mutable="no">
+        <type>Scalar</type>
+        <definition>Scalar rko_lio::core::LIO::Config::max_expected_jerk</definition>
+        <argsstring></argsstring>
+        <name>max_expected_jerk</name>
+        <qualifiedname>rko_lio::core::LIO::Config::max_expected_jerk</qualifiedname>
+        <initializer>= 3</initializer>
+        <briefdescription>
+<para>Maximum expected jerk (m/s³). </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/rko_lio/rko_lio/rko_lio/core/lio.hpp" line="74" column="12" bodyfile="/home/runner/work/rko_lio/rko_lio/rko_lio/core/lio.hpp" bodystart="74" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structrko__lio_1_1core_1_1LIO_1_1Config_1ae87229b29b2760d18c47d3b3c67c40ba" prot="public" static="no" mutable="no">
+        <type>bool</type>
+        <definition>bool rko_lio::core::LIO::Config::double_downsample</definition>
+        <argsstring></argsstring>
+        <name>double_downsample</name>
+        <qualifiedname>rko_lio::core::LIO::Config::double_downsample</qualifiedname>
+        <initializer>= true</initializer>
+        <briefdescription>
+<para>Enable double downsampling. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/rko_lio/rko_lio/rko_lio/core/lio.hpp" line="77" column="10" bodyfile="/home/runner/work/rko_lio/rko_lio/rko_lio/core/lio.hpp" bodystart="77" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structrko__lio_1_1core_1_1LIO_1_1Config_1a5dda354239572c1c5ec162a8735123c0" prot="public" static="no" mutable="no">
+        <type>Scalar</type>
+        <definition>Scalar rko_lio::core::LIO::Config::min_beta</definition>
+        <argsstring></argsstring>
+        <name>min_beta</name>
+        <qualifiedname>rko_lio::core::LIO::Config::min_beta</qualifiedname>
+        <initializer>= 200</initializer>
+        <briefdescription>
+<para>Minimum weight for orientation regularization. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/home/runner/work/rko_lio/rko_lio/rko_lio/core/lio.hpp" line="80" column="12" bodyfile="/home/runner/work/rko_lio/rko_lio/rko_lio/core/lio.hpp" bodystart="80" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>Configuration parameters for odometry. </para>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="/home/runner/work/rko_lio/rko_lio/rko_lio/core/lio.hpp" line="43" column="3" bodyfile="/home/runner/work/rko_lio/rko_lio/rko_lio/core/lio.hpp" bodystart="43" bodyend="81"/>
+    <listofallmembers>
+      <member refid="structrko__lio_1_1core_1_1LIO_1_1Config_1a56d0d45436b8a84fff17bcc091db526a" prot="public" virt="non-virtual"><scope>rko_lio::core::LIO::Config</scope><name>convergence_criterion</name></member>
+      <member refid="structrko__lio_1_1core_1_1LIO_1_1Config_1a047439a48b3c8afebe95407926efbada" prot="public" virt="non-virtual"><scope>rko_lio::core::LIO::Config</scope><name>deskew</name></member>
+      <member refid="structrko__lio_1_1core_1_1LIO_1_1Config_1ae87229b29b2760d18c47d3b3c67c40ba" prot="public" virt="non-virtual"><scope>rko_lio::core::LIO::Config</scope><name>double_downsample</name></member>
+      <member refid="structrko__lio_1_1core_1_1LIO_1_1Config_1a2d65fe516d188013b626c20f1bc583e2" prot="public" virt="non-virtual"><scope>rko_lio::core::LIO::Config</scope><name>initialization_phase</name></member>
+      <member refid="structrko__lio_1_1core_1_1LIO_1_1Config_1ae1d2e741a885898cbc5e71ad510f0b22" prot="public" virt="non-virtual"><scope>rko_lio::core::LIO::Config</scope><name>max_correspondence_distance</name></member>
+      <member refid="structrko__lio_1_1core_1_1LIO_1_1Config_1a31eee3140c675a6232ebd602db723fa0" prot="public" virt="non-virtual"><scope>rko_lio::core::LIO::Config</scope><name>max_expected_jerk</name></member>
+      <member refid="structrko__lio_1_1core_1_1LIO_1_1Config_1a9cc9bd40427d206f8349bc330c40aa1f" prot="public" virt="non-virtual"><scope>rko_lio::core::LIO::Config</scope><name>max_iterations</name></member>
+      <member refid="structrko__lio_1_1core_1_1LIO_1_1Config_1a5089f617d86e9ae45f524c23d322617a" prot="public" virt="non-virtual"><scope>rko_lio::core::LIO::Config</scope><name>max_num_threads</name></member>
+      <member refid="structrko__lio_1_1core_1_1LIO_1_1Config_1a05692713c28ca65ec3a8d17101fc339d" prot="public" virt="non-virtual"><scope>rko_lio::core::LIO::Config</scope><name>max_range</name></member>
+      <member refid="structrko__lio_1_1core_1_1LIO_1_1Config_1a5dda354239572c1c5ec162a8735123c0" prot="public" virt="non-virtual"><scope>rko_lio::core::LIO::Config</scope><name>min_beta</name></member>
+      <member refid="structrko__lio_1_1core_1_1LIO_1_1Config_1a68e1ae51d4a2f51ed6c056c4ded4305f" prot="public" virt="non-virtual"><scope>rko_lio::core::LIO::Config</scope><name>min_range</name></member>
+      <member refid="structrko__lio_1_1core_1_1LIO_1_1Config_1a67bdbe027a35535e1ead0817708bbf21" prot="public" virt="non-virtual"><scope>rko_lio::core::LIO::Config</scope><name>voxel_size</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

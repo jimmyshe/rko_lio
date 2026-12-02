@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+
+<html lang="en" data-content_root="../">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>Class LIO &#8212; RKO-LIO: Lidar-inertial odometry without sensor-specific modeling</title>
+    <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=5ecbeea2" />
+    <link rel="stylesheet" type="text/css" href="../_static/basic.css?v=b08954a9" />
+    <link rel="stylesheet" type="text/css" href="../_static/alabaster.css?v=f6a572b4" />
+    <link rel="stylesheet" type="text/css" href="../_static/collapsible-lists/css/tree_view.css?v=a885cde7" />
+    <link rel="stylesheet" type="text/css" href="../_static/custom.css?v=adc50415" />
+    <script src="../_static/documentation_options.js?v=5bfaad31"></script>
+    <script src="../_static/doctools.js?v=fd6eb6e6"></script>
+    <script src="../_static/sphinx_highlight.js?v=6ffebe34"></script>
+    <script src="../_static/collapsible-lists/js/CollapsibleLists.compressed.js?v=73120307"></script>
+    <script src="../_static/collapsible-lists/js/apply-collapsible-lists.js?v=660e4f45"></script>
+    <link rel="index" title="Index" href="../genindex.html" />
+    <link rel="search" title="Search" href="../search.html" />
+    <link rel="next" title="Class RegistrationError" href="classrko__lio_1_1core_1_1RegistrationError.html" />
+    <link rel="prev" title="Class InputError" href="classrko__lio_1_1core_1_1InputError.html" />
+   
+  <link rel="stylesheet" href="../_static/custom.css" type="text/css" />
+  
+
+  
+  
+
+  </head><body>
+  <div class="document">
+    
+      <div class="sphinxsidebar" role="navigation" aria-label="Main">
+        <div class="sphinxsidebarwrapper">
+<h1 class="logo"><a href="../index.html">RKO-LIO</a></h1>
+
+
+
+<p class="blurb">Lidar-inertial odometry</p>
+
+
+
+
+<p>
+<iframe src="https://ghbtns.com/github-btn.html?user=PRBonn&repo=rko_lio&type=star&count=true&size=large&v=2"
+  allowtransparency="true" frameborder="0" scrolling="0" width="200px" height="35px"></iframe>
+</p>
+
+
+
+
+
+
+<search id="searchbox" style="display: none" role="search">
+    <div class="searchformwrapper">
+    <form class="search" action="../search.html" method="get">
+      <input type="text" name="q" aria-labelledby="searchlabel" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" placeholder="Search"/>
+      <input type="submit" value="Go" />
+    </form>
+    </div>
+</search>
+<script>document.getElementById('searchbox').style.display = "block"</script><h3>Navigation</h3>
+<p class="caption" role="heading"><span class="caption-text">Contents:</span></p>
+<ul class="current">
+<li class="toctree-l1"><a class="reference internal" href="../pages/quickstart.html">Quickstart</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../pages/data.html">Data</a></li>
+<li class="toctree-l1 current"><a class="reference internal" href="../pages/ros.html">ROS</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../pages/python.html">Python</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../pages/config.html">Configuring rko_lio</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../pages/changelog_literal.html">Changelog</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../__LICENSE.html">License</a></li>
+</ul>
+
+
+<hr />
+<ul>
+    
+    <li class="toctree-l1"><a href="https://index.ros.org/p/rko_lio/">ROS Index</a></li>
+    
+    <li class="toctree-l1"><a href="https://pypi.org/project/rko-lio/">PyPI</a></li>
+    
+    <li class="toctree-l1"><a href="https://github.com/PRBonn/rko_lio">GitHub</a></li>
+    
+</ul>
+
+        </div>
+      </div>
+      <div class="documentwrapper">
+        <div class="bodywrapper">
+          
+
+          <div class="body" role="main">
+            
+  <section id="class-lio">
+<span id="exhale-class-classrko-lio-1-1core-1-1lio"></span><h1>Class LIO<a class="headerlink" href="#class-lio" title="Link to this heading">¶</a></h1>
+<ul class="simple">
+<li><p>Defined in <a class="reference internal" href="file__home_runner_work_rko_lio_rko_lio_rko_lio_core_lio.hpp.html#file-home-runner-work-rko-lio-rko-lio-rko-lio-core-lio-hpp"><span class="std std-ref">File lio.hpp</span></a></p></li>
+</ul>
+<section id="nested-relationships">
+<h2>Nested Relationships<a class="headerlink" href="#nested-relationships" title="Link to this heading">¶</a></h2>
+<section id="nested-types">
+<h3>Nested Types<a class="headerlink" href="#nested-types" title="Link to this heading">¶</a></h3>
+<ul class="simple">
+<li><p><a class="reference internal" href="structrko__lio_1_1core_1_1LIO_1_1Config.html#exhale-struct-structrko-lio-1-1core-1-1lio-1-1config"><span class="std std-ref">Struct LIO::Config</span></a></p></li>
+</ul>
+</section>
+</section>
+<section id="class-documentation">
+<h2>Class Documentation<a class="headerlink" href="#class-documentation" title="Link to this heading">¶</a></h2>
+<dl class="cpp class">
+<dt class="sig sig-object cpp" id="_CPPv4N7rko_lio4core3LIOE">
+<span id="_CPPv3N7rko_lio4core3LIOE"></span><span id="_CPPv2N7rko_lio4core3LIOE"></span><span id="rko_lio::core::LIO"></span><span class="target" id="classrko__lio_1_1core_1_1LIO"></span><span class="k"><span class="pre">class</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">LIO</span></span></span><a class="headerlink" href="#_CPPv4N7rko_lio4core3LIOE" title="Link to this definition">¶</a><br /></dt>
+<dd><p>Core LiDAR-inertial odometry algorithm class. </p>
+<div class="breathe-sectiondef docutils container">
+<p class="breathe-sectiondef-title rubric" id="breathe-section-title-public-functions">Public Functions</p>
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4N7rko_lio4core3LIO3LIOERK6Config">
+<span id="_CPPv3N7rko_lio4core3LIO3LIOERK6Config"></span><span id="_CPPv2N7rko_lio4core3LIO3LIOERK6Config"></span><span id="rko_lio::core::LIO::LIO__ConfigCR"></span><span class="target" id="classrko__lio_1_1core_1_1LIO_1a27bdff7e57866bd6429e81d8f7d74ed8"></span><span class="k"><span class="pre">explicit</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">LIO</span></span></span><span class="sig-paren">(</span><span class="k"><span class="pre">const</span></span><span class="w"> </span><a class="reference internal" href="#_CPPv4N7rko_lio4core3LIO6ConfigE" title="rko_lio::core::LIO::Config"><span class="n"><span class="pre">Config</span></span></a><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">config_</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N7rko_lio4core3LIO3LIOERK6Config" title="Link to this definition">¶</a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4N7rko_lio4core3LIO19add_imu_measurementERK10ImuControl">
+<span id="_CPPv3N7rko_lio4core3LIO19add_imu_measurementERK10ImuControl"></span><span id="_CPPv2N7rko_lio4core3LIO19add_imu_measurementERK10ImuControl"></span><span id="rko_lio::core::LIO::add_imu_measurement__ImuControlCR"></span><span class="target" id="classrko__lio_1_1core_1_1LIO_1a34139c65d35e7929125788bdafd0470c"></span><span class="kt"><span class="pre">void</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">add_imu_measurement</span></span></span><span class="sig-paren">(</span><span class="k"><span class="pre">const</span></span><span class="w"> </span><a class="reference internal" href="structrko__lio_1_1core_1_1ImuControl.html#_CPPv4N7rko_lio4core10ImuControlE" title="rko_lio::core::ImuControl"><span class="n"><span class="pre">ImuControl</span></span></a><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">base_imu</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N7rko_lio4core3LIO19add_imu_measurementERK10ImuControl" title="Link to this definition">¶</a><br /></dt>
+<dd><p>Add an IMU measurement expressed in the base frame. </p>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4N7rko_lio4core3LIO19add_imu_measurementERKN6Sophus4SE3sERK10ImuControl">
+<span id="_CPPv3N7rko_lio4core3LIO19add_imu_measurementERKN6Sophus4SE3sERK10ImuControl"></span><span id="_CPPv2N7rko_lio4core3LIO19add_imu_measurementERKN6Sophus4SE3sERK10ImuControl"></span><span id="rko_lio::core::LIO::add_imu_measurement__Sophus::SE3sCR.ImuControlCR"></span><span class="target" id="classrko__lio_1_1core_1_1LIO_1a38d1f2b9d7de4981b3d14bfee77f5c06"></span><span class="kt"><span class="pre">void</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">add_imu_measurement</span></span></span><span class="sig-paren">(</span><span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">Sophus</span></span><span class="p"><span class="pre">::</span></span><a class="reference internal" href="typedef_util_8hpp_1a21dbf83685c5a29f4829a5bcc2681bfd.html#_CPPv4N6Sophus4SE3sE" title="Sophus::SE3s"><span class="n"><span class="pre">SE3s</span></span></a><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">extrinsic_imu2base</span></span>, <span class="k"><span class="pre">const</span></span><span class="w"> </span><a class="reference internal" href="structrko__lio_1_1core_1_1ImuControl.html#_CPPv4N7rko_lio4core10ImuControlE" title="rko_lio::core::ImuControl"><span class="n"><span class="pre">ImuControl</span></span></a><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">raw_imu</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N7rko_lio4core3LIO19add_imu_measurementERKN6Sophus4SE3sERK10ImuControl" title="Link to this definition">¶</a><br /></dt>
+<dd><p>Add an IMU measurement expressed in the IMU frame and transform it to the base frame using the given extrinsic calibration. </p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>extrinsic_imu2base</strong> – Extrinsic transform from IMU to base frame. </p></li>
+<li><p><strong>raw_imu</strong> – Raw IMU measurement. </p></li>
+</ul>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4N7rko_lio4core3LIO13register_scanE14Vector3sVectorRK10Timestamps">
+<span id="_CPPv3N7rko_lio4core3LIO13register_scanE14Vector3sVectorRK10Timestamps"></span><span id="_CPPv2N7rko_lio4core3LIO13register_scanE14Vector3sVectorRK10Timestamps"></span><span id="rko_lio::core::LIO::register_scan__Vector3sVector.TimestampsCR"></span><span class="target" id="classrko__lio_1_1core_1_1LIO_1a44779bec63fb5044b23507a0e7984a38"></span><a class="reference internal" href="typedef_namespacerko__lio_1_1core_1a2d93dc5163036089284602b27131bf8a.html#_CPPv4N7rko_lio4core14Vector3sVectorE" title="rko_lio::core::Vector3sVector"><span class="n"><span class="pre">Vector3sVector</span></span></a><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">register_scan</span></span></span><span class="sig-paren">(</span><a class="reference internal" href="typedef_namespacerko__lio_1_1core_1a2d93dc5163036089284602b27131bf8a.html#_CPPv4N7rko_lio4core14Vector3sVectorE" title="rko_lio::core::Vector3sVector"><span class="n"><span class="pre">Vector3sVector</span></span></a><span class="w"> </span><span class="n sig-param"><span class="pre">scan</span></span>, <span class="k"><span class="pre">const</span></span><span class="w"> </span><a class="reference internal" href="structrko__lio_1_1core_1_1Timestamps.html#_CPPv4N7rko_lio4core10TimestampsE" title="rko_lio::core::Timestamps"><span class="n"><span class="pre">Timestamps</span></span></a><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">timestamps</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N7rko_lio4core3LIO13register_scanE14Vector3sVectorRK10Timestamps" title="Link to this definition">¶</a><br /></dt>
+<dd><p>Register a LiDAR scan, applying deskewing based on the initial motion guess and clipping points beyond valid range. </p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>scan</strong> – Input raw point cloud. </p></li>
+<li><p><strong>timestamps</strong> – Absolute per-point timestamps, plus the scan’s own min/max, as already computed by process_timestamps. </p></li>
+</ul>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>Deskewed and clipped point cloud. </p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4N7rko_lio4core3LIO13register_scanERKN6Sophus4SE3sE14Vector3sVectorRK10Timestamps">
+<span id="_CPPv3N7rko_lio4core3LIO13register_scanERKN6Sophus4SE3sE14Vector3sVectorRK10Timestamps"></span><span id="_CPPv2N7rko_lio4core3LIO13register_scanERKN6Sophus4SE3sE14Vector3sVectorRK10Timestamps"></span><span id="rko_lio::core::LIO::register_scan__Sophus::SE3sCR.Vector3sVector.TimestampsCR"></span><span class="target" id="classrko__lio_1_1core_1_1LIO_1a68d76c941b7c008f86e6bf709236b5b6"></span><a class="reference internal" href="typedef_namespacerko__lio_1_1core_1a2d93dc5163036089284602b27131bf8a.html#_CPPv4N7rko_lio4core14Vector3sVectorE" title="rko_lio::core::Vector3sVector"><span class="n"><span class="pre">Vector3sVector</span></span></a><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">register_scan</span></span></span><span class="sig-paren">(</span><span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">Sophus</span></span><span class="p"><span class="pre">::</span></span><a class="reference internal" href="typedef_util_8hpp_1a21dbf83685c5a29f4829a5bcc2681bfd.html#_CPPv4N6Sophus4SE3sE" title="Sophus::SE3s"><span class="n"><span class="pre">SE3s</span></span></a><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">extrinsic_lidar2base</span></span>, <a class="reference internal" href="typedef_namespacerko__lio_1_1core_1a2d93dc5163036089284602b27131bf8a.html#_CPPv4N7rko_lio4core14Vector3sVectorE" title="rko_lio::core::Vector3sVector"><span class="n"><span class="pre">Vector3sVector</span></span></a><span class="w"> </span><span class="n sig-param"><span class="pre">scan</span></span>, <span class="k"><span class="pre">const</span></span><span class="w"> </span><a class="reference internal" href="structrko__lio_1_1core_1_1Timestamps.html#_CPPv4N7rko_lio4core10TimestampsE" title="rko_lio::core::Timestamps"><span class="n"><span class="pre">Timestamps</span></span></a><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">timestamps</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N7rko_lio4core3LIO13register_scanERKN6Sophus4SE3sE14Vector3sVectorRK10Timestamps" title="Link to this definition">¶</a><br /></dt>
+<dd><p>Register a LiDAR scan for which the extrinsic calibration from lidar to base has already been applied. </p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>extrinsic_lidar2base</strong> – Extrinsic from lidar to base frame. </p></li>
+<li><p><strong>scan</strong> – Input raw point cloud. </p></li>
+<li><p><strong>timestamps</strong> – Absolute per-point timestamps, plus the scan’s own min/max, as already computed by process_timestamps. </p></li>
+</ul>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>Deskewed and clipped scan, in the base frame. </p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4N7rko_lio4core3LIO7restartEv">
+<span id="_CPPv3N7rko_lio4core3LIO7restartEv"></span><span id="_CPPv2N7rko_lio4core3LIO7restartEv"></span><span id="rko_lio::core::LIO::restart"></span><span class="target" id="classrko__lio_1_1core_1_1LIO_1a78e307def8ee46ebe82a6de7a33c7bf6"></span><span class="kt"><span class="pre">void</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">restart</span></span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N7rko_lio4core3LIO7restartEv" title="Link to this definition">¶</a><br /></dt>
+<dd><p>Restart, treating the next scan as if it were the first. </p>
+<p>Forces <code class="docutils literal notranslate"><span class="pre">config.initialization_phase</span></code> off. </p>
+</dd></dl>
+
+</div>
+<div class="breathe-sectiondef docutils container">
+<p class="breathe-sectiondef-title rubric" id="breathe-section-title-public-members">Public Members</p>
+<dl class="cpp var">
+<dt class="sig sig-object cpp" id="_CPPv4N7rko_lio4core3LIO6configE">
+<span id="_CPPv3N7rko_lio4core3LIO6configE"></span><span id="_CPPv2N7rko_lio4core3LIO6configE"></span><span id="rko_lio::core::LIO::config__Config"></span><span class="target" id="classrko__lio_1_1core_1_1LIO_1a1f4be69c50c49c4290265d8ad6058a66"></span><a class="reference internal" href="#_CPPv4N7rko_lio4core3LIO6ConfigE" title="rko_lio::core::LIO::Config"><span class="n"><span class="pre">Config</span></span></a><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">config</span></span></span><a class="headerlink" href="#_CPPv4N7rko_lio4core3LIO6configE" title="Link to this definition">¶</a><br /></dt>
+<dd><p>Configuration parameters. </p>
+</dd></dl>
+
+<dl class="cpp var">
+<dt class="sig sig-object cpp" id="_CPPv4N7rko_lio4core3LIO3mapE">
+<span id="_CPPv3N7rko_lio4core3LIO3mapE"></span><span id="_CPPv2N7rko_lio4core3LIO3mapE"></span><span id="rko_lio::core::LIO::map__VoxelHashMap"></span><span class="target" id="classrko__lio_1_1core_1_1LIO_1a30d4d61c9e0261e0e07bb3aff06710c8"></span><a class="reference internal" href="classrko__lio_1_1core_1_1VoxelHashMap.html#_CPPv4N7rko_lio4core12VoxelHashMapE" title="rko_lio::core::VoxelHashMap"><span class="n"><span class="pre">VoxelHashMap</span></span></a><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">map</span></span></span><a class="headerlink" href="#_CPPv4N7rko_lio4core3LIO3mapE" title="Link to this definition">¶</a><br /></dt>
+<dd><p>Local map. </p>
+</dd></dl>
+
+<dl class="cpp var">
+<dt class="sig sig-object cpp" id="_CPPv4N7rko_lio4core3LIO5arenaE">
+<span id="_CPPv3N7rko_lio4core3LIO5arenaE"></span><span id="_CPPv2N7rko_lio4core3LIO5arenaE"></span><span id="rko_lio::core::LIO::arena__tbb::task_arena"></span><span class="target" id="classrko__lio_1_1core_1_1LIO_1ac02d8c6dce57bab05b7e1285ee23efd5"></span><span class="n"><span class="pre">tbb</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">task_arena</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">arena</span></span></span><a class="headerlink" href="#_CPPv4N7rko_lio4core3LIO5arenaE" title="Link to this definition">¶</a><br /></dt>
+<dd><p>Bounds ICP parallelism to max_num_threads without touching any other TBB user in the process. </p>
+</dd></dl>
+
+<dl class="cpp var">
+<dt class="sig sig-object cpp" id="_CPPv4N7rko_lio4core3LIO11lidar_stateE">
+<span id="_CPPv3N7rko_lio4core3LIO11lidar_stateE"></span><span id="_CPPv2N7rko_lio4core3LIO11lidar_stateE"></span><span id="rko_lio::core::LIO::lidar_state__State"></span><span class="target" id="classrko__lio_1_1core_1_1LIO_1a6b081409691284a8344fa25b573f0467"></span><a class="reference internal" href="structrko__lio_1_1core_1_1State.html#_CPPv4N7rko_lio4core5StateE" title="rko_lio::core::State"><span class="n"><span class="pre">State</span></span></a><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">lidar_state</span></span></span><a class="headerlink" href="#_CPPv4N7rko_lio4core3LIO11lidar_stateE" title="Link to this definition">¶</a><br /></dt>
+<dd><p>Current LiDAR state estimate. </p>
+</dd></dl>
+
+<dl class="cpp var">
+<dt class="sig sig-object cpp" id="_CPPv4N7rko_lio4core3LIO8imu_biasE">
+<span id="_CPPv3N7rko_lio4core3LIO8imu_biasE"></span><span id="_CPPv2N7rko_lio4core3LIO8imu_biasE"></span><span id="rko_lio::core::LIO::imu_bias__ImuBias"></span><span class="target" id="classrko__lio_1_1core_1_1LIO_1aedab30ea81941b951314113cd9d3166a"></span><a class="reference internal" href="structrko__lio_1_1core_1_1ImuBias.html#_CPPv4N7rko_lio4core7ImuBiasE" title="rko_lio::core::ImuBias"><span class="n"><span class="pre">ImuBias</span></span></a><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">imu_bias</span></span></span><a class="headerlink" href="#_CPPv4N7rko_lio4core3LIO8imu_biasE" title="Link to this definition">¶</a><br /></dt>
+<dd><p>IMU bias estimates when initialization is enabled. </p>
+</dd></dl>
+
+<dl class="cpp var">
+<dt class="sig sig-object cpp" id="_CPPv4N7rko_lio4core3LIO22mean_body_accelerationE">
+<span id="_CPPv3N7rko_lio4core3LIO22mean_body_accelerationE"></span><span id="_CPPv2N7rko_lio4core3LIO22mean_body_accelerationE"></span><span id="rko_lio::core::LIO::mean_body_acceleration__Eigen::Vector3s"></span><span class="target" id="classrko__lio_1_1core_1_1LIO_1acaef58557031dd11624aea7cc84e0c2e"></span><span class="n"><span class="pre">Eigen</span></span><span class="p"><span class="pre">::</span></span><a class="reference internal" href="typedef_util_8hpp_1a1316a413866cbe1f5ede1fdbc3c102e8.html#_CPPv4N5Eigen8Vector3sE" title="Eigen::Vector3s"><span class="n"><span class="pre">Vector3s</span></span></a><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">mean_body_acceleration</span></span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="n"><span class="pre">Eigen</span></span><span class="p"><span class="pre">::</span></span><a class="reference internal" href="typedef_util_8hpp_1a1316a413866cbe1f5ede1fdbc3c102e8.html#_CPPv4N5Eigen8Vector3sE" title="Eigen::Vector3s"><span class="n"><span class="pre">Vector3s</span></span></a><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">Zero</span></span><span class="p"><span class="pre">(</span></span><span class="p"><span class="pre">)</span></span><a class="headerlink" href="#_CPPv4N7rko_lio4core3LIO22mean_body_accelerationE" title="Link to this definition">¶</a><br /></dt>
+<dd><p>Mean body acceleration estimate. </p>
+</dd></dl>
+
+<dl class="cpp var">
+<dt class="sig sig-object cpp" id="_CPPv4N7rko_lio4core3LIO28body_acceleration_covarianceE">
+<span id="_CPPv3N7rko_lio4core3LIO28body_acceleration_covarianceE"></span><span id="_CPPv2N7rko_lio4core3LIO28body_acceleration_covarianceE"></span><span id="rko_lio::core::LIO::body_acceleration_covariance__Eigen::Matrix3s"></span><span class="target" id="classrko__lio_1_1core_1_1LIO_1a81ef741f00c23279b2f1dcf08cc20e29"></span><span class="n"><span class="pre">Eigen</span></span><span class="p"><span class="pre">::</span></span><a class="reference internal" href="typedef_util_8hpp_1a8b24d41ccacbaf4c30cb8c86bee9eea2.html#_CPPv4N5Eigen8Matrix3sE" title="Eigen::Matrix3s"><span class="n"><span class="pre">Matrix3s</span></span></a><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">body_acceleration_covariance</span></span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="n"><span class="pre">Eigen</span></span><span class="p"><span class="pre">::</span></span><a class="reference internal" href="typedef_util_8hpp_1a8b24d41ccacbaf4c30cb8c86bee9eea2.html#_CPPv4N5Eigen8Matrix3sE" title="Eigen::Matrix3s"><span class="n"><span class="pre">Matrix3s</span></span></a><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">Identity</span></span><span class="p"><span class="pre">(</span></span><span class="p"><span class="pre">)</span></span><a class="headerlink" href="#_CPPv4N7rko_lio4core3LIO28body_acceleration_covarianceE" title="Link to this definition">¶</a><br /></dt>
+<dd><p>Covariance of body acceleration estimate. </p>
+</dd></dl>
+
+<dl class="cpp var">
+<dt class="sig sig-object cpp" id="_CPPv4N7rko_lio4core3LIO14interval_statsE">
+<span id="_CPPv3N7rko_lio4core3LIO14interval_statsE"></span><span id="_CPPv2N7rko_lio4core3LIO14interval_statsE"></span><span id="rko_lio::core::LIO::interval_stats__IntervalStats"></span><span class="target" id="classrko__lio_1_1core_1_1LIO_1a9b89efdfdcc0ab01ef3fd6caaadb69d2"></span><a class="reference internal" href="structrko__lio_1_1core_1_1IntervalStats.html#_CPPv4N7rko_lio4core13IntervalStatsE" title="rko_lio::core::IntervalStats"><span class="n"><span class="pre">IntervalStats</span></span></a><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">interval_stats</span></span></span><a class="headerlink" href="#_CPPv4N7rko_lio4core3LIO14interval_statsE" title="Link to this definition">¶</a><br /></dt>
+<dd><p>IMU measurement statistics since last LiDAR frame. </p>
+</dd></dl>
+
+<dl class="cpp var">
+<dt class="sig sig-object cpp" id="_CPPv4N7rko_lio4core3LIO11reset_countE">
+<span id="_CPPv3N7rko_lio4core3LIO11reset_countE"></span><span id="_CPPv2N7rko_lio4core3LIO11reset_countE"></span><span id="rko_lio::core::LIO::reset_count__std::s"></span><span class="target" id="classrko__lio_1_1core_1_1LIO_1ade4c3c3fdebb0625fcc1091c737b73d9"></span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">size_t</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">reset_count</span></span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="m"><span class="pre">0</span></span><a class="headerlink" href="#_CPPv4N7rko_lio4core3LIO11reset_countE" title="Link to this definition">¶</a><br /></dt>
+<dd><p>How many times <code class="docutils literal notranslate"><span class="pre">reset()</span></code> has been called. </p>
+</dd></dl>
+
+<dl class="cpp var">
+<dt class="sig sig-object cpp" id="_CPPv4N7rko_lio4core3LIO21poses_with_timestampsE">
+<span id="_CPPv3N7rko_lio4core3LIO21poses_with_timestampsE"></span><span id="_CPPv2N7rko_lio4core3LIO21poses_with_timestampsE"></span><span id="rko_lio::core::LIO::poses_with_timestamps__std::vector:std::pair:Nsec.Sophus::SE3s::"></span><span class="target" id="classrko__lio_1_1core_1_1LIO_1abbe45d6d4a850ff4f05ee3653e55d431"></span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">vector</span></span><span class="p"><span class="pre">&lt;</span></span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">pair</span></span><span class="p"><span class="pre">&lt;</span></span><a class="reference internal" href="typedef_namespacerko__lio_1_1core_1a7db9a3cc24453fe8750ab5fe17d4c5a6.html#_CPPv4N7rko_lio4core4NsecE" title="rko_lio::core::Nsec"><span class="n"><span class="pre">Nsec</span></span></a><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="n"><span class="pre">Sophus</span></span><span class="p"><span class="pre">::</span></span><a class="reference internal" href="typedef_util_8hpp_1a21dbf83685c5a29f4829a5bcc2681bfd.html#_CPPv4N6Sophus4SE3sE" title="Sophus::SE3s"><span class="n"><span class="pre">SE3s</span></span></a><span class="p"><span class="pre">&gt;</span></span><span class="p"><span class="pre">&gt;</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">poses_with_timestamps</span></span></span><a class="headerlink" href="#_CPPv4N7rko_lio4core3LIO21poses_with_timestampsE" title="Link to this definition">¶</a><br /></dt>
+<dd><p>Sequence of registered scan poses with corresponding timestamps. </p>
+</dd></dl>
+
+<dl class="cpp var">
+<dt class="sig sig-object cpp" id="_CPPv4N7rko_lio4core3LIO9imu_stateE">
+<span id="_CPPv3N7rko_lio4core3LIO9imu_stateE"></span><span id="_CPPv2N7rko_lio4core3LIO9imu_stateE"></span><span id="rko_lio::core::LIO::imu_state__State"></span><span class="target" id="classrko__lio_1_1core_1_1LIO_1a582d6fd74013b8c85784326bc45fb7c0"></span><a class="reference internal" href="structrko__lio_1_1core_1_1State.html#_CPPv4N7rko_lio4core5StateE" title="rko_lio::core::State"><span class="n"><span class="pre">State</span></span></a><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">imu_state</span></span></span><a class="headerlink" href="#_CPPv4N7rko_lio4core3LIO9imu_stateE" title="Link to this definition">¶</a><br /></dt>
+<dd><p>Base-frame state propagated from IMU measurements. </p>
+<p>Runs ahead of <code class="docutils literal notranslate"><a class="reference internal" href="#classrko__lio_1_1core_1_1LIO_1a6b081409691284a8344fa25b573f0467"><span class="std std-ref"><span class="pre">lidar_state</span></span></a></code> between scans; reset to the optimized lidar pose after each successful registration. Used for gravity compensation and for publishing IMU-rate odometry from the ROS wrapper. </p>
+</dd></dl>
+
+</div>
+<dl class="cpp struct">
+<dt class="sig sig-object cpp" id="_CPPv4N7rko_lio4core3LIO6ConfigE">
+<span id="_CPPv3N7rko_lio4core3LIO6ConfigE"></span><span id="_CPPv2N7rko_lio4core3LIO6ConfigE"></span><span id="rko_lio::core::LIO::Config"></span><span class="target" id="structrko__lio_1_1core_1_1LIO_1_1Config"></span><span class="k"><span class="pre">struct</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">Config</span></span></span><a class="headerlink" href="#_CPPv4N7rko_lio4core3LIO6ConfigE" title="Link to this definition">¶</a><br /></dt>
+<dd><p>Configuration parameters for odometry. </p>
+<div class="breathe-sectiondef docutils container">
+<p class="breathe-sectiondef-title rubric" id="breathe-section-title-public-members">Public Members</p>
+<dl class="cpp var">
+<dt class="sig sig-object cpp" id="_CPPv4N7rko_lio4core3LIO6Config6deskewE">
+<span id="_CPPv3N7rko_lio4core3LIO6Config6deskewE"></span><span id="_CPPv2N7rko_lio4core3LIO6Config6deskewE"></span><span id="rko_lio::core::LIO::Config::deskew__b"></span><span class="target" id="structrko__lio_1_1core_1_1LIO_1_1Config_1a047439a48b3c8afebe95407926efbada"></span><span class="kt"><span class="pre">bool</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">deskew</span></span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="k"><span class="pre">true</span></span><a class="headerlink" href="#_CPPv4N7rko_lio4core3LIO6Config6deskewE" title="Link to this definition">¶</a><br /></dt>
+<dd><p>Enable scan deskewing. </p>
+</dd></dl>
+
+<dl class="cpp var">
+<dt class="sig sig-object cpp" id="_CPPv4N7rko_lio4core3LIO6Config14max_iterationsE">
+<span id="_CPPv3N7rko_lio4core3LIO6Config14max_iterationsE"></span><span id="_CPPv2N7rko_lio4core3LIO6Config14max_iterationsE"></span><span id="rko_lio::core::LIO::Config::max_iterations__s"></span><span class="target" id="structrko__lio_1_1core_1_1LIO_1_1Config_1a9cc9bd40427d206f8349bc330c40aa1f"></span><span class="n"><span class="pre">size_t</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">max_iterations</span></span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="m"><span class="pre">100</span></span><a class="headerlink" href="#_CPPv4N7rko_lio4core3LIO6Config14max_iterationsE" title="Link to this definition">¶</a><br /></dt>
+<dd><p>Maximum number of ICP iterations. </p>
+</dd></dl>
+
+<dl class="cpp var">
+<dt class="sig sig-object cpp" id="_CPPv4N7rko_lio4core3LIO6Config10voxel_sizeE">
+<span id="_CPPv3N7rko_lio4core3LIO6Config10voxel_sizeE"></span><span id="_CPPv2N7rko_lio4core3LIO6Config10voxel_sizeE"></span><span id="rko_lio::core::LIO::Config::voxel_size__Scalar"></span><span class="target" id="structrko__lio_1_1core_1_1LIO_1_1Config_1a67bdbe027a35535e1ead0817708bbf21"></span><span class="n"><span class="pre">Scalar</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">voxel_size</span></span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="m"><span class="pre">1.0</span></span><a class="headerlink" href="#_CPPv4N7rko_lio4core3LIO6Config10voxel_sizeE" title="Link to this definition">¶</a><br /></dt>
+<dd><p>Size of voxel grid (m). </p>
+</dd></dl>
+
+<dl class="cpp var">
+<dt class="sig sig-object cpp" id="_CPPv4N7rko_lio4core3LIO6Config9max_rangeE">
+<span id="_CPPv3N7rko_lio4core3LIO6Config9max_rangeE"></span><span id="_CPPv2N7rko_lio4core3LIO6Config9max_rangeE"></span><span id="rko_lio::core::LIO::Config::max_range__Scalar"></span><span class="target" id="structrko__lio_1_1core_1_1LIO_1_1Config_1a05692713c28ca65ec3a8d17101fc339d"></span><span class="n"><span class="pre">Scalar</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">max_range</span></span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="m"><span class="pre">100.0</span></span><a class="headerlink" href="#_CPPv4N7rko_lio4core3LIO6Config9max_rangeE" title="Link to this definition">¶</a><br /></dt>
+<dd><p>Max points per voxel. </p>
+<p>Maximum lidar range (m). </p>
+</dd></dl>
+
+<dl class="cpp var">
+<dt class="sig sig-object cpp" id="_CPPv4N7rko_lio4core3LIO6Config9min_rangeE">
+<span id="_CPPv3N7rko_lio4core3LIO6Config9min_rangeE"></span><span id="_CPPv2N7rko_lio4core3LIO6Config9min_rangeE"></span><span id="rko_lio::core::LIO::Config::min_range__Scalar"></span><span class="target" id="structrko__lio_1_1core_1_1LIO_1_1Config_1a68e1ae51d4a2f51ed6c056c4ded4305f"></span><span class="n"><span class="pre">Scalar</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">min_range</span></span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="m"><span class="pre">1.0</span></span><a class="headerlink" href="#_CPPv4N7rko_lio4core3LIO6Config9min_rangeE" title="Link to this definition">¶</a><br /></dt>
+<dd><p>Minimum lidar range (m). </p>
+</dd></dl>
+
+<dl class="cpp var">
+<dt class="sig sig-object cpp" id="_CPPv4N7rko_lio4core3LIO6Config21convergence_criterionE">
+<span id="_CPPv3N7rko_lio4core3LIO6Config21convergence_criterionE"></span><span id="_CPPv2N7rko_lio4core3LIO6Config21convergence_criterionE"></span><span id="rko_lio::core::LIO::Config::convergence_criterion__Scalar"></span><span class="target" id="structrko__lio_1_1core_1_1LIO_1_1Config_1a56d0d45436b8a84fff17bcc091db526a"></span><span class="n"><span class="pre">Scalar</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">convergence_criterion</span></span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="m"><span class="pre">1e-5</span></span><a class="headerlink" href="#_CPPv4N7rko_lio4core3LIO6Config21convergence_criterionE" title="Link to this definition">¶</a><br /></dt>
+<dd><p>ICP convergence threshold. </p>
+</dd></dl>
+
+<dl class="cpp var">
+<dt class="sig sig-object cpp" id="_CPPv4N7rko_lio4core3LIO6Config27max_correspondence_distanceE">
+<span id="_CPPv3N7rko_lio4core3LIO6Config27max_correspondence_distanceE"></span><span id="_CPPv2N7rko_lio4core3LIO6Config27max_correspondence_distanceE"></span><span id="rko_lio::core::LIO::Config::max_correspondence_distance__Scalar"></span><span class="target" id="structrko__lio_1_1core_1_1LIO_1_1Config_1ae1d2e741a885898cbc5e71ad510f0b22"></span><span class="n"><span class="pre">Scalar</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">max_correspondence_distance</span></span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="m"><span class="pre">0.5</span></span><a class="headerlink" href="#_CPPv4N7rko_lio4core3LIO6Config27max_correspondence_distanceE" title="Link to this definition">¶</a><br /></dt>
+<dd><p>Max distance for correspondences (m). </p>
+</dd></dl>
+
+<dl class="cpp var">
+<dt class="sig sig-object cpp" id="_CPPv4N7rko_lio4core3LIO6Config15max_num_threadsE">
+<span id="_CPPv3N7rko_lio4core3LIO6Config15max_num_threadsE"></span><span id="_CPPv2N7rko_lio4core3LIO6Config15max_num_threadsE"></span><span id="rko_lio::core::LIO::Config::max_num_threads__i"></span><span class="target" id="structrko__lio_1_1core_1_1LIO_1_1Config_1a5089f617d86e9ae45f524c23d322617a"></span><span class="kt"><span class="pre">int</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">max_num_threads</span></span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="m"><span class="pre">1</span></span><a class="headerlink" href="#_CPPv4N7rko_lio4core3LIO6Config15max_num_threadsE" title="Link to this definition">¶</a><br /></dt>
+<dd><p>Thread count for data association (0 = automatic). </p>
+</dd></dl>
+
+<dl class="cpp var">
+<dt class="sig sig-object cpp" id="_CPPv4N7rko_lio4core3LIO6Config20initialization_phaseE">
+<span id="_CPPv3N7rko_lio4core3LIO6Config20initialization_phaseE"></span><span id="_CPPv2N7rko_lio4core3LIO6Config20initialization_phaseE"></span><span id="rko_lio::core::LIO::Config::initialization_phase__b"></span><span class="target" id="structrko__lio_1_1core_1_1LIO_1_1Config_1a2d65fe516d188013b626c20f1bc583e2"></span><span class="kt"><span class="pre">bool</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">initialization_phase</span></span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="k"><span class="pre">false</span></span><a class="headerlink" href="#_CPPv4N7rko_lio4core3LIO6Config20initialization_phaseE" title="Link to this definition">¶</a><br /></dt>
+<dd><p>Enable initialization phase. </p>
+</dd></dl>
+
+<dl class="cpp var">
+<dt class="sig sig-object cpp" id="_CPPv4N7rko_lio4core3LIO6Config17max_expected_jerkE">
+<span id="_CPPv3N7rko_lio4core3LIO6Config17max_expected_jerkE"></span><span id="_CPPv2N7rko_lio4core3LIO6Config17max_expected_jerkE"></span><span id="rko_lio::core::LIO::Config::max_expected_jerk__Scalar"></span><span class="target" id="structrko__lio_1_1core_1_1LIO_1_1Config_1a31eee3140c675a6232ebd602db723fa0"></span><span class="n"><span class="pre">Scalar</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">max_expected_jerk</span></span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="m"><span class="pre">3</span></span><a class="headerlink" href="#_CPPv4N7rko_lio4core3LIO6Config17max_expected_jerkE" title="Link to this definition">¶</a><br /></dt>
+<dd><p>Maximum expected jerk (m/s³). </p>
+</dd></dl>
+
+<dl class="cpp var">
+<dt class="sig sig-object cpp" id="_CPPv4N7rko_lio4core3LIO6Config17double_downsampleE">
+<span id="_CPPv3N7rko_lio4core3LIO6Config17double_downsampleE"></span><span id="_CPPv2N7rko_lio4core3LIO6Config17double_downsampleE"></span><span id="rko_lio::core::LIO::Config::double_downsample__b"></span><span class="target" id="structrko__lio_1_1core_1_1LIO_1_1Config_1ae87229b29b2760d18c47d3b3c67c40ba"></span><span class="kt"><span class="pre">bool</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">double_downsample</span></span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="k"><span class="pre">true</span></span><a class="headerlink" href="#_CPPv4N7rko_lio4core3LIO6Config17double_downsampleE" title="Link to this definition">¶</a><br /></dt>
+<dd><p>Enable double downsampling. </p>
+</dd></dl>
+
+<dl class="cpp var">
+<dt class="sig sig-object cpp" id="_CPPv4N7rko_lio4core3LIO6Config8min_betaE">
+<span id="_CPPv3N7rko_lio4core3LIO6Config8min_betaE"></span><span id="_CPPv2N7rko_lio4core3LIO6Config8min_betaE"></span><span id="rko_lio::core::LIO::Config::min_beta__Scalar"></span><span class="target" id="structrko__lio_1_1core_1_1LIO_1_1Config_1a5dda354239572c1c5ec162a8735123c0"></span><span class="n"><span class="pre">Scalar</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">min_beta</span></span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="m"><span class="pre">200</span></span><a class="headerlink" href="#_CPPv4N7rko_lio4core3LIO6Config8min_betaE" title="Link to this definition">¶</a><br /></dt>
+<dd><p>Minimum weight for orientation regularization. </p>
+</dd></dl>
+
+</div>
+</dd></dl>
+
+</dd></dl>
+
+</section>
+</section>
+
+
+          </div>
+              <div class="related bottom">
+                &nbsp;
+  <nav id="rellinks">
+    <ul>
+        <li>
+          &larr;
+          <a href="classrko__lio_1_1core_1_1InputError.html" title="Previous document">Class InputError</a>
+        </li>
+        <li>
+          <a href="classrko__lio_1_1core_1_1RegistrationError.html" title="Next document">Class RegistrationError</a>
+          &rarr;
+        </li>
+    </ul>
+  </nav>
+              </div>
+          
+        </div>
+      </div>
+    <div class="clearer"></div>
+  </div>
+    <div class="footer">
+      &#169;2026 Meher Malladi.
+      
+      |
+      Powered by <a href="https://www.sphinx-doc.org/">Sphinx 9.2.0</a>
+      &amp; <a href="https://alabaster.readthedocs.io">Alabaster 1.0.0</a>
+      
+      |
+      <a href="../_sources/generated/classrko__lio_1_1core_1_1LIO.rst.txt"
+          rel="nofollow">Page source</a>
+    </div>
+
+    
+
+    
+  </body>
+</html>

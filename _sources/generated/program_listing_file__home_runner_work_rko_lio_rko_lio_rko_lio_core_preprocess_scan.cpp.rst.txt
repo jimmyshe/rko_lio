@@ -1,0 +1,35 @@
+
+.. _program_listing_file__home_runner_work_rko_lio_rko_lio_rko_lio_core_preprocess_scan.cpp:
+
+Program Listing for File preprocess_scan.cpp
+============================================
+
+|exhale_lsh| :ref:`Return to documentation for file <file__home_runner_work_rko_lio_rko_lio_rko_lio_core_preprocess_scan.cpp>` (``/home/runner/work/rko_lio/rko_lio/rko_lio/core/preprocess_scan.cpp``)
+
+.. |exhale_lsh| unicode:: U+021B0 .. UPWARDS ARROW WITH TIP LEFTWARDS
+
+.. code-block:: cpp
+
+   #include "preprocess_scan.hpp"
+   #include "voxel_down_sample.hpp"
+   
+   #include <cmath>
+   
+   namespace rko_lio::core {
+   
+   PreprocessingResult preprocess_scan(Vector3sVector scan, const LIO::Config& config) {
+     std::erase_if(scan, [&](const auto& point) {
+       const Scalar point_range = point.norm();
+       return !std::isfinite(point_range) || point_range <= config.min_range || point_range >= config.max_range;
+     });
+   
+     if (config.double_downsample) {
+       Vector3sVector downsampled = voxel_down_sample(scan, config.voxel_size * static_cast<Scalar>(0.5));
+       Vector3sVector keypoints = voxel_down_sample(downsampled, config.voxel_size * static_cast<Scalar>(1.5));
+       return {.filtered_scan = std::move(scan), .keypoints = std::move(keypoints), .map_points = std::move(downsampled)};
+     }
+     Vector3sVector keypoints = voxel_down_sample(scan, config.voxel_size);
+     return {.filtered_scan = std::move(scan), .keypoints = std::move(keypoints), .map_points = {}};
+   }
+   
+   } // namespace rko_lio::core

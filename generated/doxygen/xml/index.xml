@@ -1,0 +1,458 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygenindex xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="index.xsd" version="1.15.0" xml:lang="en-US">
+  <compound refid="classrko__lio_1_1ros_1_1BaseNode" kind="class"><name>rko_lio::ros::BaseNode</name>
+    <member refid="classrko__lio_1_1ros_1_1BaseNode_1ae08b9cf4d1ff260c8f4f0edc1636fa17" kind="variable"><name>extrinsic_imu2base</name></member>
+    <member refid="classrko__lio_1_1ros_1_1BaseNode_1a29a338c38af9e74c24814a54b4205902" kind="variable"><name>extrinsic_lidar2base</name></member>
+    <member refid="classrko__lio_1_1ros_1_1BaseNode_1a84e99e77440e1fab650a4358775f1a05" kind="variable"><name>lio</name></member>
+    <member refid="classrko__lio_1_1ros_1_1BaseNode_1af1793fd089d51bc4c418d7263d586562" kind="variable"><name>tf_broadcaster</name></member>
+    <member refid="classrko__lio_1_1ros_1_1BaseNode_1a3331968d3b3174c04e5999e790dc4c4f" kind="variable"><name>publish_map_after</name></member>
+    <member refid="classrko__lio_1_1ros_1_1BaseNode_1a2ec7830c65011910f9dd7314a485bf5e" kind="variable"><name>node</name></member>
+    <member refid="classrko__lio_1_1ros_1_1BaseNode_1a3e6bd9beb864c2d80b789f76d0022447" kind="variable"><name>timestamp_proc_config</name></member>
+    <member refid="classrko__lio_1_1ros_1_1BaseNode_1a11ff8ee46c5b3ca79d0fd9aecf2ce025" kind="variable"><name>tf_listener</name></member>
+    <member refid="classrko__lio_1_1ros_1_1BaseNode_1a16ceefdd48a159e21f6e58ba0fef1a75" kind="variable"><name>tf_buffer</name></member>
+    <member refid="classrko__lio_1_1ros_1_1BaseNode_1a7029d4798385c83320ceb7335d6628a9" kind="variable"><name>odom_publisher</name></member>
+    <member refid="classrko__lio_1_1ros_1_1BaseNode_1a06912bbf34df92839933ade4c68586a0" kind="variable"><name>frame_publisher</name></member>
+    <member refid="classrko__lio_1_1ros_1_1BaseNode_1aea83b9c5a547999ee0dc1ae096e92009" kind="variable"><name>map_publisher</name></member>
+    <member refid="classrko__lio_1_1ros_1_1BaseNode_1acbf1e9c305d415f4fce37874e2b4f585" kind="variable"><name>lidar_accel_publisher</name></member>
+    <member refid="classrko__lio_1_1ros_1_1BaseNode_1ad710a2a0a7fea2b4f7e4dd69d3c5b1d6" kind="variable"><name>reset_count_publisher</name></member>
+    <member refid="classrko__lio_1_1ros_1_1BaseNode_1a5fa18b17bd57a3db3e4679504fe32e2e" kind="variable"><name>imu_topic</name></member>
+    <member refid="classrko__lio_1_1ros_1_1BaseNode_1a1593d0b0267fc265d9a8cc78d435c29d" kind="variable"><name>imu_frame</name></member>
+    <member refid="classrko__lio_1_1ros_1_1BaseNode_1a14b98efbded9dfa784e0aa795f785bbf" kind="variable"><name>lidar_topic</name></member>
+    <member refid="classrko__lio_1_1ros_1_1BaseNode_1a669856bc3970c7872c78a99d78f0bc87" kind="variable"><name>lidar_frame</name></member>
+    <member refid="classrko__lio_1_1ros_1_1BaseNode_1aacbece9df2087272d75480fa2137f419" kind="variable"><name>base_frame</name></member>
+    <member refid="classrko__lio_1_1ros_1_1BaseNode_1a17feaf7d2d4590eca24d87280f77b21a" kind="variable"><name>odom_frame</name></member>
+    <member refid="classrko__lio_1_1ros_1_1BaseNode_1af065e60acdb927b346b2c9f3b68af504" kind="variable"><name>odom_topic</name></member>
+    <member refid="classrko__lio_1_1ros_1_1BaseNode_1a8bc20a80d8d8efcda0d1106e2aa61f30" kind="variable"><name>map_topic</name></member>
+    <member refid="classrko__lio_1_1ros_1_1BaseNode_1a8d2cfe9221c19ca3a53dd1498c0573af" kind="variable"><name>deskewed_scan_topic</name></member>
+    <member refid="classrko__lio_1_1ros_1_1BaseNode_1adf575671c2b74582e831e5d9a8fefe36" kind="variable"><name>results_dir</name></member>
+    <member refid="classrko__lio_1_1ros_1_1BaseNode_1ac4aa545318868ed459b328398e5b39de" kind="variable"><name>run_name</name></member>
+    <member refid="classrko__lio_1_1ros_1_1BaseNode_1a065f035917e22a80aa1e18cb1b43a22e" kind="variable"><name>local_map_mutex</name></member>
+    <member refid="classrko__lio_1_1ros_1_1BaseNode_1ab7a49a347fd805a7ce2ba91cb700671e" kind="variable"><name>dump_results</name></member>
+    <member refid="classrko__lio_1_1ros_1_1BaseNode_1a032de1bdd5984d28cc6d6785b9fd89dc" kind="variable"><name>invert_odom_tf</name></member>
+    <member refid="classrko__lio_1_1ros_1_1BaseNode_1abf4d6745652fb6e310dc507849cadaee" kind="variable"><name>publish_lidar_acceleration</name></member>
+    <member refid="classrko__lio_1_1ros_1_1BaseNode_1af1c6cb845774b666681e470b78dafcbc" kind="variable"><name>publish_deskewed_scan</name></member>
+    <member refid="classrko__lio_1_1ros_1_1BaseNode_1a28f3994bca8ca065b3196725c000b44a" kind="variable"><name>publish_local_map</name></member>
+    <member refid="classrko__lio_1_1ros_1_1BaseNode_1afbeabe15939267091aa36d19c7525c36" kind="variable"><name>extrinsics_set</name></member>
+    <member refid="classrko__lio_1_1ros_1_1BaseNode_1a0e7f3a1d69b1a3e0c9260abe4cb2384b" kind="variable"><name>reset_on_registration_error</name></member>
+    <member refid="classrko__lio_1_1ros_1_1BaseNode_1a38281b7e81e2292088a68b2fd2716003" kind="variable"><name>atomic_node_running</name></member>
+    <member refid="classrko__lio_1_1ros_1_1BaseNode_1a79af533f4aa1e9288d11ba3886abca4b" kind="variable"><name>shutdown_handle</name></member>
+    <member refid="classrko__lio_1_1ros_1_1BaseNode_1aebf05b589391fc4c4ca97de6acbad630" kind="variable"><name>map_publish_thread</name></member>
+    <member refid="classrko__lio_1_1ros_1_1BaseNode_1aff39f656667853f6bd7b46c26be0eeab" kind="function"><name>BaseNode</name></member>
+    <member refid="classrko__lio_1_1ros_1_1BaseNode_1ad3fac1c1fc245199be7e5c8cb9b264f9" kind="function"><name>BaseNode</name></member>
+    <member refid="classrko__lio_1_1ros_1_1BaseNode_1a30875a75d450b8900c08ee0dbe11e62c" kind="function"><name>parse_cli_extrinsics</name></member>
+    <member refid="classrko__lio_1_1ros_1_1BaseNode_1a9adaaf7d3c7d0d969066754e162d38b3" kind="function"><name>check_and_set_extrinsics</name></member>
+    <member refid="classrko__lio_1_1ros_1_1BaseNode_1ad7b2a2d1b22705fdadd654756ab4d32b" kind="function"><name>ensure_frame_and_extrinsics</name></member>
+    <member refid="classrko__lio_1_1ros_1_1BaseNode_1a947c71f784d1958678f4392300ec64f2" kind="function"><name>process_lidar_msg</name></member>
+    <member refid="classrko__lio_1_1ros_1_1BaseNode_1ae4a9c83881fcd1caa878bb2c3f823d29" kind="function"><name>register_scan_locked</name></member>
+    <member refid="classrko__lio_1_1ros_1_1BaseNode_1aa382e722f5f637a06ace7b2a6de3ff2c" kind="function"><name>publish_lidar_outputs</name></member>
+    <member refid="classrko__lio_1_1ros_1_1BaseNode_1a886af9f92ef9734085f99ae5e770b1cb" kind="function"><name>publish_odometry</name></member>
+    <member refid="classrko__lio_1_1ros_1_1BaseNode_1a404fef7df2bc45e8e080323888e7089d" kind="function"><name>publish_tf</name></member>
+    <member refid="classrko__lio_1_1ros_1_1BaseNode_1a14f5fe9f25828fe882c315ca0dd4510b" kind="function"><name>publish_lidar_accel</name></member>
+    <member refid="classrko__lio_1_1ros_1_1BaseNode_1acdc4ef902102131dbbb350afea921b17" kind="function"><name>publish_map_loop</name></member>
+    <member refid="classrko__lio_1_1ros_1_1BaseNode_1a48110c62e37b6784f72849ab1e5d3b1a" kind="function"><name>dump_results_to_disk</name></member>
+    <member refid="classrko__lio_1_1ros_1_1BaseNode_1a74cca752f9a55cd88a71a97a4edc9ad1" kind="function"><name>reset_odometry</name></member>
+    <member refid="classrko__lio_1_1ros_1_1BaseNode_1aaa03e3f3624f707e83921ceef9487baf" kind="function"><name>~BaseNode</name></member>
+    <member refid="classrko__lio_1_1ros_1_1BaseNode_1a97828ac5e49b5ca71e24942d8f1b2558" kind="function"><name>BaseNode</name></member>
+    <member refid="classrko__lio_1_1ros_1_1BaseNode_1a0980b22806ae53111cf4ea96cf76d386" kind="function"><name>BaseNode</name></member>
+    <member refid="classrko__lio_1_1ros_1_1BaseNode_1afc7aeb8eeeb14ef35e535ce74193db6f" kind="function"><name>operator=</name></member>
+    <member refid="classrko__lio_1_1ros_1_1BaseNode_1ab7033afa34770e24f465bbe2a73444ca" kind="function"><name>operator=</name></member>
+  </compound>
+  <compound refid="classrko__lio_1_1ros_1_1utils_1_1BufferableBag" kind="class"><name>rko_lio::ros::utils::BufferableBag</name>
+    <member refid="classrko__lio_1_1ros_1_1utils_1_1BufferableBag_1a003760041048b1ee1644dd28e55247ee" kind="variable"><name>tf_buffer_</name></member>
+    <member refid="classrko__lio_1_1ros_1_1utils_1_1BufferableBag_1a4601dd851dfca3b4d52866b70fea8402" kind="variable"><name>bag_reader_</name></member>
+    <member refid="classrko__lio_1_1ros_1_1utils_1_1BufferableBag_1a8ed2f6056433094702638f3fc0982f92" kind="variable"><name>serializer_</name></member>
+    <member refid="classrko__lio_1_1ros_1_1utils_1_1BufferableBag_1adabaf3c114aca738bc1c57234107aca7" kind="variable"><name>buffer_</name></member>
+    <member refid="classrko__lio_1_1ros_1_1utils_1_1BufferableBag_1a9ffbf02e26f537eb15e0145d817eaacf" kind="variable"><name>buffer_size_</name></member>
+    <member refid="classrko__lio_1_1ros_1_1utils_1_1BufferableBag_1adf970f1c1e8c83d1c2e29b85d173d1cb" kind="variable"><name>topics_</name></member>
+    <member refid="classrko__lio_1_1ros_1_1utils_1_1BufferableBag_1a1aece11fbc2332f540154a0e5f756fc1" kind="variable"><name>message_count_</name></member>
+    <member refid="classrko__lio_1_1ros_1_1utils_1_1BufferableBag_1a020669f82be9ba6afacf59fac90e1412" kind="function"><name>BufferableBag</name></member>
+    <member refid="classrko__lio_1_1ros_1_1utils_1_1BufferableBag_1ac3a399562a403b1635a637d7782cb876" kind="function"><name>message_count</name></member>
+    <member refid="classrko__lio_1_1ros_1_1utils_1_1BufferableBag_1a741715b930eb62d75a7a75f4d698f7ce" kind="function"><name>topic_type</name></member>
+    <member refid="classrko__lio_1_1ros_1_1utils_1_1BufferableBag_1af7576b488166fddaa1ab0fdb1dc0e4fe" kind="function"><name>BufferMessages</name></member>
+    <member refid="classrko__lio_1_1ros_1_1utils_1_1BufferableBag_1a3c912f950a8411715d2194b6cbe04866" kind="function"><name>PopNextMessage</name></member>
+    <member refid="classrko__lio_1_1ros_1_1utils_1_1BufferableBag_1a67df53ba64b89ba36905b177a7ab2463" kind="function"><name>finished</name></member>
+    <member refid="classrko__lio_1_1ros_1_1utils_1_1BufferableBag_1a7498145b5a13543c1f920f416034f970" kind="function"><name>close</name></member>
+    <member refid="classrko__lio_1_1ros_1_1utils_1_1BufferableBag_1a9833613f940108d40a942a154e4a7d96" kind="function"><name>load_tf_static</name></member>
+    <member refid="classrko__lio_1_1ros_1_1utils_1_1BufferableBag_1a84e4a99fb3e17a59b6b76ee3a7b5d4f1" kind="function"><name>apply_tf_message</name></member>
+  </compound>
+  <compound refid="structrko__lio_1_1core_1_1LIO_1_1Config" kind="struct"><name>rko_lio::core::LIO::Config</name>
+    <member refid="structrko__lio_1_1core_1_1LIO_1_1Config_1a047439a48b3c8afebe95407926efbada" kind="variable"><name>deskew</name></member>
+    <member refid="structrko__lio_1_1core_1_1LIO_1_1Config_1a9cc9bd40427d206f8349bc330c40aa1f" kind="variable"><name>max_iterations</name></member>
+    <member refid="structrko__lio_1_1core_1_1LIO_1_1Config_1a67bdbe027a35535e1ead0817708bbf21" kind="variable"><name>voxel_size</name></member>
+    <member refid="structrko__lio_1_1core_1_1LIO_1_1Config_1a05692713c28ca65ec3a8d17101fc339d" kind="variable"><name>max_range</name></member>
+    <member refid="structrko__lio_1_1core_1_1LIO_1_1Config_1a68e1ae51d4a2f51ed6c056c4ded4305f" kind="variable"><name>min_range</name></member>
+    <member refid="structrko__lio_1_1core_1_1LIO_1_1Config_1a56d0d45436b8a84fff17bcc091db526a" kind="variable"><name>convergence_criterion</name></member>
+    <member refid="structrko__lio_1_1core_1_1LIO_1_1Config_1ae1d2e741a885898cbc5e71ad510f0b22" kind="variable"><name>max_correspondence_distance</name></member>
+    <member refid="structrko__lio_1_1core_1_1LIO_1_1Config_1a5089f617d86e9ae45f524c23d322617a" kind="variable"><name>max_num_threads</name></member>
+    <member refid="structrko__lio_1_1core_1_1LIO_1_1Config_1a2d65fe516d188013b626c20f1bc583e2" kind="variable"><name>initialization_phase</name></member>
+    <member refid="structrko__lio_1_1core_1_1LIO_1_1Config_1a31eee3140c675a6232ebd602db723fa0" kind="variable"><name>max_expected_jerk</name></member>
+    <member refid="structrko__lio_1_1core_1_1LIO_1_1Config_1ae87229b29b2760d18c47d3b3c67c40ba" kind="variable"><name>double_downsample</name></member>
+    <member refid="structrko__lio_1_1core_1_1LIO_1_1Config_1a5dda354239572c1c5ec162a8735123c0" kind="variable"><name>min_beta</name></member>
+  </compound>
+  <compound refid="structrko__lio_1_1core_1_1ImuBias" kind="struct"><name>rko_lio::core::ImuBias</name>
+    <member refid="structrko__lio_1_1core_1_1ImuBias_1afc7a0855fb3b723d0e20e7243c4ec6df" kind="variable"><name>accelerometer</name></member>
+    <member refid="structrko__lio_1_1core_1_1ImuBias_1ac0116f0168b2985f5b897bae9bb33e3f" kind="variable"><name>gyroscope</name></member>
+  </compound>
+  <compound refid="structrko__lio_1_1core_1_1ImuControl" kind="struct"><name>rko_lio::core::ImuControl</name>
+    <member refid="structrko__lio_1_1core_1_1ImuControl_1af0c96965e07ba0e0b9b05b77adea4479" kind="variable"><name>time</name></member>
+    <member refid="structrko__lio_1_1core_1_1ImuControl_1aa464e612c2c4b1435915cdb079f60753" kind="variable"><name>acceleration</name></member>
+    <member refid="structrko__lio_1_1core_1_1ImuControl_1a28f04573d1fc420e9701cf615b4fb1b1" kind="variable"><name>angular_velocity</name></member>
+  </compound>
+  <compound refid="classrko__lio_1_1core_1_1InputError" kind="class"><name>rko_lio::core::InputError</name>
+  </compound>
+  <compound refid="structrko__lio_1_1core_1_1IntervalStats" kind="struct"><name>rko_lio::core::IntervalStats</name>
+    <member refid="structrko__lio_1_1core_1_1IntervalStats_1ad03a2f9676e4eb163dc180dd707fd26c" kind="variable"><name>imu_count</name></member>
+    <member refid="structrko__lio_1_1core_1_1IntervalStats_1a4e2966e0e84a6b5824b24f3b7a63fc02" kind="variable"><name>angular_velocity_sum</name></member>
+    <member refid="structrko__lio_1_1core_1_1IntervalStats_1a5edfca29450269f3f4bce4670948d6b0" kind="variable"><name>body_acceleration_sum</name></member>
+    <member refid="structrko__lio_1_1core_1_1IntervalStats_1af96d42b3db00350ec398257e78606fbf" kind="variable"><name>imu_acceleration_sum</name></member>
+    <member refid="structrko__lio_1_1core_1_1IntervalStats_1af1abe33ec46d8cedfad2bc74479a2c46" kind="variable"><name>imu_accel_mag_mean</name></member>
+    <member refid="structrko__lio_1_1core_1_1IntervalStats_1af66327f9f7b18f90a4bb6d1a7be904f0" kind="variable"><name>welford_sum_of_squares</name></member>
+    <member refid="structrko__lio_1_1core_1_1IntervalStats_1aa21405300771c69fea6e8393362d4903" kind="function"><name>update</name></member>
+    <member refid="structrko__lio_1_1core_1_1IntervalStats_1a93353da910829b6fc1525b55d99fd280" kind="function"><name>reset</name></member>
+  </compound>
+  <compound refid="structrko__lio_1_1ros_1_1utils_1_1LidarDeserializer" kind="struct"><name>rko_lio::ros::utils::LidarDeserializer</name>
+    <member refid="structrko__lio_1_1ros_1_1utils_1_1LidarDeserializer_1a57f9a3df6715c4827e71fbd5037fd374" kind="variable"><name>codec</name></member>
+    <member refid="structrko__lio_1_1ros_1_1utils_1_1LidarDeserializer_1a59e9ed37ec468a627438149f1f587127" kind="variable"><name>decoder</name></member>
+    <member refid="structrko__lio_1_1ros_1_1utils_1_1LidarDeserializer_1af71f38eeb760971408e9792471449489" kind="function"><name>LidarDeserializer</name></member>
+    <member refid="structrko__lio_1_1ros_1_1utils_1_1LidarDeserializer_1a50457042a3c65aa3027c1a4c6873e3f9" kind="function"><name>operator()</name></member>
+  </compound>
+  <compound refid="structrko__lio_1_1ros_1_1LidarScan" kind="struct"><name>rko_lio::ros::LidarScan</name>
+    <member refid="structrko__lio_1_1ros_1_1LidarScan_1ab5e03b44875bf98c7210b134d55b17a1" kind="variable"><name>timestamps</name></member>
+    <member refid="structrko__lio_1_1ros_1_1LidarScan_1a06f350e8ad2802904408db1c04f9bda8" kind="variable"><name>points</name></member>
+  </compound>
+  <compound refid="classrko__lio_1_1core_1_1LIO" kind="class"><name>rko_lio::core::LIO</name>
+    <member refid="classrko__lio_1_1core_1_1LIO_1a1f4be69c50c49c4290265d8ad6058a66" kind="variable"><name>config</name></member>
+    <member refid="classrko__lio_1_1core_1_1LIO_1a30d4d61c9e0261e0e07bb3aff06710c8" kind="variable"><name>map</name></member>
+    <member refid="classrko__lio_1_1core_1_1LIO_1ac02d8c6dce57bab05b7e1285ee23efd5" kind="variable"><name>arena</name></member>
+    <member refid="classrko__lio_1_1core_1_1LIO_1a6b081409691284a8344fa25b573f0467" kind="variable"><name>lidar_state</name></member>
+    <member refid="classrko__lio_1_1core_1_1LIO_1aedab30ea81941b951314113cd9d3166a" kind="variable"><name>imu_bias</name></member>
+    <member refid="classrko__lio_1_1core_1_1LIO_1acaef58557031dd11624aea7cc84e0c2e" kind="variable"><name>mean_body_acceleration</name></member>
+    <member refid="classrko__lio_1_1core_1_1LIO_1a81ef741f00c23279b2f1dcf08cc20e29" kind="variable"><name>body_acceleration_covariance</name></member>
+    <member refid="classrko__lio_1_1core_1_1LIO_1a9b89efdfdcc0ab01ef3fd6caaadb69d2" kind="variable"><name>interval_stats</name></member>
+    <member refid="classrko__lio_1_1core_1_1LIO_1ade4c3c3fdebb0625fcc1091c737b73d9" kind="variable"><name>reset_count</name></member>
+    <member refid="classrko__lio_1_1core_1_1LIO_1abbe45d6d4a850ff4f05ee3653e55d431" kind="variable"><name>poses_with_timestamps</name></member>
+    <member refid="classrko__lio_1_1core_1_1LIO_1a582d6fd74013b8c85784326bc45fb7c0" kind="variable"><name>imu_state</name></member>
+    <member refid="classrko__lio_1_1core_1_1LIO_1a24f43f1b454e20bf72200a644415c026" kind="variable"><name>initialized_</name></member>
+    <member refid="classrko__lio_1_1core_1_1LIO_1ae5dee26026a73e83bd9716cad79cd0e3" kind="variable"><name>last_real_imu_time_</name></member>
+    <member refid="classrko__lio_1_1core_1_1LIO_1a97e6e37aa7c9352b27913b774be9aea6" kind="variable"><name>last_real_base_imu_ang_vel_</name></member>
+    <member refid="classrko__lio_1_1core_1_1LIO_1a27bdff7e57866bd6429e81d8f7d74ed8" kind="function"><name>LIO</name></member>
+    <member refid="classrko__lio_1_1core_1_1LIO_1a34139c65d35e7929125788bdafd0470c" kind="function"><name>add_imu_measurement</name></member>
+    <member refid="classrko__lio_1_1core_1_1LIO_1a38d1f2b9d7de4981b3d14bfee77f5c06" kind="function"><name>add_imu_measurement</name></member>
+    <member refid="classrko__lio_1_1core_1_1LIO_1a44779bec63fb5044b23507a0e7984a38" kind="function"><name>register_scan</name></member>
+    <member refid="classrko__lio_1_1core_1_1LIO_1a68d76c941b7c008f86e6bf709236b5b6" kind="function"><name>register_scan</name></member>
+    <member refid="classrko__lio_1_1core_1_1LIO_1a78e307def8ee46ebe82a6de7a33c7bf6" kind="function"><name>restart</name></member>
+    <member refid="classrko__lio_1_1core_1_1LIO_1a5cf6313e60eabd62f2379d40ec796295" kind="function"><name>initialize</name></member>
+    <member refid="classrko__lio_1_1core_1_1LIO_1ab06b5040b202204f3496ebeb7a297665" kind="function"><name>bootstrap_first_scan</name></member>
+    <member refid="classrko__lio_1_1core_1_1LIO_1a42f1adb7a6f3676e6a0082018bf50252" kind="function"><name>motion_prior_from_imu</name></member>
+  </compound>
+  <compound refid="structrko__lio_1_1core_1_1MotionPrior" kind="struct"><name>rko_lio::core::MotionPrior</name>
+    <member refid="structrko__lio_1_1core_1_1MotionPrior_1ade3cf9e29d53837f4991756ea7cc77b5" kind="variable"><name>start_time</name></member>
+    <member refid="structrko__lio_1_1core_1_1MotionPrior_1a350554ed0812ad7f9649ca9c639592bb" kind="variable"><name>linear_velocity</name></member>
+    <member refid="structrko__lio_1_1core_1_1MotionPrior_1ac390c8cbcce02cfddd0afc8f83fe2712" kind="variable"><name>acceleration</name></member>
+    <member refid="structrko__lio_1_1core_1_1MotionPrior_1a6acccbce4012aab83cb87e3d58072da4" kind="variable"><name>angular_velocity</name></member>
+  </compound>
+  <compound refid="structrko__lio_1_1core_1_1PreprocessingResult" kind="struct"><name>rko_lio::core::PreprocessingResult</name>
+    <member refid="structrko__lio_1_1core_1_1PreprocessingResult_1a5c0cd1e4571393b9f545b5983bdd003e" kind="variable"><name>filtered_scan</name></member>
+    <member refid="structrko__lio_1_1core_1_1PreprocessingResult_1a68f669e5e37ebc48860bdcf5ab9446f3" kind="variable"><name>keypoints</name></member>
+    <member refid="structrko__lio_1_1core_1_1PreprocessingResult_1ad84282c83927e32f1af50e8338f97881" kind="variable"><name>map_points</name></member>
+  </compound>
+  <compound refid="structrko__lio_1_1core_1_1ScopedProfiler_1_1ProfilingInfo" kind="struct"><name>rko_lio::core::ScopedProfiler::ProfilingInfo</name>
+    <member refid="structrko__lio_1_1core_1_1ScopedProfiler_1_1ProfilingInfo_1a75ffb52ae11c7b81ed01727a76cb8c0a" kind="variable"><name>count</name></member>
+    <member refid="structrko__lio_1_1core_1_1ScopedProfiler_1_1ProfilingInfo_1a2281daa4450210ce1f16a5a0eb689cff" kind="variable"><name>total</name></member>
+    <member refid="structrko__lio_1_1core_1_1ScopedProfiler_1_1ProfilingInfo_1a77b8ab32f6b501dc73446aeabe1e2683" kind="variable"><name>max_time</name></member>
+    <member refid="structrko__lio_1_1core_1_1ScopedProfiler_1_1ProfilingInfo_1a5ad8b94e83242dc08d6b52a4186b4539" kind="variable"><name>mean</name></member>
+    <member refid="structrko__lio_1_1core_1_1ScopedProfiler_1_1ProfilingInfo_1afb7e855ec715155bfb0e4d251c8d0394" kind="variable"><name>M2</name></member>
+    <member refid="structrko__lio_1_1core_1_1ScopedProfiler_1_1ProfilingInfo_1aa1e9233ccd08e2efa1d76cf1a221c874" kind="function"><name>stddev</name></member>
+  </compound>
+  <compound refid="classrko__lio_1_1core_1_1ScopedProfiler_1_1ProfilingInfoMap" kind="class"><name>rko_lio::core::ScopedProfiler::ProfilingInfoMap</name>
+    <member refid="classrko__lio_1_1core_1_1ScopedProfiler_1_1ProfilingInfoMap_1a58c5f81a3a1cc777cb8c725c3a914387" kind="variable"><name>map</name></member>
+    <member refid="classrko__lio_1_1core_1_1ScopedProfiler_1_1ProfilingInfoMap_1a4f6637a3f8b1b5e5fbeb18551e506176" kind="function"><name>ProfilingInfoMap</name></member>
+    <member refid="classrko__lio_1_1core_1_1ScopedProfiler_1_1ProfilingInfoMap_1a0206ba11f1f2f1dce8abfd8c21be7462" kind="function"><name>ProfilingInfoMap</name></member>
+    <member refid="classrko__lio_1_1core_1_1ScopedProfiler_1_1ProfilingInfoMap_1ab67156791c1d7a49cf075c247eb341e5" kind="function"><name>ProfilingInfoMap</name></member>
+    <member refid="classrko__lio_1_1core_1_1ScopedProfiler_1_1ProfilingInfoMap_1ad93be6ac596cd3de466221ae51dd6163" kind="function"><name>operator=</name></member>
+    <member refid="classrko__lio_1_1core_1_1ScopedProfiler_1_1ProfilingInfoMap_1a823cd96430376085d903d78eb6867ca5" kind="function"><name>operator=</name></member>
+    <member refid="classrko__lio_1_1core_1_1ScopedProfiler_1_1ProfilingInfoMap_1a5d7778f92c462898248eb5bcb915f729" kind="function"><name>print_results</name></member>
+    <member refid="classrko__lio_1_1core_1_1ScopedProfiler_1_1ProfilingInfoMap_1aeb72d40c701f4656dce41c15c93320d7" kind="function"><name>~ProfilingInfoMap</name></member>
+  </compound>
+  <compound refid="structrko__lio_1_1ros_1_1utils_1_1RawScan" kind="struct"><name>rko_lio::ros::utils::RawScan</name>
+    <member refid="structrko__lio_1_1ros_1_1utils_1_1RawScan_1a1a6c139a89e1f1b0b570c8f981ad3a33" kind="variable"><name>points</name></member>
+    <member refid="structrko__lio_1_1ros_1_1utils_1_1RawScan_1a610f1788114761e615eba5c4d571bd68" kind="variable"><name>timestamps</name></member>
+  </compound>
+  <compound refid="classrko__lio_1_1ros_1_1utils_1_1RclcppSink" kind="class"><name>rko_lio::ros::utils::RclcppSink</name>
+    <member refid="classrko__lio_1_1ros_1_1utils_1_1RclcppSink_1a41ec0e7898994f2a075c9b617cc5ab8d" kind="variable"><name>logger_</name></member>
+    <member refid="classrko__lio_1_1ros_1_1utils_1_1RclcppSink_1a2203639a0ee99ec606a4e724c839696a" kind="function"><name>RclcppSink</name></member>
+    <member refid="classrko__lio_1_1ros_1_1utils_1_1RclcppSink_1a4b48aac50974245550366d76203226b4" kind="function"><name>sink_it_</name></member>
+    <member refid="classrko__lio_1_1ros_1_1utils_1_1RclcppSink_1ad895ab3ec4577963198e508121af29f4" kind="function"><name>flush_</name></member>
+  </compound>
+  <compound refid="classrko__lio_1_1core_1_1RegistrationError" kind="class"><name>rko_lio::core::RegistrationError</name>
+  </compound>
+  <compound refid="classrko__lio_1_1core_1_1ScopedProfiler" kind="class"><name>rko_lio::core::ScopedProfiler</name>
+    <member refid="classrko__lio_1_1core_1_1ScopedProfiler_1a65e007b49e0b806ae940a86973be9c62" kind="typedef"><name>Clock</name></member>
+    <member refid="classrko__lio_1_1core_1_1ScopedProfiler_1a344e4d74871cdbd8df3e2e3f2434dace" kind="typedef"><name>TimePoint</name></member>
+    <member refid="classrko__lio_1_1core_1_1ScopedProfiler_1a95d95ce83ff33e547ea259f5e0f4d0c8" kind="typedef"><name>Seconds</name></member>
+    <member refid="classrko__lio_1_1core_1_1ScopedProfiler_1a1b996df402a400510f39c10998f1fe30" kind="typedef"><name>MilliSeconds</name></member>
+    <member refid="classrko__lio_1_1core_1_1ScopedProfiler_1a230fdfbf09bdf8fd99252cc243771139" kind="variable"><name>profile_data</name></member>
+    <member refid="classrko__lio_1_1core_1_1ScopedProfiler_1a6bc7ea0f7a7c22c88364988a0edbb27a" kind="variable"><name>name</name></member>
+    <member refid="classrko__lio_1_1core_1_1ScopedProfiler_1aa90548b5087a6fda9b36f44fd0c70502" kind="variable"><name>start</name></member>
+    <member refid="classrko__lio_1_1core_1_1ScopedProfiler_1a227545f2967d6ace925bc11459e98609" kind="variable"><name>finished</name></member>
+    <member refid="classrko__lio_1_1core_1_1ScopedProfiler_1a7fb9471e056a85bbe6795b05ab81a454" kind="function"><name>ScopedProfiler</name></member>
+    <member refid="classrko__lio_1_1core_1_1ScopedProfiler_1aba8ddaa7373c535a8dd618a41f1046de" kind="function"><name>ScopedProfiler</name></member>
+    <member refid="classrko__lio_1_1core_1_1ScopedProfiler_1a7e2b95d42a899a1b6d2f70ef4dfd58c7" kind="function"><name>ScopedProfiler</name></member>
+    <member refid="classrko__lio_1_1core_1_1ScopedProfiler_1ab24e86336d717442d82591e7191621b8" kind="function"><name>operator=</name></member>
+    <member refid="classrko__lio_1_1core_1_1ScopedProfiler_1accb18244c4f20994d4d0b6c0baa0ba3b" kind="function"><name>operator=</name></member>
+    <member refid="classrko__lio_1_1core_1_1ScopedProfiler_1a8add0851636fba92c78f5fa2ca57b985" kind="function"><name>finish</name></member>
+    <member refid="classrko__lio_1_1core_1_1ScopedProfiler_1a0926f45e2a38448e5044bddc59c05882" kind="function"><name>~ScopedProfiler</name></member>
+    <member refid="classrko__lio_1_1core_1_1ScopedProfiler_1a37c572a7a20934eaa21902fe3809d44e" kind="function"><name>print_results</name></member>
+  </compound>
+  <compound refid="structrko__lio_1_1core_1_1State" kind="struct"><name>rko_lio::core::State</name>
+    <member refid="structrko__lio_1_1core_1_1State_1a1b0c9bd6280560c585e05430a6ada6c3" kind="variable"><name>time</name></member>
+    <member refid="structrko__lio_1_1core_1_1State_1ab9b1f863c226a809e93fe928ce45406b" kind="variable"><name>pose</name></member>
+    <member refid="structrko__lio_1_1core_1_1State_1a20339fedc7af99c7c773a8bb2f4d3639" kind="variable"><name>linear_velocity</name></member>
+    <member refid="structrko__lio_1_1core_1_1State_1aa154566d6494b7af5c741e426e89a055" kind="variable"><name>angular_velocity</name></member>
+    <member refid="structrko__lio_1_1core_1_1State_1a151759a0ab95cbf7c0e036b30381f44e" kind="variable"><name>linear_acceleration</name></member>
+  </compound>
+  <compound refid="classrko__lio_1_1ros_1_1ThreadedNode" kind="class"><name>rko_lio::ros::ThreadedNode</name>
+    <member refid="classrko__lio_1_1ros_1_1ThreadedNode_1adf509dda81461d07b6b4c5ced261e6f8" kind="variable"><name>buffer_mutex</name></member>
+    <member refid="classrko__lio_1_1ros_1_1ThreadedNode_1a49a44ab8e76da2f0e3c2bfcaf3d30f43" kind="variable"><name>sync_condition_variable</name></member>
+    <member refid="classrko__lio_1_1ros_1_1ThreadedNode_1aa7d03cd98d1ec527ba1c880124b31f2a" kind="variable"><name>atomic_can_process</name></member>
+    <member refid="classrko__lio_1_1ros_1_1ThreadedNode_1a6f35b0ecc638e5cfa6ce57f2a6c74689" kind="variable"><name>registration_busy</name></member>
+    <member refid="classrko__lio_1_1ros_1_1ThreadedNode_1a09d516903f9d9f37ffe29911bb64c1cf" kind="variable"><name>imu_buffer</name></member>
+    <member refid="classrko__lio_1_1ros_1_1ThreadedNode_1a43564aa6984361f38dac7476740bc5a3" kind="variable"><name>lidar_buffer</name></member>
+    <member refid="classrko__lio_1_1ros_1_1ThreadedNode_1a92613c234c6aed7ecba316bb4fd70650" kind="variable"><name>max_lidar_buffer_size</name></member>
+    <member refid="classrko__lio_1_1ros_1_1ThreadedNode_1a512b61e767463397837452326c17148b" kind="variable"><name>registration_thread</name></member>
+    <member refid="classrko__lio_1_1ros_1_1ThreadedNode_1ac36e66329da614bd0d6e3d2124980659" kind="function"><name>ThreadedNode</name></member>
+    <member refid="classrko__lio_1_1ros_1_1ThreadedNode_1a63a9d24643fa02f0136de7f92df5fbbb" kind="function"><name>ThreadedNode</name></member>
+    <member refid="classrko__lio_1_1ros_1_1ThreadedNode_1afc2d3357db29442fe8df2b31d6fdd7d4" kind="function"><name>imu_callback</name></member>
+    <member refid="classrko__lio_1_1ros_1_1ThreadedNode_1a3331c991c7fc9efacfdc6d92eb343d3f" kind="function"><name>lidar_callback</name></member>
+    <member refid="classrko__lio_1_1ros_1_1ThreadedNode_1acd61b2f9ae6de55e915313d3962c0279" kind="function"><name>registration_loop</name></member>
+    <member refid="classrko__lio_1_1ros_1_1ThreadedNode_1a0713110ddc71f5ce45fd8f0f2f3703db" kind="function"><name>~ThreadedNode</name></member>
+    <member refid="classrko__lio_1_1ros_1_1ThreadedNode_1ac947ed258a941261b514f245fbdeb23c" kind="function"><name>ThreadedNode</name></member>
+    <member refid="classrko__lio_1_1ros_1_1ThreadedNode_1a1a15faab364650b5cd0b2b7c465f6347" kind="function"><name>ThreadedNode</name></member>
+    <member refid="classrko__lio_1_1ros_1_1ThreadedNode_1a0c604f7871cf2983e8b2a503b9ce6f19" kind="function"><name>operator=</name></member>
+    <member refid="classrko__lio_1_1ros_1_1ThreadedNode_1a0f32218c3a721e3c0b7e200ac75112ed" kind="function"><name>operator=</name></member>
+  </compound>
+  <compound refid="structrko__lio_1_1core_1_1Timer" kind="struct"><name>rko_lio::core::Timer</name>
+    <member refid="structrko__lio_1_1core_1_1Timer_1aa5952c4544711526513ecb9dd327b909" kind="typedef"><name>Clock</name></member>
+    <member refid="structrko__lio_1_1core_1_1Timer_1a715164e0a268bf21fac0b439ca674440" kind="typedef"><name>TimePoint</name></member>
+    <member refid="structrko__lio_1_1core_1_1Timer_1a2c4dde4f9651c79711e59c6c5b9c6883" kind="typedef"><name>Duration</name></member>
+    <member refid="structrko__lio_1_1core_1_1Timer_1a240f42bfce261aa2b56a7ea6f9a5a080" kind="variable"><name>label</name></member>
+    <member refid="structrko__lio_1_1core_1_1Timer_1ac68dc9c9d4f3b702fd518978e5362e3f" kind="variable"><name>start_time</name></member>
+    <member refid="structrko__lio_1_1core_1_1Timer_1a91777f2c06edd982cf1bf75ec2fcca1e" kind="function"><name>Timer</name></member>
+    <member refid="structrko__lio_1_1core_1_1Timer_1afcb90cb5fd4f2968bd2d3a82f6ebc575" kind="function"><name>Timer</name></member>
+    <member refid="structrko__lio_1_1core_1_1Timer_1a1480b7483ffda1d5ba23f0f54063f6ef" kind="function"><name>Timer</name></member>
+    <member refid="structrko__lio_1_1core_1_1Timer_1a09b7895b9931887dad2a9b5e23f5eff3" kind="function"><name>Timer</name></member>
+    <member refid="structrko__lio_1_1core_1_1Timer_1af73241010569a47595e18b9a97315d79" kind="function"><name>operator=</name></member>
+    <member refid="structrko__lio_1_1core_1_1Timer_1ac2f0c7dd196f11e1ff6211e008aa0ec7" kind="function"><name>operator=</name></member>
+    <member refid="structrko__lio_1_1core_1_1Timer_1adaf6fe6d98f58d17620f3ccbade46b99" kind="function"><name>~Timer</name></member>
+  </compound>
+  <compound refid="structrko__lio_1_1core_1_1TimestampProcessingConfig" kind="struct"><name>rko_lio::core::TimestampProcessingConfig</name>
+    <member refid="structrko__lio_1_1core_1_1TimestampProcessingConfig_1a46cc425d4f72adff3fec06fda2ade916" kind="variable"><name>multiplier_to_seconds</name></member>
+    <member refid="structrko__lio_1_1core_1_1TimestampProcessingConfig_1a166b875f4043d2ad0be90aa46ab3c1f4" kind="variable"><name>force_absolute</name></member>
+    <member refid="structrko__lio_1_1core_1_1TimestampProcessingConfig_1a1eb1124319b0987ff5960af828dedcfe" kind="variable"><name>force_relative</name></member>
+  </compound>
+  <compound refid="structrko__lio_1_1core_1_1Timestamps" kind="struct"><name>rko_lio::core::Timestamps</name>
+    <member refid="structrko__lio_1_1core_1_1Timestamps_1ab049615468920792fdb40b2f597a75cd" kind="variable"><name>min</name></member>
+    <member refid="structrko__lio_1_1core_1_1Timestamps_1a815937b2994206648bfe5c054b06be6d" kind="variable"><name>max</name></member>
+    <member refid="structrko__lio_1_1core_1_1Timestamps_1abfc3e14a796873bf311e1ae008b51c3c" kind="variable"><name>per_point</name></member>
+  </compound>
+  <compound refid="structrko__lio_1_1core_1_1VoxelBlock" kind="struct"><name>rko_lio::core::VoxelBlock</name>
+    <member refid="structrko__lio_1_1core_1_1VoxelBlock_1a0906abe2ead7cc06557565ea6854147e" kind="typedef"><name>PointArray</name></member>
+    <member refid="structrko__lio_1_1core_1_1VoxelBlock_1a111f7f2898a0064608a70f6a32d4c36f" kind="variable"><name>max_points</name></member>
+    <member refid="structrko__lio_1_1core_1_1VoxelBlock_1abd10834f06f8171cbc37827b3f926c50" kind="variable"><name>points</name></member>
+    <member refid="structrko__lio_1_1core_1_1VoxelBlock_1a617ba0a5a451a8a522c964a5a1022c07" kind="variable"><name>size</name></member>
+    <member refid="structrko__lio_1_1core_1_1VoxelBlock_1aae5862ea61b58493cbafccd5fc026cb9" kind="function"><name>full</name></member>
+    <member refid="structrko__lio_1_1core_1_1VoxelBlock_1a21fdc9d567900d9f08659f273d24698b" kind="function"><name>push_back</name></member>
+    <member refid="structrko__lio_1_1core_1_1VoxelBlock_1aa944c24db7e70e634dcfc8b5196e143f" kind="function"><name>begin</name></member>
+    <member refid="structrko__lio_1_1core_1_1VoxelBlock_1a6bcac6711b62532a48ac434b42a0aaf4" kind="function"><name>end</name></member>
+  </compound>
+  <compound refid="structrko__lio_1_1core_1_1VoxelHash" kind="struct"><name>rko_lio::core::VoxelHash</name>
+    <member refid="structrko__lio_1_1core_1_1VoxelHash_1afb0b39696a21b88ce047315a95543d5a" kind="function"><name>operator()</name></member>
+  </compound>
+  <compound refid="classrko__lio_1_1core_1_1VoxelHashMap" kind="class"><name>rko_lio::core::VoxelHashMap</name>
+    <member refid="classrko__lio_1_1core_1_1VoxelHashMap_1ad8880faaf1b94fc3077131fa268f18df" kind="variable"><name>voxel_size</name></member>
+    <member refid="classrko__lio_1_1core_1_1VoxelHashMap_1a380f5146ab97316204483997ff0ce125" kind="variable"><name>quantum</name></member>
+    <member refid="classrko__lio_1_1core_1_1VoxelHashMap_1aee1a070d40fcb7cc1459601ab892714d" kind="variable"><name>voxels</name></member>
+    <member refid="classrko__lio_1_1core_1_1VoxelHashMap_1a5c6f227a3a9115f0ed870ee377cbef59" kind="variable"><name>inv_voxel_size_</name></member>
+    <member refid="classrko__lio_1_1core_1_1VoxelHashMap_1a6fc094bce2f1fcd02635909095cdd188" kind="variable"><name>inv_quantum_</name></member>
+    <member refid="classrko__lio_1_1core_1_1VoxelHashMap_1a74ce269eff642797c0e41cbf0a81ec5e" kind="variable"><name>clipping_distance_</name></member>
+    <member refid="classrko__lio_1_1core_1_1VoxelHashMap_1ae6726c68c556e39c4840a2a510af121b" kind="function"><name>VoxelHashMap</name></member>
+    <member refid="classrko__lio_1_1core_1_1VoxelHashMap_1ac0a85829fa563836a01b77ceff59cabe" kind="function"><name>clear</name></member>
+    <member refid="classrko__lio_1_1core_1_1VoxelHashMap_1acf441a271ba571fd0c44bd7742030348" kind="function"><name>empty</name></member>
+    <member refid="classrko__lio_1_1core_1_1VoxelHashMap_1ac0c87b8ccde5d0b509eb09d9846ed63a" kind="function"><name>update</name></member>
+    <member refid="classrko__lio_1_1core_1_1VoxelHashMap_1a7b42eee401a4fa661e84888695ce7a90" kind="function"><name>add_points</name></member>
+    <member refid="classrko__lio_1_1core_1_1VoxelHashMap_1ab82e09d130d5a7b8e0c116fd28e8ac79" kind="function"><name>remove_points_far_from_location</name></member>
+    <member refid="classrko__lio_1_1core_1_1VoxelHashMap_1a6c6f82cee6f889756a899db6c7ddfaaf" kind="function"><name>points</name></member>
+    <member refid="classrko__lio_1_1core_1_1VoxelHashMap_1a135adfd73ddcd2d39fd357062119acdf" kind="function"><name>get_closest_neighbor</name></member>
+    <member refid="classrko__lio_1_1core_1_1VoxelHashMap_1a599cf0c22fce646580c2f4bfeef71f76" kind="function"><name>center_of_voxel</name></member>
+  </compound>
+  <compound refid="namespace_0d020046077214163050165350143071172160314120202336" kind="namespace"><name>@020046077214163050165350143071172160314120202336</name>
+  </compound>
+  <compound refid="namespace_0d023040341342327356117072054033115260145012263163" kind="namespace"><name>@023040341342327356117072054033115260145012263163</name>
+  </compound>
+  <compound refid="namespace_0d135176053221210070107371133173356115203230146275" kind="namespace"><name>@135176053221210070107371133173356115203230146275</name>
+  </compound>
+  <compound refid="namespace_0d152112316101104033206272363324225371361276217135" kind="namespace"><name>@152112316101104033206272363324225371361276217135</name>
+  </compound>
+  <compound refid="namespace_0d152231023000247207206162156347014316202042154076" kind="namespace"><name>@152231023000247207206162156347014316202042154076</name>
+  </compound>
+  <compound refid="namespace_0d233214131170102177146161114344111321005102262330" kind="namespace"><name>@233214131170102177146161114344111321005102262330</name>
+  </compound>
+  <compound refid="namespace_0d302160106115042362247237246357206150236236327203" kind="namespace"><name>@302160106115042362247237246357206150236236327203</name>
+  </compound>
+  <compound refid="namespace_0d360316017245126046200354337107214273043112037373" kind="namespace"><name>@360316017245126046200354337107214273043112037373</name>
+  </compound>
+  <compound refid="namespaceEigen" kind="namespace"><name>Eigen</name>
+    <member refid="util_8hpp_1a1316a413866cbe1f5ede1fdbc3c102e8" kind="typedef"><name>Vector3s</name></member>
+    <member refid="util_8hpp_1ad970c9912ca559d662e6049379d85a60" kind="typedef"><name>Vector4s</name></member>
+    <member refid="util_8hpp_1a8b24d41ccacbaf4c30cb8c86bee9eea2" kind="typedef"><name>Matrix3s</name></member>
+    <member refid="util_8hpp_1a5380a64214559a24c1fbe915284ac79a" kind="typedef"><name>Matrix4s</name></member>
+    <member refid="util_8hpp_1a9d1a0a34bed5ea3ce873929f826a030d" kind="typedef"><name>Matrix3_6s</name></member>
+    <member refid="util_8hpp_1a3b0249a9a36fb333047b2c1ad062ed56" kind="typedef"><name>Vector6s</name></member>
+    <member refid="util_8hpp_1ae0f8f9553518634b210ad747fb4e5552" kind="typedef"><name>Matrix6s</name></member>
+    <member refid="util_8hpp_1a2dd24c167d93044f7de73d9f7837ea00" kind="typedef"><name>Quaternions</name></member>
+    <member refid="util_8hpp_1a25707a7f9f118068cf1b8cfdec2a455a" kind="typedef"><name>Vector3i8</name></member>
+  </compound>
+  <compound refid="namespacerko__lio" kind="namespace"><name>rko_lio</name>
+  </compound>
+  <compound refid="namespacerko__lio_1_1core" kind="namespace"><name>rko_lio::core</name>
+    <member refid="namespacerko__lio_1_1core_1a2d93dc5163036089284602b27131bf8a" kind="typedef"><name>Vector3sVector</name></member>
+    <member refid="namespacerko__lio_1_1core_1a7db9a3cc24453fe8750ab5fe17d4c5a6" kind="typedef"><name>Nsec</name></member>
+    <member refid="namespacerko__lio_1_1core_1a81a04846c8ed60cbedc1ef7f069f14f0" kind="typedef"><name>TimestampVector</name></member>
+    <member refid="namespacerko__lio_1_1core_1a593f6c9d4c75e441f6a90e5611397dd8" kind="typedef"><name>Voxel</name></member>
+    <member refid="namespacerko__lio_1_1core_1a54f88ad3bc44e0104ea7c3aae878b3ba" kind="variable"><name>GRAVITY_MAG</name></member>
+    <member refid="namespacerko__lio_1_1core_1a80af781c058721a54b1f0e6f518ab4be" kind="function"><name>deskew_scan</name></member>
+    <member refid="namespacerko__lio_1_1core_1a15ad77d57e545f66d0ff5d0843b797e8" kind="function"><name>preprocess_scan</name></member>
+    <member refid="namespacerko__lio_1_1core_1ac1fb80bf51f668bd3442bcb18044a57c" kind="function"><name>process_timestamps</name></member>
+    <member refid="namespacerko__lio_1_1core_1a1606d7b4fe5b32a257501d8079c968ca" kind="function"><name>square</name></member>
+    <member refid="namespacerko__lio_1_1core_1aadd9f1f2b2b1bc30166c6e4e6228841c" kind="function"><name>gravity</name></member>
+    <member refid="namespacerko__lio_1_1core_1a4b33112425f17284c5c3ed6b2fe43119" kind="function"><name>to_seconds</name></member>
+    <member refid="namespacerko__lio_1_1core_1a08e058fe051b31851b65d12f94a28bd8" kind="function"><name>relative_pose_at_time</name></member>
+    <member refid="namespacerko__lio_1_1core_1a12e21e9c3530270bad001beddeed6572" kind="function"><name>voxel_down_sample</name></member>
+    <member refid="namespacerko__lio_1_1core_1a20e41beba0ec902b7c78dcdb29899f33" kind="function"><name>point_to_voxel</name></member>
+  </compound>
+  <compound refid="namespacerko__lio_1_1ros" kind="namespace"><name>rko_lio::ros</name>
+    <member refid="base__node_8cpp_1afae6f65417b908b3b2a34c5a6261c7d1" kind="function"><name>imu_msg_to_imu_data</name></member>
+  </compound>
+  <compound refid="namespacerko__lio_1_1ros_1_1_0d023040341342327356117072054033115260145012263163" kind="namespace"><name>rko_lio::ros::@023040341342327356117072054033115260145012263163</name>
+  </compound>
+  <compound refid="namespacerko__lio_1_1ros_1_1_0d124372205131203234006040227256272316205027370071" kind="namespace"><name>rko_lio::ros::@124372205131203234006040227256272316205027370071</name>
+  </compound>
+  <compound refid="namespacerko__lio_1_1ros_1_1_0d130305364261106116271260012373112012042036371174" kind="namespace"><name>rko_lio::ros::@130305364261106116271260012373112012042036371174</name>
+  </compound>
+  <compound refid="namespacerko__lio_1_1ros_1_1utils" kind="namespace"><name>rko_lio::ros::utils</name>
+    <member refid="point__cloud__read_8cpp_1a77975e01f058823f8615a43bba6396a5" kind="function"><name>point_cloud2_to_eigen</name></member>
+    <member refid="point__cloud__read_8cpp_1ac97c323cb1b6bab04e1f5a2766731cd8" kind="function"><name>point_cloud2_to_eigen_with_timestamps</name></member>
+    <member refid="point__cloud__read_8cpp_1a6a3226c19337ef684f4acf03e4ddc040" kind="function"><name>create_lidar_subscription</name></member>
+    <member refid="point__cloud__read_8hpp_1a77d7ba00ca1501f61934151103ed9af2" kind="function"><name>point_cloud2_to_eigen_with_timestamps</name></member>
+    <member refid="point__cloud__read_8hpp_1ab01b9a44bccfd2ab4c63c5cd11bebfba" kind="function"><name>create_lidar_subscription</name></member>
+    <member refid="point__cloud__write_8cpp_1abc355982206b665ccf8d223ef1a85d5f" kind="function"><name>eigen_to_point_cloud2</name></member>
+    <member refid="point__cloud__write_8cpp_1aa1afddc575785b6c7c18a028bf689ab8" kind="function"><name>eigen_to_point_cloud2</name></member>
+    <member refid="point__cloud__write_8hpp_1a23726637c0f702f265b6aa8f649dc99f" kind="function"><name>eigen_to_point_cloud2</name></member>
+    <member refid="point__cloud__write_8hpp_1abd6dfd4bba303ce3ee6e769328ba4595" kind="function"><name>eigen_to_point_cloud2</name></member>
+    <member refid="ros__vectors_8hpp_1a1ec41d7121199c6a747035f9b7ac87b6" kind="function"><name>eigen_vector_to_ros_xyz</name></member>
+    <member refid="ros__vectors_8hpp_1ae723899a59eb320ecfecaf27e4a2404b" kind="function"><name>ros_xyz_to_eigen_vector</name></member>
+    <member refid="rosbag_8hpp_1af6596623fa5d51846ffc887017cce914" kind="function"><name>deserialize</name></member>
+    <member refid="time_8hpp_1ac8836828d9bdda7dadc9f125f03b2154" kind="function"><name>to_ns</name></member>
+    <member refid="time_8hpp_1a77db31ee58500b510902643bd9f7bc97" kind="function"><name>to_ns</name></member>
+    <member refid="time_8hpp_1ac0334fa598ca2d1a236b10d23db3ff0f" kind="function"><name>to_ros_time</name></member>
+    <member refid="transforms_8hpp_1ad40c8be2cfc0464444d314d94088e723" kind="function"><name>sophus_to_pose</name></member>
+    <member refid="transforms_8hpp_1ad3812e51b74a4b693e5a2f02c01b9bdb" kind="function"><name>sophus_to_transform</name></member>
+    <member refid="transforms_8hpp_1a58cdd22e9dad87455b7bc02f654031c3" kind="function"><name>transform_to_sophus</name></member>
+    <member refid="transforms_8hpp_1aaff2952ef473cbf8a09f6ee3954ab078" kind="function"><name>to_se3</name></member>
+    <member refid="transforms_8hpp_1ac35957a865541c33d4fbc1f59b6ae40e" kind="function"><name>get_transform</name></member>
+  </compound>
+  <compound refid="namespaceSophus" kind="namespace"><name>Sophus</name>
+    <member refid="util_8hpp_1a21dbf83685c5a29f4829a5bcc2681bfd" kind="typedef"><name>SE3s</name></member>
+    <member refid="util_8hpp_1a3e90883c1230c89bafb043be1adb7a92" kind="typedef"><name>SO3s</name></member>
+  </compound>
+  <compound refid="namespacespdlog" kind="namespace"><name>spdlog</name>
+  </compound>
+  <compound refid="namespacespdlog_1_1sinks" kind="namespace"><name>spdlog::sinks</name>
+  </compound>
+  <compound refid="namespacestd" kind="namespace"><name>std</name>
+  </compound>
+  <compound refid="namespacestd_1_1chrono__literals" kind="namespace"><name>std::chrono_literals</name>
+  </compound>
+  <compound refid="namespacestd_1_1literals" kind="namespace"><name>std::literals</name>
+  </compound>
+  <compound refid="deskew_8cpp" kind="file"><name>deskew.cpp</name>
+  </compound>
+  <compound refid="deskew_8hpp" kind="file"><name>deskew.hpp</name>
+  </compound>
+  <compound refid="error_8hpp" kind="file"><name>error.hpp</name>
+  </compound>
+  <compound refid="lio_8cpp" kind="file"><name>lio.cpp</name>
+  </compound>
+  <compound refid="lio_8hpp" kind="file"><name>lio.hpp</name>
+  </compound>
+  <compound refid="preprocess__scan_8cpp" kind="file"><name>preprocess_scan.cpp</name>
+  </compound>
+  <compound refid="preprocess__scan_8hpp" kind="file"><name>preprocess_scan.hpp</name>
+  </compound>
+  <compound refid="process__timestamps_8cpp" kind="file"><name>process_timestamps.cpp</name>
+  </compound>
+  <compound refid="process__timestamps_8hpp" kind="file"><name>process_timestamps.hpp</name>
+  </compound>
+  <compound refid="profiler_8hpp" kind="file"><name>profiler.hpp</name>
+    <member refid="profiler_8hpp_1a1a31e7e398f6a2fa20e41c0b5a02cdc4" kind="define"><name>CONCAT_IMPL</name></member>
+    <member refid="profiler_8hpp_1a2f18db18bca26cafa95e9719de4a41ef" kind="define"><name>CONCAT</name></member>
+    <member refid="profiler_8hpp_1af9e43cc52cb0d854f3588064f9f97cd2" kind="define"><name>SCOPED_PROFILER</name></member>
+  </compound>
+  <compound refid="util_8hpp" kind="file"><name>util.hpp</name>
+  </compound>
+  <compound refid="voxel__down__sample_8cpp" kind="file"><name>voxel_down_sample.cpp</name>
+  </compound>
+  <compound refid="voxel__down__sample_8hpp" kind="file"><name>voxel_down_sample.hpp</name>
+  </compound>
+  <compound refid="voxel__hash__map_8cpp" kind="file"><name>voxel_hash_map.cpp</name>
+  </compound>
+  <compound refid="voxel__hash__map_8hpp" kind="file"><name>voxel_hash_map.hpp</name>
+  </compound>
+  <compound refid="base__node_8cpp" kind="file"><name>base_node.cpp</name>
+  </compound>
+  <compound refid="base__node_8hpp" kind="file"><name>base_node.hpp</name>
+  </compound>
+  <compound refid="offline__node_8cpp" kind="file"><name>offline_node.cpp</name>
+    <member refid="offline__node_8cpp_1ad1835a0a190dc5fe4f925bb69443c770" kind="function"><name>main</name></member>
+  </compound>
+  <compound refid="online__imu__rate__node_8cpp" kind="file"><name>online_imu_rate_node.cpp</name>
+  </compound>
+  <compound refid="online__node_8cpp" kind="file"><name>online_node.cpp</name>
+  </compound>
+  <compound refid="threaded__node_8cpp" kind="file"><name>threaded_node.cpp</name>
+  </compound>
+  <compound refid="threaded__node_8hpp" kind="file"><name>threaded_node.hpp</name>
+  </compound>
+  <compound refid="point__cloud__read_8cpp" kind="file"><name>point_cloud_read.cpp</name>
+  </compound>
+  <compound refid="point__cloud__read_8hpp" kind="file"><name>point_cloud_read.hpp</name>
+  </compound>
+  <compound refid="point__cloud__write_8cpp" kind="file"><name>point_cloud_write.cpp</name>
+  </compound>
+  <compound refid="point__cloud__write_8hpp" kind="file"><name>point_cloud_write.hpp</name>
+  </compound>
+  <compound refid="ros__vectors_8hpp" kind="file"><name>ros_vectors.hpp</name>
+  </compound>
+  <compound refid="rosbag_8cpp" kind="file"><name>rosbag.cpp</name>
+  </compound>
+  <compound refid="rosbag_8hpp" kind="file"><name>rosbag.hpp</name>
+  </compound>
+  <compound refid="spdlog__sink_8hpp" kind="file"><name>spdlog_sink.hpp</name>
+  </compound>
+  <compound refid="time_8hpp" kind="file"><name>time.hpp</name>
+  </compound>
+  <compound refid="transforms_8hpp" kind="file"><name>transforms.hpp</name>
+  </compound>
+  <compound refid="utils_8hpp" kind="file"><name>utils.hpp</name>
+  </compound>
+  <compound refid="deprecated" kind="page"><name>deprecated</name>
+  </compound>
+  <compound refid="dir_ced158e9e1bf300f9b2f74cfbeed53ea" kind="dir"><name>/home/runner/work/rko_lio/rko_lio/rko_lio/core</name>
+  </compound>
+  <compound refid="dir_b63784844ef914a6b90a263c9af65f1e" kind="dir"><name>/home/runner/work/rko_lio/rko_lio/rko_lio</name>
+  </compound>
+  <compound refid="dir_2a5026bce958500259a839b69814f966" kind="dir"><name>/home/runner/work/rko_lio/rko_lio/rko_lio/ros</name>
+  </compound>
+  <compound refid="dir_d450ad49c0261fa3fc859fa62c4c0d6f" kind="dir"><name>/home/runner/work/rko_lio/rko_lio/rko_lio/ros/utils</name>
+  </compound>
+</doxygenindex>

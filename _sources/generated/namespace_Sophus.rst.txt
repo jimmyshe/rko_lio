@@ -1,0 +1,22 @@
+
+.. _namespace_Sophus:
+
+Namespace Sophus
+================
+
+
+.. contents:: Contents
+   :local:
+   :backlinks: none
+
+
+
+
+
+Typedefs
+--------
+
+
+- :ref:`exhale_typedef_util_8hpp_1a21dbf83685c5a29f4829a5bcc2681bfd`
+
+- :ref:`exhale_typedef_util_8hpp_1a3e90883c1230c89bafb043be1adb7a92`

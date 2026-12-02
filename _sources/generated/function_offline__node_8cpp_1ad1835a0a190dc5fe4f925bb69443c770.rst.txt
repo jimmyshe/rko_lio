@@ -1,0 +1,14 @@
+.. _exhale_function_offline__node_8cpp_1ad1835a0a190dc5fe4f925bb69443c770:
+
+Function main
+=============
+
+- Defined in :ref:`file__home_runner_work_rko_lio_rko_lio_rko_lio_ros_offline_node.cpp`
+
+
+Function Documentation
+----------------------
+
+
+.. doxygenfunction:: main(int, char *const *)
+   :project: rko_lio Doxygen Project
